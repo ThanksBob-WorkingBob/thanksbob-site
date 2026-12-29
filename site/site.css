@@ -119,14 +119,14 @@ footer{background:radial-gradient(28% 48% at 80% 48%,var(--clair) 0,var(--ciel) 
 .wb{background:#070a18;color:#dde3ff}.wb .haut{background:#070a18}.wb main>.bande{padding-block:clamp(44px,6vw,84px)}.wb main>.bande+.bande>.large:first-child{border-top:1px solid #4d68ff3d;padding-top:clamp(44px,6vw,84px)}.wb main>.bande+.bande{padding-top:0}
 .wb .tele{display:flex;flex-wrap:wrap;gap:12px;margin:2rem 0 1rem;padding:0;list-style:none}.wb .tele li{margin:0;padding:0;border:0}.wb .trait{background:none;color:#dde3ff;box-shadow:inset 0 0 0 2px #5468c9}.wb .trait:hover{background:#1b2656}
 .wb main a:not(.btn){color:#a9b7ff}.deja{color:#a3aed8}.wb .mac{display:block;width:100%;height:auto}.wb main dd,.wb main .deux p{color:#a3aed8}.wb main dt{color:#dde3ff}
-.outils{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin:2rem 0 0}.outils dt{margin:0 0 .4rem}.outils dd{margin:0}.wb .franc{background:#0b1026;color:#a3aed8}.wb .franc b{color:#dde3ff}.wb footer{background:#070a18;color:#fff}.wb figure{margin:0;align-self:center}
+.outils{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin:2rem 0 0}.outils dt{margin:0 0 .4rem}.outils dd{margin:0}.wb .franc{background:#0b1026;color:#a3aed8}.wb .franc b{color:#dde3ff}.wb footer{color:#fff}.wb figure{margin:0;align-self:center}
 @media(max-width:900px){.outils{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.outils{grid-template-columns:1fr;gap:20px}}
 .wb main h1{margin-bottom:1.1rem}.wb main h2{margin-bottom:1.2rem}.wb main .deux p+p,.wb main .deux p+dl{margin-top:1.1rem}.wb .outils dt{margin-top:0}.wb .franc{padding:18px 20px;border-radius:12px;max-width:none;margin-top:clamp(36px,4vw,56px)}.wb main>.bande:last-child{padding-bottom:0}
 .wb .surtel{display:none}@media(max-width:900px){.wb .deux{grid-template-columns:1fr}}
 @media(max-width:900px) and (hover:none){.wb main .surpc{display:none}.wb main .surtel{display:block}}
 /* Le haut de la page : le même que celui de Thanks Bob. Un voile sombre (::before) couvre la lueur bleue tant que Bob est guerrier. */
-.scene{position:relative;overflow:clip}.scene::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .9s;background:linear-gradient(transparent 84%,#070a18),linear-gradient(#070a18,transparent 260px),radial-gradient(46% 62% at 73% 56%,#2b40b0 0,#18236a 38%,#0d1333 68%,#070a18 100%) #070a18}
-.wb .scene::before,.retour .scene::before{opacity:1}.arrivee .scene::before{opacity:0}.scene::after{content:"";position:absolute;inset:auto 0 0;height:16%}.wb .scene::after{background:linear-gradient(transparent,#070a18)}
+.scene{position:relative;overflow:clip}.scene::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .9s;background:linear-gradient(transparent 84%,#070a18bf 92%,#070a18),linear-gradient(#070a18,transparent 260px),radial-gradient(46% 62% at 73% 56%,#2b40b0 0,#18236a 38%,#0d1333 68%,#070a18 100%) #070a18}
+.wb .scene::before,.retour .scene::before{opacity:1}.arrivee .scene::before{opacity:0}
 .scene .mots{position:relative;z-index:2}.wb main .hero{padding-block:0}.wb .mots p{color:#c3ccf0}.wb .mots .ver,.wb .mots .deja{font-size:1rem;margin-top:.6rem;color:#a3aed8}.wb .haut{background:none}
 /* Bob : l'image bleue, ou le guerrier en fond. Un seul des deux, jusqu'à ce que le script dessine (.joue). */
 #arme{aspect-ratio:1}#arme img{width:100%}#arme canvas,.mascotte canvas{position:absolute;margin:0;max-width:none;-webkit-user-select:none;user-select:none}
@@ -134,7 +134,7 @@ html:not(.arrivee) .wb #arme:not(.joue),.retour #arme:not(.joue){background:url(
 html:not(.arrivee) .wb .haut .logo img,.retour .haut .logo img{content:url(img/working-bob-visage.svg)}
 #arme .epique{left:-120%;top:-50%;width:280%;height:162%;-webkit-mask:linear-gradient(#000 88%,#0000);mask:linear-gradient(#000 88%,#0000);pointer-events:none}#arme .bob,.mascotte .bob{left:-5.98%;top:-13.77%;width:112.87%;height:112.87%}
 .marque{display:block;flex:none;width:190px;margin-right:auto}.marque .enseigne{display:grid;margin:0;--l1:#4a5790;--l2:var(--marque)}
-@media(max-width:640px){.scene::before{background:linear-gradient(#070a18,transparent 190px),radial-gradient(95% 330px at 50% 290px,#2b40b0 0,#18236a 40%,#0d1333 72%,#070a18 100%) #070a18}.marque{width:138px;margin:0 0 0 auto}.wb .vitrine{padding-top:0}}
+@media(max-width:640px){.scene::before{background:linear-gradient(transparent 84%,#070a18bf 92%,#070a18),linear-gradient(#070a18,transparent 190px),radial-gradient(95% 330px at 50% 290px,#2b40b0 0,#18236a 40%,#0d1333 72%,#070a18 100%) #070a18}.marque{width:138px;margin:0 0 0 auto}.wb .vitrine{padding-top:0}}
 /* D'une page à l'autre : le texte fond, le logo et Bob restent à l'écran. */
 @media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-group(*){animation-duration:.45s}::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}#arme{view-transition-name:bob}.haut{view-transition-name:haut}::view-transition-group(haut){z-index:2}
 .scene .mots{view-transition-name:mots}::view-transition-group(mots){animation:none}::view-transition-old(mots){height:auto;animation:part .16s ease-in both}::view-transition-new(mots){height:auto;animation:vient .34s ease-out .16s both}}
@@ -152,7 +152,10 @@ html:not(.arrivee) .wb .haut .logo img,.retour .haut .logo img{content:url(img/w
 .haut,.scene .hero{color:var(--encre)}.haut,.scene .hero,.wb .scene .mots :is(p,a){transition:color .4s .25s,box-shadow .4s .25s}
 .wb .haut,.wb .scene .hero,.retour body:has(.scene) .haut,.retour .scene .hero{color:#fff}.wb .marque .enseigne,.retour body:has(.scene) .marque .enseigne{--l1:var(--pale);--l2:#fff}
 .arrivee .wb .haut,.arrivee .wb .scene .hero,.arrivee .wb .scene .mots :is(p,a:not(.btn)){color:var(--encre)}.arrivee .wb .scene .trait{color:var(--encre);box-shadow:inset 0 0 0 2px var(--encre)}.arrivee .wb .marque .enseigne{--l1:#4a5790;--l2:var(--marque)}
-.scene::after{transition:opacity .9s .9s}.arrivee .wb .scene::after{opacity:0}.wb .creux:hover,.retour .creux:hover{background:#fff;color:#111}
-/* .arrivee : toute la page Working Bob est claire, pas seulement son haut, et s'assombrit avec Bob, au rythme du voile. */
-.wb,.wb footer,.wb .franc{transition:background-color .9s,color .4s .25s}.wb main :is(h2,h3,.freins p,.franc b){transition:color .4s .25s}.wb .freins li,.wb main>.bande>.large{transition:border-color .9s}
-.arrivee .wb,.arrivee .wb footer{background:var(--clair);color:var(--encre)}.arrivee .wb .franc{background:var(--ciel);color:var(--encre)}.arrivee .wb .franc b,.arrivee .wb main .freins p{color:var(--encre)}.arrivee .wb .freins h3{color:#4a5790}
+.wb .creux:hover,.retour .creux:hover{background:#fff;color:#111}
+/* .arrivee : toute la page Working Bob est claire. Le noir vient d'un voile (::before) sur la page, le haut et l'encadré : la même opacité, partout au même instant.
+   Pas de transition de couleur de fond ici : elle prend du retard sur les voiles dès que le dessin de Bob occupe la machine. Le fond change d'un coup, une fois caché par le voile. */
+.wb::before,.wb .franc::before{content:"";position:fixed;inset:0;z-index:-1;background:#070a18;transition:opacity .9s;pointer-events:none}.wb .franc{position:relative;isolation:isolate}.wb .franc::before{position:absolute;border-radius:inherit;background:#0b1026}
+.wb,.wb .franc{transition:background-color 0s .9s,color .4s .25s}.wb footer{background:none;transition:color .4s .25s}.wb main :is(h2,h3,.freins p,.franc b){transition:color .4s .25s}
+.arrivee .wb::before,.arrivee .wb .franc::before{opacity:0}.arrivee .wb{background:var(--clair)}.arrivee .wb .franc{background:var(--ciel)}
+.arrivee .wb,.arrivee .wb :is(footer,.franc,.franc b),.arrivee .wb main .freins p{color:var(--encre)}.arrivee .wb .freins h3{color:#4a5790}
