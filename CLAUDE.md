@@ -1,0 +1,43 @@
+# Site de Thanks Bob : règles de travail
+
+Ce dépôt contient tout le site https://thanksbob.app/, et rien d'autre. L'application (web, ordinateur, iPhone) est dans `mcofirty/thanksbob` : une demande sur l'application ne se traite pas ici.
+
+## Travailler et publier
+
+- Tout est sur `main`, sans autre branche (demande du propriétaire). Un envoi sur `main` se publie tout seul si les essais passent.
+- Un changement visible se montre au propriétaire en images avant d'être envoyé sur `main`, puisque l'envoi le met en ligne.
+- Avant chaque envoi : `git pull --rebase origin main`, puis :
+
+      npm test          # règles, liens, traductions
+      npm run essai     # le site dans un vrai navigateur (demande Playwright : npm install)
+
+- Ne retirez pas un essai pour passer au vert : corrigez, ou dites ce qui ne passe pas.
+
+## Numéro du site
+
+- Il est dans `site/version.json`, s'écrit A.B.C, et n'a pas de lien avec ceux des applications. **A** : site refait. **B** : nouveauté (page, section, nouvel habillage). **C** : corrections. Quand un chiffre monte de 1, ceux de droite reviennent à 0.
+- Il avance à chaque envoi qui change `site/` ou `traductions/`. La session choisit le chiffre et dit pourquoi dans son message. Vérifier : `node outils/version.mjs origin/main`.
+
+## Où mettre les choses
+
+- Les pages s'écrivent en français, dans `site/*.html`. Leurs traductions vont dans `traductions/<langue>.json`, puis `npm run langues` refait les pages des cinq autres langues. Ne modifiez pas `site/en/`, `es/`, `de/`, `ja/`, `ko/` à la main.
+- `site/site.css` ou un script change : augmentez le numéro derrière son nom dans les pages (`site.css?20`), sinon les visiteurs gardent l'ancien.
+- Bob, le logo, les logos et la liste des IA viennent de l'application : `npm run app` les reprend. Ne les modifiez pas ici, la reprise suivante effacerait le changement. À lancer quand les IA proposées ou Bob changent ; chaque publication signale s'il y a un écart.
+- Les boutons de téléchargement mènent aux versions publiées par `mcofirty/thanksbob`. `site/site.js` lit le numéro dans le nom de la version : `v2.4.0`, ou `v2.4.4-wb3.0.0` quand Working Bob a le sien.
+- Les images montrent l'application dans un MacBook ou un iPhone, jamais l'application web. Elles sont faites dans le dépôt de l'application, branche `claude/photos-mac`, qui les range encore dans `docs/site/img/` : recopiez-les dans `site/img/`.
+- `ailleurs.js`, `404.html` et `sw.js` s'occupent des anciennes adresses et de l'application qui vivait ici autrefois : gardez-les.
+- Liens internes sans « .html ». Vers l'application, écrivez l'adresse complète, `https://app.thanksbob.app/`.
+
+## Choix du propriétaire
+
+- Thanks Bob est clair : bleus très pâles et sections au bleu de l'application, pas de fond blanc, pas d'étoiles autour de Bob. La nuit est réservée à Working Bob.
+- Bob ne se chatouille pas sur le site : c'est réservé à l'application.
+- Peu de texte, des affirmations précises et vérifiables. Pas de tableau comparatif ni de liste à cocher sur la page Working Bob.
+
+## À ne pas faire
+
+- Aucune clé secrète : ce dépôt est public.
+- Aucun script écrit dans une page, aucun `onclick` : les pages n'acceptent que des fichiers de script.
+- Pas de lien vers les dépôts ni de mention du code sur le site. Les IA sont open source, pas l'application.
+- Rien à vendre tant que l'abonnement est fermé dans l'application.
+- La page des mentions légales n'est liée nulle part tant qu'elle contient « À COMPLÉTER ».

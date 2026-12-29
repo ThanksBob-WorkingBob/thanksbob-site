@@ -1,7 +1,18 @@
 # Le site de Thanks Bob
 
-Ce dépôt publie le site https://thanksbob.app/. Rien ne s'écrit ici : les pages sont dans le dépôt principal, dossier `docs/site/`.
+Tout le site https://thanksbob.app/ est ici : pages, traductions, images, essais et publication. L'application est dans un autre dépôt (`mcofirty/thanksbob`), en ligne sur https://app.thanksbob.app/.
 
-Toutes les heures, « Actions », « Site » prend la dernière version et la publie si elle a changé. Pour ne pas attendre : « Run workflow ».
+| Dossier | Contenu |
+|---|---|
+| `site` | Le site, tel qu'il est publié. Pages françaises à la racine, autres langues dans `en`, `es`, `de`, `ja`, `ko` |
+| `traductions` | Les textes traduits, une langue par fichier |
+| `outils` | Pages traduites, liste des IA, reprise de l'application, numéro de version |
+| `essais` | Essais automatiques |
 
-L'application, elle, est publiée par le dépôt principal sur https://app.thanksbob.app/.
+Voir en local : `python3 -m http.server -d site`, puis http://localhost:8000.
+
+Publier : envoyer sur `main`. Les essais passent, puis le site part en ligne, en quelques minutes.
+
+## Droits
+
+Le site, le nom, le logo et le personnage de Bob restent la propriété de leurs auteurs : aucune licence libre. Les polices Outfit et Atkinson Hyperlegible Next sont sous licence OFL 1.1 (`site/OFL-outfit.txt`, `site/polices/OFL-atkinson.txt`). Les logos des IA et des applications appartiennent à leurs propriétaires.

@@ -1,38 +1,45 @@
 name: Site
+# Chaque envoi sur main passe les essais, puis se publie sur https://thanksbob.app/. Un essai raté : le site en ligne reste tel quel.
 on:
+  push: { branches: [main] }
+  pull_request:
   workflow_dispatch:
-    inputs:
-      branche: { description: 'Branche du dépôt principal', default: main }
-  schedule: [{ cron: '17 * * * *' }]
-permissions: { contents: write, pages: write, id-token: write }
-concurrency: { group: site, cancel-in-progress: false }
+permissions: { contents: read }
+concurrency: { group: "site-${{ github.ref }}", cancel-in-progress: false }
 jobs:
+  essais:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Le numéro du site avance avec lui
+        env: { VISEE: "${{ github.base_ref }}", AVANT: "${{ github.event.before }}" }
+        run: |
+          if [ -n "$VISEE" ]; then git fetch -q --depth=1 origin "$VISEE"; elif [ -n "$AVANT" ]; then git fetch -q --depth=1 origin "$AVANT" || exit 0; else exit 0; fi
+          node outils/version.mjs FETCH_HEAD
+      - name: Règles, liens et traductions
+        run: npm test
+      - name: Installer le navigateur d'essai
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Le site dans un vrai navigateur
+        run: npm run essai
+      - name: L'application a-t-elle changé depuis ?
+        continue-on-error: true
+        run: node outils/app.mjs --voir
   publier:
+    needs: essais
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions: { contents: read, pages: write, id-token: write }
     environment: { name: github-pages, url: 'https://thanksbob.app/' }
     steps:
       - uses: actions/checkout@v4
-        with: { path: ici }
-      - uses: actions/checkout@v4
-        with: { repository: mcofirty/thanksbob, ref: "${{ inputs.branche || 'main' }}", path: source, persist-credentials: false }
-      - id: site
-        name: Préparer le site
-        run: |
-          [ -f source/outils/vitrine.mjs ] || { echo "::notice::Pas encore de site à publier."; exit 0; }
-          node source/outils/vitrine.mjs "$PWD/sortie"
-          E=$(cd sortie && find . -type f | sort | xargs -d '\n' sha256sum | sha256sum | cut -c1-16)
-          if [ "$E" = "$(cat ici/publie.txt 2>/dev/null)" ] && [ "$GITHUB_EVENT_NAME" = schedule ]; then echo "Rien de nouveau."; exit 0; fi
-          echo "empreinte=$E" >> "$GITHUB_OUTPUT"
-      - if: steps.site.outputs.empreinte
-        uses: actions/upload-pages-artifact@v3
-        with: { path: sortie }
-      - if: steps.site.outputs.empreinte
-        uses: actions/deploy-pages@v4
-      # Garde la trace de ce qui est en ligne, et laisse le réveil horaire actif.
-      - if: steps.site.outputs.empreinte
-        working-directory: ici
-        run: |
-          echo "${{ steps.site.outputs.empreinte }}" > publie.txt; git add publie.txt
-          git diff --cached --quiet && exit 0
-          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Site publié"; git push -q
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - uses: actions/deploy-pages@v4

@@ -1,0 +1,14 @@
+{
+  "name": "thanksbob-site",
+  "private": true,
+  "type": "module",
+  "description": "Le site https://thanksbob.app/. Les pages n'ont ni dépendance ni étape de fabrication ; Playwright ne sert qu'aux essais.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"essais/*.test.mjs\"",
+    "essai": "node essais/navigateur.mjs",
+    "langues": "node outils/langues.mjs",
+    "app": "node outils/app.mjs"
+  },
+  "devDependencies": { "playwright": "^1.50.0" }
+}

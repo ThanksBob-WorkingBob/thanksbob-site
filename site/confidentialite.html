@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Confidentialité · Thanks Bob</title>
+<meta name="description" content="Ce que Thanks Bob garde sur votre appareil, ce qui en sort, vers qui, et comment tout effacer.">
+<meta name="theme-color" content="#e3eaff">
+<link rel="canonical" href="https://thanksbob.app/confidentialite">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="icon" href="favicon.ico?5" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="img/web-192.png?5"><link rel="apple-touch-icon" href="apple-touch-180.png?5">
+<link rel="preload" href="outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head><body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="haut bande">
+  <a class="logo" href="./"><img src="img/logo.svg" alt="Thanks Bob, retour au site" width="190" height="32"></a>
+  <nav aria-label="Sections"><a href="./">Accueil</a><a href="./#donnees">Vos données</a><a href="./#modeles">Les IA</a><a href="./#ecologie">Écologie</a><a href="abonnements">Abonnements</a><a href="a-propos">À propos</a></nav>
+  <a class="btn creux tl" href="./#bureau">Télécharger</a><a class="btn" href="https://app.thanksbob.app/">Essayer Thanks Bob</a>
+</header>
+
+<main id="contenu" class="bande texte">
+<div class="large">
+  <h1>Confidentialité</h1>
+  <p>Thanks Bob fait tourner l’IA sur votre appareil. Vos discussions n’ont donc pas besoin de partir ailleurs, et elles n’y partent pas. Cette page dit ce qui est gardé, où, et ce qui sort de l’appareil quand vous utilisez certaines fonctions.</p>
+  <p class="maj">Mise à jour le 28 décembre 2026. Cette page décrit l’application web publiée sur app.thanksbob.app et l’application pour ordinateur.</p>
+
+  <h2>Ce qui reste sur votre appareil</h2>
+  <ul>
+    <li>Vos discussions, vos souvenirs, vos profils et vos réglages.</li>
+    <li>Les documents et les photos que vous joignez. Ils sont lus sur l’appareil.</li>
+    <li>Les IA installées et, si vous l’activez, la dictée privée.</li>
+    <li>Le code du parent, gardé sous forme d’empreinte et jamais en clair.</li>
+  </ul>
+  <p>Tout cela est rangé dans le stockage de votre navigateur, ou de l’application sur ordinateur. Sans synchronisation, aucun serveur n’en reçoit de copie. Thanks Bob n’a aucun outil de mesure d’audience ni de publicité.</p>
+
+  <h2>Ce qui sort de l’appareil, et vers qui</h2>
+  <table>
+    <thead><tr><th>Quand</th><th>Ce qui part</th><th>Vers qui</th></tr></thead>
+    <tbody>
+      <tr><td>Vous ouvrez le site ou l’application</td><td>Votre adresse Internet, comme pour tout site</td><td>GitHub, qui héberge les pages et donne le numéro de la version à télécharger</td></tr>
+      <tr><td>Vous installez une IA</td><td>Votre adresse Internet. Aucun message</td><td>Hugging Face, qui héberge les fichiers des IA</td></tr>
+      <tr><td>Vous activez la dictée privée ou l’écoute d’un enregistrement</td><td>Votre adresse Internet, le temps du téléchargement</td><td>Hugging Face et jsDelivr</td></tr>
+      <tr><td>Vous utilisez la dictée rapide</td><td>Votre voix</td><td>L’éditeur de votre navigateur (Google pour Chrome, Apple pour Safari)</td></tr>
+      <tr><td>Vous choisissez une dictée en ligne, avec votre clé</td><td>Votre voix</td><td>Le service choisi : OpenAI, xAI, OpenRouter ou ElevenLabs</td></tr>
+      <tr><td>Vous lancez une recherche sur Internet</td><td>Les mots cherchés. Ni la discussion, ni vos documents</td><td>Exa, ou Parallel si Exa ne répond pas</td></tr>
+      <tr><td>Vous reliez une application (Google, Notion…)</td><td>Les demandes que vous validez</td><td>Cette application, directement depuis votre navigateur</td></tr>
+      <tr><td>Vous choisissez une IA de votre serveur</td><td>Vos messages et vos pièces jointes</td><td>Le serveur dont vous avez donné l’adresse</td></tr>
+      <tr><td>Vous choisissez Mistral 5 avec votre clé</td><td>Vos messages et vos pièces jointes</td><td>Mistral AI</td></tr>
+      <tr><td>Vous choisissez Claude ou GPT avec votre clé</td><td>Vos messages et vos pièces jointes. Dans Working Bob, aussi les parties du projet utiles à la demande et le résultat des commandes que vous acceptez. Pas les fichiers de mots de passe, comme .env</td><td>Anthropic ou OpenAI</td></tr>
+      <tr><td>Vous choisissez l’IA « Auto »</td><td>Rien de plus : la demande est classée sur votre appareil, puis part seulement vers l’IA choisie, si celle-ci est en ligne</td><td>L’IA choisie</td></tr>
+      <tr><td>Vous créez un compte Thanks Bob</td><td>Votre adresse mail</td><td>Supabase, qui tient les comptes, et le service qui envoie le mail de connexion</td></tr>
+      <tr><td>Vous activez la synchronisation entre vos appareils</td><td>Une copie chiffrée de vos discussions, de vos souvenirs et de quelques réglages. Ni vos photos, ni vos clés</td><td>Supabase, qui ne peut pas la lire sans votre code</td></tr>
+      <tr><td>Vous ouvrez un projet GitHub</td><td>La lecture des fichiers du projet, et les modifications que vous validez. Votre clé reste sur l’appareil</td><td>GitHub. Si vous utilisez une IA en ligne, elle reçoit aussi les fichiers utiles à votre demande</td></tr>
+      <tr><td>Un widget de l’iPhone va chercher un résultat sportif, la météo, un cours de bourse ou des actualités</td><td>L’équipe, la ville, la valeur ou le thème choisi</td><td>ESPN, Open-Meteo, Yahoo Finance ou Google Actualités</td></tr>
+      <tr><td>Vous reliez votre boîte mail aux widgets de l’iPhone</td><td>Votre adresse et votre mot de passe, par une connexion chiffrée. Ils restent aussi sur l’iPhone</td><td>Votre fournisseur de mail, sans passer par Thanks Bob</td></tr>
+      <tr><td>L’application pour ordinateur cherche une nouvelle version</td><td>Votre adresse Internet. Aucun message</td><td>GitHub</td></tr>
+    </tbody>
+  </table>
+  <p>Sans compte, sans recherche sur Internet et sans application reliée, rien d’autre que les téléchargements ne quitte l’appareil. Une fois l’IA installée, Thanks Bob marche sans Internet.</p>
+
+  <h2>Le compte</h2>
+  <p>Le compte est facultatif. Il contient votre adresse mail, et rien de vos discussions tant que la synchronisation est éteinte. Si vous vous connectez avec Google, Apple ou Microsoft, ce service nous transmet votre nom et votre adresse mail.</p>
+  <p>Vous supprimez votre compte dans l’application : tout en bas des Paramètres, « Supprimer mon compte ». La suppression est immédiate, et efface aussi la copie de synchronisation.</p>
+
+  <h2>La synchronisation</h2>
+  <p>Elle est éteinte tant que vous ne l’activez pas. Vos discussions et vos souvenirs sont chiffrés sur votre appareil, avec un code de 20 caractères que vous seul avez : il n’est jamais envoyé. Vous l’arrêtez ou vous supprimez la copie en ligne dans Paramètres, Compte, Synchronisation.</p>
+
+  <h2>Les profils enfants</h2>
+  <p>Un profil enfant n’a ni compte, ni recherche sur Internet, ni application reliée, ni lien cliquable. Il n’utilise que les IA installées que le parent a permises.</p>
+
+  <h2>Voir, emporter, effacer</h2>
+  <ul>
+    <li>Paramètres, Confidentialité, « Télécharger mes données » : un fichier avec vos discussions et vos souvenirs.</li>
+    <li>« Restaurer mes données » : relit ce fichier, sur cet appareil ou sur un autre.</li>
+    <li>« Effacer toutes mes discussions », ou un effacement automatique après 30 ou 90 jours.</li>
+    <li>« Effacer toutes les données de l’appareil » : discussions, souvenirs, profils et accès aux applications.</li>
+  </ul>
+  <p>Effacer les données du site dans votre navigateur efface aussi tout cela.</p>
+</div>
+</main>
+
+<footer class="bande">
+  <p class="large fin"><a href="./">Retour au site</a><a href="abonnements">Abonnements</a><a href="a-propos">À propos</a></p>
+</footer>
+<script src="site.js" defer></script>
+</body></html>
