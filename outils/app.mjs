@@ -1,7 +1,7 @@
 // Reprend de l'application ce que le site lui emprunte : Bob, le logo, les logos et la liste des IA.
 //   npm run app             prend la dernière version, puis refait les pages traduites
 //   npm run app -- --voir   dit seulement ce qui a changé, sans rien écrire
-// L'application vit dans le dépôt mcofirty/thanksbob, public. Pour lire une copie déjà là : APP=../thanksbob npm run app
+// L'application vit dans le dépôt ThanksBob-WorkingBob/workingbob-appPC, public. Pour lire une copie déjà là : APP=../thanksbob npm run app
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -19,7 +19,7 @@ let app = process.env.APP && resolve(process.env.APP), tmp;
 try {
   if (!app) {
     app = tmp = mkdtempSync(join(tmpdir(), 'app-')); const git = (...a) => execFileSync('git', a, { stdio: ['ignore', 'ignore', 'inherit'] });
-    git('clone', '-q', '--depth=1', '--filter=blob:none', '--sparse', 'https://github.com/mcofirty/thanksbob', app);
+    git('clone', '-q', '--depth=1', '--filter=blob:none', '--sparse', 'https://github.com/ThanksBob-WorkingBob/workingbob-appPC', app);
     git('-C', app, 'sparse-checkout', 'set', 'docs/js', 'docs/img', 'docs/polices');
   }
   const change = [], ecrire = (f, d) => { change.push(f); if (!voir) writeFileSync(SITE + f, d); };

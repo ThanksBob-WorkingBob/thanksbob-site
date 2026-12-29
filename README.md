@@ -1,6 +1,6 @@
 # Le site de Thanks Bob
 
-Tout le site https://thanksbob.app/ est ici : pages, traductions, images, essais et publication. L'application est dans un autre dépôt (`mcofirty/thanksbob`), en ligne sur https://app.thanksbob.app/.
+Tout le site https://thanksbob.app/ est ici : pages, traductions, images, essais et publication. L'application est dans un autre dépôt (`ThanksBob-WorkingBob/workingbob-appPC`), en ligne sur https://app.thanksbob.app/.
 
 | Dossier | Contenu |
 |---|---|

@@ -38,7 +38,7 @@ test('abonnement : tant qu’il est fermé dans l’application, le site l’ann
   assert.doesNotMatch(h, /href="[^"]*(stripe|checkout)|S’abonner<\/a>|data-a="abo/i, 'la page propose un achat alors que l’abonnement est fermé');
 });
 test('pas de lien vers les dépôts', () => {
-  for (const f of PAGES) assert.doesNotMatch(lire(f).replace(/github\.com\/mcofirty\/thanksbob\/(releases\/|blob\/main\/CONNEXIONS\.md)[^"]*/g, ''), /github\.com\/mcofirty/, f);   // téléchargements, et l'aide pour relier Google ou Microsoft
+  for (const f of PAGES) assert.doesNotMatch(lire(f).replace(/github\.com\/ThanksBob-WorkingBob\/workingbob-appPC\/(releases\/|blob\/main\/CONNEXIONS\.md)[^"]*/g, ''), /github\.com\/(mcofirty|ThanksBob-WorkingBob)/i, f);   // téléchargements, et l'aide pour relier Google ou Microsoft
 });
 test('polices : chaque police servie a sa licence à côté', () => { assert.ok(existsSync(SITE + 'polices/OFL-atkinson.txt') && existsSync(SITE + 'OFL-outfit.txt')); });
 test('numéro de version A.B.C', () => {
