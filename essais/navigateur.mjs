@@ -99,20 +99,15 @@ await etape('rien ne dépasse, dans chaque langue et sur chaque largeur', async 
   } }));
   assert.equal(n, 144); assert.deepEqual(mal, []);
 });
-await etape('le numéro à télécharger : une seule version, ou une par application', async () => {
-  for (const [tag, tb, wb] of [['v2.4.0', '2.4.0', '2.4.0'], ['v2.4.4-wb3.0.0', '2.4.4', '3.0.0']]) for (const [page, v] of [['', tb], ['workingbob', wb]]) {
-    const { p, ctx, soucis } = await ouvrir({ page, routes: c => c.route('https://api.github.com/**', r => r.fulfill({ json: { tag_name: tag, body: 'Fichier Mac : version 2.0.0.' }, headers: { 'Access-Control-Allow-Origin': '*' } })) });
-    const lu = os => p.locator(`[data-os=${os}] .ver`).first().innerText();
-    await p.waitForSelector('[data-os=win] .ver:not([hidden])'); assert.match(await lu('win'), new RegExp(v + '$'), page); assert.match(await lu('mac'), /2\.0\.0$/); assert.deepEqual(soucis, []); await ctx.close();
-  }
-});
-await etape('télécharger : l’installeur et l’application web dans la langue de la page', async () => {
-  const noms = ['ThanksBob', 'WorkingBob'].flatMap(a => ['Windows.exe', 'Linux.deb'].flatMap(f => ['', '-fr', '-en', '-ja'].map(l => `${a}-${f.replace('.', l + '.')}`)));
-  for (const [page, l, app, neuf] of [['', 'fr', 'ThanksBob', 1], ['en/', 'en', 'ThanksBob', 1], ['ja/workingbob', 'ja', 'WorkingBob', 1], ['en/', 'en', 'ThanksBob', 0]]) {
-    const { p, ctx, soucis } = await ouvrir({ page, routes: c => c.route('https://api.github.com/**', r => r.fulfill({ json: { tag_name: 'v2.7.0-wb4.4.0', body: '', assets: neuf ? noms.map(name => ({ name })) : [] }, headers: { 'Access-Control-Allow-Origin': '*' } })) });
-    await p.waitForSelector('[data-os=win] .ver:not([hidden])'); const vers = os => p.locator(`[data-os=${os}] a`).first().getAttribute('href').then(h => h.split('/').pop()), s = neuf ? '-' + l : '';
-    assert.deepEqual([await vers('win'), await vers('linux'), await vers('mac')], [`${app}-Windows${s}.exe`, `${app}-Linux${s}.deb`, 'ThanksBob-Mac.dmg']);
-    assert.deepEqual(await p.$$eval('a[href^="https://app.thanksbob.app/"]', a => [...new Set(a.map(x => x.search))]), page.includes('workingbob') && !await p.$('a[href^="https://app.thanksbob.app/"]') ? [] : ['?langue=' + l]); assert.deepEqual(soucis, []); await ctx.close();
+await etape('avant la sortie : l’adresse mail part vers la liste d’attente, dans la langue de la page', async () => {
+  for (const [page, l, tel] of [['', 'fr', 0], ['en/', 'en', 1], ['workingbob', 'fr', 1], ['ja/workingbob', 'ja', 0]]) {
+    let etat = 500; const recus = [];
+    const { p, ctx, soucis } = await ouvrir({ page, tel, routes: c => c.route('https://caztpugtctkskksrxgxv.supabase.co/rest/v1/rpc/prevenir', r => { recus.push(r.request().postDataJSON()); return r.fulfill({ status: etat, headers: { 'Access-Control-Allow-Origin': '*' } }); }) });
+    const vu = s => p.locator('#prevenir ' + s).isVisible(), envoyer = () => p.locator('#prevenir button').click();
+    await p.fill('#mail', 'pas une adresse'); await envoyer(); await pause(200); assert.equal(recus.length, 0, 'une adresse fausse ne part pas');
+    await p.fill('#mail', 'zoe@exemple.fr'); await envoyer(); await p.waitForSelector('#prevenir .rate:not([hidden])'); assert.ok(await vu('#mail'), 'après un échec, on peut réessayer'); assert.ok(!await vu('.recu'));
+    etat = 204; await envoyer(); await p.waitForSelector('#prevenir .recu:not([hidden])'); assert.ok(!await vu('.rate') && !await vu('#mail'));
+    assert.deepEqual(recus, Array(2).fill({ p_mail: 'zoe@exemple.fr', p_langue: l })); assert.deepEqual(soucis.filter(s => !/500/.test(s)), []); await ctx.close();
   }
 });
 await etape('anciennes adresses : /site/… et les pages inconnues mènent au bon endroit', async () => {

@@ -273,5 +273,16 @@
 "À 80 % de ce que l’IA peut garder en tête, Bob résume le début de la discussion avant de répondre. C’est un réglage à activer.": "At 80% of what the AI can keep in mind, Bob summarizes the start of the chat before answering. It is a setting you turn on.",
 "Le terminal et le navigateur sont à côté du code. Une capture d’écran se joint à votre message.": "The terminal and the browser sit next to the code. A screenshot attaches to your message.",
 "L’éditeur, le terminal, Git, le navigateur et la discussion tiennent dans une seule fenêtre.": "The editor, the terminal, Git, the browser and the chat fit in a single window.",
-"Une tâche planifiée part à heure fixe, tant que Working Bob est ouvert. Une notification vous prévient quand Bob a fini ou attend votre accord.": "A scheduled task runs at a set time, as long as Working Bob is open. A notification tells you when Bob has finished or is waiting for your approval."
+"Une tâche planifiée part à heure fixe, tant que Working Bob est ouvert. Une notification vous prévient quand Bob a fini ou attend votre accord.": "A scheduled task runs at a set time, as long as Working Bob is open. A notification tells you when Bob has finished or is waiting for your approval.",
+"Thanks Bob sort bientôt": "Thanks Bob is coming soon",
+"Working Bob sort bientôt": "Working Bob is coming soon",
+"Votre adresse mail": "Your email address",
+"Me prévenir": "Notify me",
+"Me prévenir de la sortie": "Notify me at launch",
+"C’est noté. Vous recevrez un mail le jour de la sortie.": "You’re on the list. You’ll get an email on launch day.",
+"Votre adresse n’a pas pu être enregistrée. Réessayez dans un instant.": "Your address couldn’t be saved. Please try again in a moment.",
+"Un seul mail, le jour de la sortie.": "Just one email, on launch day.",
+"À la sortie : dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "At launch: in the browser, on Windows and on Linux. Not yet in the Mac app.",
+"Bientôt sur votre ordinateur": "Coming soon to your computer",
+"Thanks Bob arrive sur Windows, Mac et Linux. Sur Mac, il faudra macOS 26.": "Thanks Bob is coming to Windows, Mac and Linux. On a Mac, you’ll need macOS 26."
 }

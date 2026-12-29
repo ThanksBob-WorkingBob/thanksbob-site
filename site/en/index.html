@@ -4,7 +4,7 @@
 <title>Thanks Bob, the AI that stays with you</title>
 <meta name="description" content="Bob writes, translates and explains, right on your phone or computer. Free, and no internet needed once installed.">
 <meta name="theme-color" content="#e3eaff">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.github.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://caztpugtctkskksrxgxv.supabase.co; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <link rel="canonical" href="https://thanksbob.app/en/">
 <link rel="alternate" hreflang="fr" href="https://thanksbob.app/">
 <link rel="alternate" hreflang="en" href="https://thanksbob.app/en/">
@@ -21,19 +21,19 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.ico?5" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/web-192.png?5"><link rel="apple-touch-icon" href="../apple-touch-180.png?5">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?23">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?24">
 <script src="../passage.js?6"></script>
 </head><body>
 <a class="saut" href="#contenu">Skip to content</a>
 
 <header class="haut bande">
   <details class="menu"><summary><i aria-hidden="true"></i>Menu</summary>
-    <nav aria-label="Menu"><a href="./" aria-current="page">Home</a><a href="#donnees">Your data</a><a href="#modeles">The AIs</a><a href="#ecologie">Environment</a><a href="workingbob">Working Bob</a><a href="abonnements">Subscriptions</a><a href="a-propos">About</a><a href="#bureau">Download for your computer</a><a class="btn" href="https://app.thanksbob.app/">Try Thanks Bob</a><nav class="langues" aria-label="Langue"><a href="../" lang="fr" hreflang="fr">Français</a><a href="../en/" lang="en" hreflang="en" aria-current="true">English</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></nav></nav>
+    <nav aria-label="Menu"><a href="./" aria-current="page">Home</a><a href="#donnees">Your data</a><a href="#modeles">The AIs</a><a href="#ecologie">Environment</a><a href="workingbob">Working Bob</a><a href="abonnements">Subscriptions</a><a href="a-propos">About</a><a class="btn" href="#prevenir">Notify me</a><nav class="langues" aria-label="Langue"><a href="../" lang="fr" hreflang="fr">Français</a><a href="../en/" lang="en" hreflang="en" aria-current="true">English</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></nav></nav>
   </details>
   <a class="logo" href="./"><img src="../img/logo.svg" alt="Thanks Bob" width="190" height="32"></a>
   <nav aria-label="Sections"><a href="./" aria-current="page">Home</a><a href="#donnees">Your data</a><a href="#modeles">The AIs</a><a href="#ecologie">Environment</a><a href="workingbob">Working Bob</a><a href="abonnements">Subscriptions</a><a href="a-propos">About</a></nav>
   <details class="menu lang"><summary><b class="ici">English</b></summary><nav class="langues" aria-label="Langue"><a href="../" lang="fr" hreflang="fr">Français</a><a href="../en/" lang="en" hreflang="en" aria-current="true">English</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></nav></details>
-  <a class="btn creux tl" href="#bureau">Download</a><a class="btn" href="https://app.thanksbob.app/">Try Thanks Bob</a>
+  <a class="btn" href="#prevenir">Notify me</a>
 </header>
 
 <main id="contenu">
@@ -41,12 +41,19 @@
   <div class="mots">
     <h1>The AI that stays with you</h1>
     <p>Bob writes, translates and explains, right on your phone or computer. It’s free, and it works even without internet.</p>
-    <div class="surtel">
-      <a class="btn" href="https://app.thanksbob.app/">Use it right now</a>
-      <p class="bientot"><img src="../img/apps/apple.svg" alt="" width="26" height="26"><span><b>Coming soon to the App Store</b>In the meantime, open it right from this website.</span></p>
-    </div>
-    <div class="boutons surpc"><a class="btn" href="https://app.thanksbob.app/">Try Thanks Bob</a></div>
-    <a class="qr surpc" href="https://app.thanksbob.app/"><img src="../img/qr.svg" alt="QR code that opens Thanks Bob" width="148" height="148"><span><b>On your phone</b>Open the camera, point it at this square, then tap the link that appears.</span></a>
+    <form class="prevenir" id="prevenir">
+      <p class="sort">Thanks Bob is coming soon</p>
+      <div class="champs">
+        <label for="mail">Your email address</label>
+        <input id="mail" name="mail" type="email" autocomplete="email" maxlength="254" required>
+        <button class="btn">Notify me</button>
+      </div>
+      <div role="status">
+        <p class="recu" hidden>You’re on the list. You’ll get an email on launch day.</p>
+        <p class="rate" hidden>Your address couldn’t be saved. Please try again in a moment.</p>
+      </div>
+      <p class="petit">Just one email, on launch day. <a href="../confidentialite" hreflang="fr">Privacy</a></p>
+    </form>
   </div>
   <div class="bob" id="arme"><img src="../img/bob.webp" alt="Bob, a small blue plush creature, waves hello to you" width="1280" height="1280" fetchpriority="high"></div>
 </section></div>
@@ -163,7 +170,7 @@
     <div>
       <h2>A profile for your children</h2>
       <p>Give them their own profile. You choose which AIs they can use and how much time they get each day.</p>
-      <p class="note">Available in the browser, on Windows and on Linux. Not yet in the Mac app.</p>
+      <p class="note">At launch: in the browser, on Windows and on Linux. Not yet in the Mac app.</p>
     </div>
     <dl>
       <dt>No internet in conversations</dt><dd>No searches, no connected apps, no links to tap.</dd>
@@ -191,15 +198,10 @@
 <section class="bande clair" id="bureau">
   <div class="large deux">
     <div>
-      <h2>Download Bob on your computer</h2>
-      
-      <ul class="tele" id="tele">
-        <li data-os="win"><a class="btn trait" href="https://github.com/ThanksBob-WorkingBob/workingbob-appPC/releases/latest/download/ThanksBob-Windows.exe">Download for Windows</a><p class="ver" hidden>Version <b></b></p><p>If a blue message appears, click “More info”, then “Run anyway”.</p></li>
-        <li data-os="mac"><a class="btn trait" href="https://github.com/ThanksBob-WorkingBob/workingbob-appPC/releases/latest/download/ThanksBob-Mac.dmg">Download for Mac</a><p class="ver" hidden>Version <b></b></p><p>You need an up-to-date Mac (macOS 26). Open the file, drag Thanks Bob to Applications, then open it. If it’s blocked, go to System Settings, Privacy & Security, then “Open Anyway”.</p></li>
-        <li data-os="linux"><a class="btn trait" href="https://github.com/ThanksBob-WorkingBob/workingbob-appPC/releases/latest/download/ThanksBob-Linux.deb">Download for Linux</a><p class="ver" hidden>Version <b></b></p><p>For Ubuntu and Debian. Open the file, then click Install.</p></li>
-      </ul>
+      <h2>Coming soon to your computer</h2>
+      <p>Thanks Bob is coming to Windows, Mac and Linux. On a Mac, you’ll need macOS 26.</p>
+      <div class="boutons"><a class="btn" href="#prevenir">Notify me at launch</a></div>
       <p class="plus"><a href="workingbob">Do you write code? Meet Working Bob</a></p>
-      <p class="pourquoi">Your computer may show a warning: Microsoft and Apple have not approved Thanks Bob yet.</p>
     </div>
     <figure><img src="../img/mac-accueil-en.webp" alt="The Thanks Bob home screen on a MacBook" width="2000" height="1144" loading="lazy"></figure>
   </div>
@@ -209,10 +211,10 @@
 
 <footer class="bande">
   <div class="large pied">
-    <div><h2>Your AI, your rules</h2><a class="btn" href="https://app.thanksbob.app/">Try Thanks Bob</a></div>
+    <div><h2>Your AI, your rules</h2><a class="btn" href="#prevenir">Notify me at launch</a></div>
     <img src="../img/bob.webp" alt="" width="1280" height="1280" loading="lazy">
   </div>
   <p class="large fin"><a href="workingbob">Working Bob</a><a href="abonnements">Subscriptions</a><a href="a-propos">About</a><a href="../confidentialite" hreflang="fr">Privacy</a> The logos and names of the AIs and apps belong to their owners.</p>
 </footer>
-<script src="../site.js?6" defer></script><script src="../guerrier.js?9" type="module"></script>
+<script src="../site.js?7" defer></script><script src="../guerrier.js?9" type="module"></script>
 </body></html>

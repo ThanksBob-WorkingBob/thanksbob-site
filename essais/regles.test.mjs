@@ -37,6 +37,9 @@ test('abonnement : tant qu’il est fermé dans l’application, le site l’ann
   const h = lire('abonnements.html'); assert.match(h, /Bientôt disponible/);
   assert.doesNotMatch(h, /href="[^"]*(stripe|checkout)|S’abonner<\/a>|data-a="abo/i, 'la page propose un achat alors que l’abonnement est fermé');
 });
+test('avant la sortie : aucune page ne mène à l’application ni aux téléchargements, toutes proposent d’être prévenu', () => {
+  for (const f of PAGES) { const h = lire(f); assert.doesNotMatch(h, /href="[^"]*(app\.thanksbob\.app|\/releases\/|thanksbob:)/, f); if (!/confidentialite|mentions/.test(f)) assert.match(h, /#prevenir"/, f); }
+});
 test('pas de lien vers les dépôts', () => {
   for (const f of PAGES) assert.doesNotMatch(lire(f).replace(/github\.com\/ThanksBob-WorkingBob\/workingbob-appPC\/(releases\/|blob\/main\/CONNEXIONS\.md)[^"]*/g, ''), /github\.com\/(mcofirty|ThanksBob-WorkingBob)/i, f);   // téléchargements, et l'aide pour relier Google ou Microsoft
 });

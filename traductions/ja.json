@@ -273,5 +273,16 @@
 "À 80 % de ce que l’IA peut garder en tête, Bob résume le début de la discussion avant de répondre. C’est un réglage à activer.": "AIが覚えていられる量の80%に達すると、Bobは答える前に会話の冒頭を要約します。この設定は自分で有効にします。",
 "Le terminal et le navigateur sont à côté du code. Une capture d’écran se joint à votre message.": "ターミナルとブラウザは、コードのすぐ横にあります。スクリーンショットをメッセージに添付できます。",
 "L’éditeur, le terminal, Git, le navigateur et la discussion tiennent dans une seule fenêtre.": "エディタ、ターミナル、Git、ブラウザ、会話が、ひとつのウィンドウに収まります。",
-"Une tâche planifiée part à heure fixe, tant que Working Bob est ouvert. Une notification vous prévient quand Bob a fini ou attend votre accord.": "予約タスクは、Working Bobを開いている間、決まった時刻に実行されます。Bobが作業を終えたとき、または承認を待っているときは、通知でお知らせします。"
+"Une tâche planifiée part à heure fixe, tant que Working Bob est ouvert. Une notification vous prévient quand Bob a fini ou attend votre accord.": "予約タスクは、Working Bobを開いている間、決まった時刻に実行されます。Bobが作業を終えたとき、または承認を待っているときは、通知でお知らせします。",
+"Thanks Bob sort bientôt": "Thanks Bob、まもなく公開",
+"Working Bob sort bientôt": "Working Bob、まもなく公開",
+"Votre adresse mail": "メールアドレス",
+"Me prévenir": "通知を受け取る",
+"Me prévenir de la sortie": "公開の通知を受け取る",
+"C’est noté. Vous recevrez un mail le jour de la sortie.": "登録しました。公開日にメールでお知らせします。",
+"Votre adresse n’a pas pu être enregistrée. Réessayez dans un instant.": "メールアドレスを登録できませんでした。少し待ってからもう一度お試しください。",
+"Un seul mail, le jour de la sortie.": "お送りするのは、公開日の1通だけです。",
+"À la sortie : dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "公開時はブラウザ、Windows、Linuxで使えます。Mac版アプリにはまだありません。",
+"Bientôt sur votre ordinateur": "まもなくパソコンにも",
+"Thanks Bob arrive sur Windows, Mac et Linux. Sur Mac, il faudra macOS 26.": "Thanks BobはWindows、Mac、Linuxに登場します。MacではmacOS 26が必要です。"
 }

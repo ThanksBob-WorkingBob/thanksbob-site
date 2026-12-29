@@ -139,7 +139,7 @@ html:not(.arrivee) .wb .haut .logo img,.retour .haut .logo img{content:url(img/w
 @media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-group(*){animation-duration:.45s}::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}#arme{view-transition-name:bob}.haut{view-transition-name:haut}::view-transition-group(haut){z-index:2}
 .scene .mots{view-transition-name:mots}::view-transition-group(mots){animation:none}::view-transition-old(mots){height:auto;animation:part .16s ease-in both}::view-transition-new(mots){height:auto;animation:vient .34s ease-out .16s both}}
 @keyframes part{to{opacity:0;transform:translateX(-14px)}}@keyframes vient{from{opacity:0;transform:translateX(14px)}}
-.wb h1{font-size:clamp(2.4rem,4.7vw,4rem)}#telecharger{scroll-margin-top:110px}@media(max-width:640px){#famille .deux{grid-template-columns:minmax(0,1fr)}}
+.wb h1{font-size:clamp(2.4rem,4.7vw,4rem)}#prevenir{scroll-margin-top:110px}@media(max-width:640px){#famille .deux{grid-template-columns:minmax(0,1fr)}}
 /* À propos : le récit à côté du titre, Bob sur fond de nuit, puis les valeurs. */
 .recit p{font-size:clamp(1.15rem,1.5vw,1.3rem)}.recit p+p,.recit h2+p{margin-top:1.2rem}.qui{align-items:center}.qui img{width:min(100%,440px);margin-inline:auto}.qui dd{color:inherit}.valeurs{margin-top:clamp(28px,4vw,48px)}.valeurs .plus{margin-top:1rem}
 @media(max-width:900px){.deux:has(.recit){grid-template-columns:minmax(0,1fr)}.qui figure{order:-1}.qui img{width:min(70%,300px)}}
@@ -169,3 +169,8 @@ body:has(.scene):not(.wb) :is(dd,.note,.plus a,.trait){transition:color .4s .25s
 .retour body:has(.scene) :is(.rep,.trio li,.relais,.vers li,.toutes .ia){background:#141b3d}
 /* On entre dans .arrivee ou .retour d'un coup, même par le bouton « précédent » ; seule la sortie est animée. */
 .arrivee .wb::before,.arrivee .wb .franc::before,.arrivee .scene::before,.retour .scene::before,.retour body:has(.scene) :is(main>.bande,footer,.rep,.trio li,.relais,.vers li,.toutes .ia)::before{transition:none}
+/* Avant la sortie : l'adresse mail à prévenir, en haut des deux accueils. */
+.prevenir{margin-top:2rem;max-width:480px}.mots .prevenir p{margin-top:.8rem;max-width:none;font-size:1.1rem}.mots .prevenir .sort{font:600 clamp(1.5rem,2.2vw,1.9rem)/1.15 Outfit,"Atkinson Hyperlegible Next",sans-serif;margin:0}
+.champs{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 10px;margin-top:1rem}.champs label{grid-column:1/-1;font-weight:600}.champs input{font:inherit;min-height:52px;padding:.6rem 1.3rem;border:2px solid #6b78b8;border-radius:99px;background:#fff;color:var(--encre)}.champs .btn:disabled{opacity:.6;cursor:default}
+.mots .prevenir .petit{font-size:1rem}.mots .prevenir .recu{font-weight:600}
+@media(max-width:640px){.prevenir{width:100%;margin-inline:auto}.champs{text-align:left}}@media(max-width:420px){.champs{grid-template-columns:minmax(0,1fr)}}

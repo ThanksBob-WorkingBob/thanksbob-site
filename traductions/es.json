@@ -273,5 +273,16 @@
 "À 80 % de ce que l’IA peut garder en tête, Bob résume le début de la discussion avant de répondre. C’est un réglage à activer.": "Al 80 % de lo que la IA puede retener, Bob resume el principio de la conversación antes de responder. Es un ajuste que hay que activar.",
 "Le terminal et le navigateur sont à côté du code. Une capture d’écran se joint à votre message.": "El terminal y el navegador están junto al código. Una captura de pantalla se adjunta a su mensaje.",
 "L’éditeur, le terminal, Git, le navigateur et la discussion tiennent dans une seule fenêtre.": "El editor, el terminal, Git, el navegador y la conversación caben en una sola ventana.",
-"Une tâche planifiée part à heure fixe, tant que Working Bob est ouvert. Une notification vous prévient quand Bob a fini ou attend votre accord.": "Una tarea programada sale a una hora fija, mientras Working Bob esté abierto. Una notificación le avisa cuando Bob ha terminado o espera su aprobación."
+"Une tâche planifiée part à heure fixe, tant que Working Bob est ouvert. Une notification vous prévient quand Bob a fini ou attend votre accord.": "Una tarea programada sale a una hora fija, mientras Working Bob esté abierto. Una notificación le avisa cuando Bob ha terminado o espera su aprobación.",
+"Thanks Bob sort bientôt": "Thanks Bob llega pronto",
+"Working Bob sort bientôt": "Working Bob llega pronto",
+"Votre adresse mail": "Su correo electrónico",
+"Me prévenir": "Avisarme",
+"Me prévenir de la sortie": "Avisarme del lanzamiento",
+"C’est noté. Vous recevrez un mail le jour de la sortie.": "Anotado. Recibirá un correo el día del lanzamiento.",
+"Votre adresse n’a pas pu être enregistrée. Réessayez dans un instant.": "No se ha podido guardar su correo. Inténtelo de nuevo en un momento.",
+"Un seul mail, le jour de la sortie.": "Un solo correo, el día del lanzamiento.",
+"À la sortie : dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "En el lanzamiento: en el navegador, en Windows y en Linux. Todavía no en la aplicación para Mac.",
+"Bientôt sur votre ordinateur": "Pronto en su computadora",
+"Thanks Bob arrive sur Windows, Mac et Linux. Sur Mac, il faudra macOS 26.": "Thanks Bob llega a Windows, Mac y Linux. En Mac, hará falta macOS 26."
 }

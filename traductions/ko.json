@@ -273,5 +273,16 @@
 "À 80 % de ce que l’IA peut garder en tête, Bob résume le début de la discussion avant de répondre. C’est un réglage à activer.": "AI가 기억할 수 있는 양의 80%에 이르면, Bob이 답하기 전에 대화의 앞부분을 요약합니다. 직접 켜야 하는 설정입니다.",
 "Le terminal et le navigateur sont à côté du code. Une capture d’écran se joint à votre message.": "터미널과 브라우저가 코드 바로 옆에 있습니다. 스크린샷을 메시지에 첨부할 수 있습니다.",
 "L’éditeur, le terminal, Git, le navigateur et la discussion tiennent dans une seule fenêtre.": "편집기, 터미널, Git, 브라우저, 대화가 한 창에 들어갑니다.",
-"Une tâche planifiée part à heure fixe, tant que Working Bob est ouvert. Une notification vous prévient quand Bob a fini ou attend votre accord.": "예약 작업은 Working Bob이 열려 있는 동안 정해진 시간에 실행됩니다. Bob이 작업을 마치거나 승인을 기다릴 때 알림으로 알려 줍니다."
+"Une tâche planifiée part à heure fixe, tant que Working Bob est ouvert. Une notification vous prévient quand Bob a fini ou attend votre accord.": "예약 작업은 Working Bob이 열려 있는 동안 정해진 시간에 실행됩니다. Bob이 작업을 마치거나 승인을 기다릴 때 알림으로 알려 줍니다.",
+"Thanks Bob sort bientôt": "Thanks Bob이 곧 나와요",
+"Working Bob sort bientôt": "Working Bob이 곧 나와요",
+"Votre adresse mail": "이메일 주소",
+"Me prévenir": "알림 받기",
+"Me prévenir de la sortie": "출시 알림 받기",
+"C’est noté. Vous recevrez un mail le jour de la sortie.": "등록했어요. 출시일에 이메일로 알려 드릴게요.",
+"Votre adresse n’a pas pu être enregistrée. Réessayez dans un instant.": "주소를 저장하지 못했어요. 잠시 후 다시 시도해 주세요.",
+"Un seul mail, le jour de la sortie.": "출시일에 한 통만 보내 드려요.",
+"À la sortie : dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "출시 때 브라우저, Windows, Linux에서 쓸 수 있어요. Mac 앱에는 아직 없어요.",
+"Bientôt sur votre ordinateur": "곧 컴퓨터에서도",
+"Thanks Bob arrive sur Windows, Mac et Linux. Sur Mac, il faudra macOS 26.": "Thanks Bob이 Windows, Mac, Linux에 나와요. Mac에서는 macOS 26이 필요해요."
 }

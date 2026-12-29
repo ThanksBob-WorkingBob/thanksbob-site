@@ -273,5 +273,16 @@
 "À 80 % de ce que l’IA peut garder en tête, Bob résume le début de la discussion avant de répondre. C’est un réglage à activer.": "Bei 80 % dessen, was die KI behalten kann, fasst Bob den Anfang des Gesprächs zusammen, bevor er antwortet. Diese Einstellung schalten Sie selbst ein.",
 "Le terminal et le navigateur sont à côté du code. Une capture d’écran se joint à votre message.": "Terminal und Browser liegen direkt neben dem Code. Ein Screenshot lässt sich an Ihre Nachricht anhängen.",
 "L’éditeur, le terminal, Git, le navigateur et la discussion tiennent dans une seule fenêtre.": "Editor, Terminal, Git, Browser und Gespräch passen in ein einziges Fenster.",
-"Une tâche planifiée part à heure fixe, tant que Working Bob est ouvert. Une notification vous prévient quand Bob a fini ou attend votre accord.": "Eine geplante Aufgabe startet zur festen Uhrzeit, solange Working Bob geöffnet ist. Eine Benachrichtigung meldet, wenn Bob fertig ist oder auf Ihre Zustimmung wartet."
+"Une tâche planifiée part à heure fixe, tant que Working Bob est ouvert. Une notification vous prévient quand Bob a fini ou attend votre accord.": "Eine geplante Aufgabe startet zur festen Uhrzeit, solange Working Bob geöffnet ist. Eine Benachrichtigung meldet, wenn Bob fertig ist oder auf Ihre Zustimmung wartet.",
+"Thanks Bob sort bientôt": "Thanks Bob erscheint bald",
+"Working Bob sort bientôt": "Working Bob erscheint bald",
+"Votre adresse mail": "Ihre E-Mail-Adresse",
+"Me prévenir": "Benachrichtigen",
+"Me prévenir de la sortie": "Zum Start benachrichtigen",
+"C’est noté. Vous recevrez un mail le jour de la sortie.": "Notiert. Sie erhalten am Tag der Veröffentlichung eine E-Mail.",
+"Votre adresse n’a pas pu être enregistrée. Réessayez dans un instant.": "Ihre Adresse konnte nicht gespeichert werden. Versuchen Sie es gleich noch einmal.",
+"Un seul mail, le jour de la sortie.": "Nur eine E-Mail, am Tag der Veröffentlichung.",
+"À la sortie : dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "Zum Start: im Browser, unter Windows und unter Linux. Noch nicht in der Mac-App.",
+"Bientôt sur votre ordinateur": "Bald auf Ihrem Computer",
+"Thanks Bob arrive sur Windows, Mac et Linux. Sur Mac, il faudra macOS 26.": "Thanks Bob kommt für Windows, Mac und Linux. Auf dem Mac ist macOS 26 nötig."
 }

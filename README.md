@@ -8,6 +8,7 @@ Tout le site https://thanksbob.app/ est ici : pages, traductions, images, essais
 | `traductions` | Les textes traduits, une langue par fichier |
 | `outils` | Pages traduites, liste des IA, reprise de l'application, numéro de version |
 | `essais` | Essais automatiques |
+| `supabase` | La liste d'attente avant la sortie, à coller dans Supabase |
 
 Voir en local : `python3 -m http.server -d site`, puis http://localhost:8000.
 
