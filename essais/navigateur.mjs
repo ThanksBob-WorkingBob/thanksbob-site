@@ -106,6 +106,15 @@ await etape('le numéro à télécharger : une seule version, ou une par applica
     await p.waitForSelector('[data-os=win] .ver:not([hidden])'); assert.match(await lu('win'), new RegExp(v + '$'), page); assert.match(await lu('mac'), /2\.0\.0$/); assert.deepEqual(soucis, []); await ctx.close();
   }
 });
+await etape('télécharger : l’installeur et l’application web dans la langue de la page', async () => {
+  const noms = ['ThanksBob', 'WorkingBob'].flatMap(a => ['Windows.exe', 'Linux.deb'].flatMap(f => ['', '-fr', '-en', '-ja'].map(l => `${a}-${f.replace('.', l + '.')}`)));
+  for (const [page, l, app, neuf] of [['', 'fr', 'ThanksBob', 1], ['en/', 'en', 'ThanksBob', 1], ['ja/workingbob', 'ja', 'WorkingBob', 1], ['en/', 'en', 'ThanksBob', 0]]) {
+    const { p, ctx, soucis } = await ouvrir({ page, routes: c => c.route('https://api.github.com/**', r => r.fulfill({ json: { tag_name: 'v2.7.0-wb4.4.0', body: '', assets: neuf ? noms.map(name => ({ name })) : [] }, headers: { 'Access-Control-Allow-Origin': '*' } })) });
+    await p.waitForSelector('[data-os=win] .ver:not([hidden])'); const vers = os => p.locator(`[data-os=${os}] a`).first().getAttribute('href').then(h => h.split('/').pop()), s = neuf ? '-' + l : '';
+    assert.deepEqual([await vers('win'), await vers('linux'), await vers('mac')], [`${app}-Windows${s}.exe`, `${app}-Linux${s}.deb`, 'ThanksBob-Mac.dmg']);
+    assert.deepEqual(await p.$$eval('a[href^="https://app.thanksbob.app/"]', a => [...new Set(a.map(x => x.search))]), page.includes('workingbob') && !await p.$('a[href^="https://app.thanksbob.app/"]') ? [] : ['?langue=' + l]); assert.deepEqual(soucis, []); await ctx.close();
+  }
+});
 await etape('anciennes adresses : /site/… et les pages inconnues mènent au bon endroit', async () => {
   const f = await readFile(SITE + 'ailleurs.js', 'utf8'), va = (pathname, search = '') => { let u; new Function('location', f)({ pathname, search, hash: '', replace: x => { u = x; } }); return u; };
   assert.equal(va('/site/workingbob.html'), '/workingbob.html'); assert.equal(va('/site/'), '/'); assert.equal(va('/rien'), '/'); assert.equal(va('/admin/x'), 'https://app.thanksbob.app/admin/');
