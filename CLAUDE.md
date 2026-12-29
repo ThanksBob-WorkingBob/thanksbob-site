@@ -25,6 +25,7 @@ Ce dépôt contient tout le site https://thanksbob.app/, et rien d'autre. L'appl
 - Bob, le logo, les logos et la liste des IA viennent de l'application : `npm run app` les reprend. Ne les modifiez pas ici, la reprise suivante effacerait le changement. À lancer quand les IA proposées ou Bob changent ; chaque publication signale s'il y a un écart.
 - Les boutons de téléchargement mènent aux versions publiées par `ThanksBob-WorkingBob/workingbob-appPC`. `site/site.js` lit le numéro dans le nom de la version : `v2.4.0`, ou `v2.4.4-wb3.0.0` quand Working Bob a le sien.
 - Les images montrent l'application dans un MacBook ou un iPhone, jamais l'application web. Elles sont faites dans le dépôt de l'application, branche `claude/photos-mac`, qui les range encore dans `docs/site/img/` : recopiez-les dans `site/img/`.
+- `site/img/mail/` sert aux mails de compte (`supabase/mails/`, dépôt de l'application), même si aucune page ne les montre. Ne les renommez pas et ne les retirez pas : les mails déjà reçus les affichent encore.
 - `ailleurs.js`, `404.html` et `sw.js` s'occupent des anciennes adresses et de l'application qui vivait ici autrefois : gardez-les.
 - Liens internes sans « .html ». Vers l'application, écrivez l'adresse complète, `https://app.thanksbob.app/`.
 
