@@ -33,6 +33,7 @@ Ce dépôt contient tout le site https://thanksbob.app/, et rien d'autre. L'appl
 
 - Thanks Bob est clair : bleus très pâles et sections au bleu de l'application, pas de fond blanc, pas d'étoiles autour de Bob. La nuit est réservée à Working Bob.
 - Bob ne se chatouille pas sur le site : c'est réservé à l'application.
+- Le guerrier ne combat pas le code sur le site (`img/combat.webm`) : c'est réservé à l'application.
 - Peu de texte, des affirmations précises et vérifiables. Pas de tableau comparatif ni de liste à cocher sur la page Working Bob.
 
 ## À ne pas faire

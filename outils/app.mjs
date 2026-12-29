@@ -11,7 +11,7 @@ import { aJour } from './ias.mjs';
 
 const R = new URL('..', import.meta.url).pathname, SITE = R + 'site/', voir = process.argv.includes('--voir');
 // Les fichiers du site qui viennent de l'application, au même endroit que dans son dossier docs/. Tout le reste est au site.
-const COMMUNS = ['enseigne.css', 'favicon.ico', 'apple-touch-180.png', 'js/bob.js', 'js/enseigne.js', 'js/images.js', 'img/combat.webm', 'img/web-192.png', 'img/apps/apple.svg',
+const COMMUNS = ['enseigne.css', 'favicon.ico', 'apple-touch-180.png', 'js/bob.js', 'js/enseigne.js', 'js/images.js', 'img/web-192.png', 'img/apps/apple.svg',
   ...['polices', 'img/ia'].flatMap(d => readdirSync(SITE + d).map(f => `${d}/${f}`)),
   ...readdirSync(SITE + 'img').filter(f => /^bob(-|\.)|^guerrier(-(corps|pieces|visages|sabre))?\.webp$|^working-bob-(180|192|onglet)\./.test(f)).map(f => 'img/' + f)];
 
