@@ -166,6 +166,6 @@ body:has(.scene):not(.wb) :is(.rep,.trio li,.relais,.vers li,.toutes .ia)::befor
 body:has(.scene):not(.wb) :is(dd,.note,.plus a,.trait){transition:color .4s .25s,box-shadow .4s .25s,background .15s}
 .retour body:has(.scene){background:#070a18}.retour body:has(.scene) :is(main>.bande,footer,.rep,.trio li,.relais,.vers li,.toutes .ia){color:#dde3ff}.retour body:has(.scene) :is(main>.bande,footer,.rep,.trio li,.relais,.vers li,.toutes .ia)::before{opacity:1}
 .retour body:has(.scene) :is(dd,.note){color:#a3aed8}.retour body:has(.scene) .plus a{color:#a9b7ff}.retour body:has(.scene) main .trait{color:#dde3ff;box-shadow:inset 0 0 0 2px #5468c9}.retour .bientot img{filter:brightness(0) invert(1)}
-.retour body:has(.scene) :is(.rep,.trio li,.relais,.vers li,.toutes .ia){background:#141b3d}.retour body:has(.scene) .vers li,body:has(.scene):not(.wb) .vers li::before{background:#070a18}
+.retour body:has(.scene) :is(.rep,.trio li,.relais,.vers li,.toutes .ia){background:#141b3d}
 /* On entre dans .arrivee ou .retour d'un coup, même par le bouton « précédent » ; seule la sortie est animée. */
 .arrivee .wb::before,.arrivee .wb .franc::before,.arrivee .scene::before,.retour .scene::before,.retour body:has(.scene) :is(main>.bande,footer,.rep,.trio li,.relais,.vers li,.toutes .ia)::before{transition:none}
