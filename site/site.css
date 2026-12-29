@@ -152,4 +152,7 @@ html:not(.arrivee) .wb .haut .logo img,.retour .haut .logo img{content:url(img/w
 .haut,.scene .hero{color:var(--encre)}.haut,.scene .hero,.wb .scene .mots :is(p,a){transition:color .4s .25s,box-shadow .4s .25s}
 .wb .haut,.wb .scene .hero,.retour body:has(.scene) .haut,.retour .scene .hero{color:#fff}.wb .marque .enseigne,.retour body:has(.scene) .marque .enseigne{--l1:var(--pale);--l2:#fff}
 .arrivee .wb .haut,.arrivee .wb .scene .hero,.arrivee .wb .scene .mots :is(p,a:not(.btn)){color:var(--encre)}.arrivee .wb .scene .trait{color:var(--encre);box-shadow:inset 0 0 0 2px var(--encre)}.arrivee .wb .marque .enseigne{--l1:#4a5790;--l2:var(--marque)}
-.scene::after{transition:opacity .9s}.arrivee .wb .scene::after{opacity:0}.wb .creux:hover,.retour .creux:hover{background:#fff;color:#111}
+.scene::after{transition:opacity .9s .9s}.arrivee .wb .scene::after{opacity:0}.wb .creux:hover,.retour .creux:hover{background:#fff;color:#111}
+/* .arrivee : toute la page Working Bob est claire, pas seulement son haut, et s'assombrit avec Bob, au rythme du voile. */
+.wb,.wb footer,.wb .franc{transition:background-color .9s,color .4s .25s}.wb main :is(h2,h3,.freins p,.franc b){transition:color .4s .25s}.wb .freins li,.wb main>.bande>.large{transition:border-color .9s}
+.arrivee .wb,.arrivee .wb footer{background:var(--clair);color:var(--encre)}.arrivee .wb .franc{background:var(--ciel);color:var(--encre)}.arrivee .wb .franc b,.arrivee .wb main .freins p{color:var(--encre)}.arrivee .wb .freins h3{color:#4a5790}

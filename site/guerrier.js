@@ -110,7 +110,7 @@ function jouer([bleu, nu, planche], fin, sens) {
     if (!c.isConnected) return;
     if (vu && avant) t += sens * Math.min((ms - avant) / 1000, .05) * (sens > 0 ? 1 : t > 5 ? 3.4 : 2.3); // une machine lente ralentit, elle ne saute rien
     avant = ms;
-    if (sens > 0 && t > NOIR && R.classList.contains('arrivee')) { R.classList.remove('arrivee'); nommer(true); }
+    if (sens > 0 && t > NOIR && R.classList.contains('arrivee')) { R.classList.remove('arrivee'); self.teinter(false); nommer(true); }
     if (sens < 0 && t < 2.6 && R.classList.contains('retour')) { R.classList.remove('retour'); nommer(false); }
     if (sens > 0 ? t < FIN || fin.width < 3 : t > 0) { if (vu) dessiner(t); requestAnimationFrame(tour); } else finir();
   });
@@ -138,7 +138,7 @@ async function ouvrir() {
     else if (retour && boite) { const [l, g] = await Promise.all([images(), image('img/guerrier.webp')]); jouer(l, g, -1); }
     else if (retour) requestAnimationFrame(() => { R.classList.remove('retour'); nommer(false); });
     else if (boite) relever(boite, vivant);
-  } catch (e) { console.error(e); R.classList.remove('arrivee', 'retour'); nommer(wb); } // les images fixes suffisent
+  } catch (e) { console.error(e); R.classList.remove('arrivee', 'retour'); if (wb) self.teinter(false); nommer(wb); } // les images fixes suffisent
 }
 ouvrir();
 // Le Bob du bas de page, tourné vers la gauche.
