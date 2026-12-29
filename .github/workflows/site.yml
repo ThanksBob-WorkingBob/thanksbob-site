@@ -1,7 +1,7 @@
 name: Site
 # Chaque envoi sur main passe les essais, puis se publie sur https://thanksbob.app/. Un essai raté : le site en ligne reste tel quel.
 on:
-  push: { branches: [main] }
+  push: { branches: [main, claude/epic-noether-yhimto] } # la branche : version « sort bientôt », publiée sans passer par main (demande du propriétaire)
   pull_request:
   workflow_dispatch:
 permissions: { contents: read }
@@ -33,7 +33,7 @@ jobs:
         run: node outils/app.mjs --voir
   publier:
     needs: essais
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/claude/epic-noether-yhimto')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions: { contents: read, pages: write, id-token: write }
