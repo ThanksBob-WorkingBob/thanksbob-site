@@ -169,3 +169,5 @@ body:has(.scene):not(.wb) :is(dd,.note,.plus a,.trait){transition:color .4s .25s
 .retour body:has(.scene) :is(.rep,.trio li,.relais,.vers li,.toutes .ia){background:#141b3d}
 /* On entre dans .arrivee ou .retour d'un coup, même par le bouton « précédent » ; seule la sortie est animée. */
 .arrivee .wb::before,.arrivee .wb .franc::before,.arrivee .scene::before,.retour .scene::before,.retour body:has(.scene) :is(main>.bande,footer,.rep,.trio li,.relais,.vers li,.toutes .ia)::before{transition:none}
+/* Le guerrier, sans activité, combat le code (js/bob.js) : la scène déborde de sa place, sous le menu. */
+canvas.combat{position:fixed;z-index:4;pointer-events:none}

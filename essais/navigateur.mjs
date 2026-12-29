@@ -7,7 +7,7 @@ import { extname, join, normalize } from 'node:path';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const SITE = new URL('../site/', import.meta.url).pathname, PORT = 8772, ICI = `http://127.0.0.1:${PORT}/`;
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.ico': 'image/x-icon', '.woff2': 'font/woff2' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.webm': 'video/webm' };
 // Sert le dossier site/ comme GitHub Pages : /a-propos sert a-propos.html.
 const serveur = http.createServer(async (q, r) => {
   let c = normalize(decodeURIComponent(new URL(q.url, ICI).pathname)); if (c.endsWith('/')) c += 'index.html'; else if (!extname(c)) c += '.html';
@@ -42,6 +42,20 @@ await etape('rien ne passe devant le menu ouvert, sur téléphone et sur ordinat
     assert.deepEqual(caches, [], `${page || 'accueil'}, ${tel ? 'téléphone' : 'ordinateur'} : liens recouverts`);
     assert.deepEqual(soucis, []); await ctx.close();
   } }));
+});
+await etape('sans activité, le guerrier combat le code ; un geste ou un appui le ramène aussitôt', async () => {
+  await Promise.all([0, 1].map(async tel => {
+    const { p, ctx, soucis } = await ouvrir({ tel, page: 'workingbob' });
+    await p.waitForSelector('#arme.joue canvas.bob', { timeout: 60000 }); await p.waitForFunction(() => !document.querySelector('.epique'), null, { timeout: 60000 });
+    await p.evaluate(async () => (await import('./js/bob.js')).dormirApres(500));
+    await p.waitForFunction(() => document.querySelector('canvas.combat')?.style.opacity === '1', null, { timeout: 30000 }); await pause(2500);
+    if (process.env.PHOTOS) await p.screenshot({ path: join(process.env.PHOTOS, `combat-${tel ? 'tel' : 'ordi'}.png`) });
+    assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'rien ne dépasse');
+    await p.evaluate(async () => (await import('./js/bob.js')).dormirApres(60000));
+    if (tel) await p.touchscreen.tap(20, 500); else { await p.mouse.move(200, 300); await p.mouse.move(240, 330); }
+    await p.waitForFunction(() => !document.querySelector('canvas.combat'), null, { timeout: 10000 });
+    assert.deepEqual(soucis, []); await ctx.close();
+  }));
 });
 await etape('Bob et le logo passent de Thanks Bob à Working Bob et retour, sans coupure et sans rejouer sur place', async () => {
   await Promise.all([false, true].map(async tel => {
