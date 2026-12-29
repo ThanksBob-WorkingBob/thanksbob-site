@@ -110,14 +110,14 @@ function jouer([bleu, nu, planche], fin, sens) {
     if (!c.isConnected) return;
     if (vu && avant) t += sens * Math.min((ms - avant) / 1000, .05) * (sens > 0 ? 1 : t > 5 ? 3.4 : 2.3); // une machine lente ralentit, elle ne saute rien
     avant = ms;
-    if (sens > 0 && t > NOIR && R.classList.contains('arrivee')) { R.classList.remove('arrivee'); assombrir(); nommer(true); }
-    if (sens < 0 && t < 2.6 && R.classList.contains('retour')) { R.classList.remove('retour'); nommer(false); }
+    if (sens > 0 && t > NOIR && R.classList.contains('arrivee')) { R.classList.remove('arrivee'); teindre(); nommer(true); }
+    if (sens < 0 && t < 2.6 && R.classList.contains('retour')) { R.classList.remove('retour'); teindre(); nommer(false); }
     if (sens > 0 ? t < FIN || fin.width < 3 : t > 0) { if (vu) dessiner(t); requestAnimationFrame(tour); } else finir();
   });
 }
 
-/** La barre du navigateur s'assombrit au rythme du voile de la page. */
-const assombrir = () => { const o = +getComputedStyle(document.body, '::before').opacity; self.teinter(o); if (o < 1 && !R.classList.contains('arrivee')) requestAnimationFrame(assombrir); };
+/** La barre du navigateur change de couleur au rythme du voile de la page. */
+const teindre = () => { const o = +getComputedStyle(document.querySelector('.scene'), '::before').opacity; self.teinter(o); if (o !== +wb && !R.matches('.arrivee,.retour')) requestAnimationFrame(teindre); };
 const images = () => Promise.all(['img/bob.webp', 'img/guerrier-nu.webp', 'img/guerrier-planche.webp'].map(image));
 let vivant; // le Bob du haut de la page, figé (elan 0) tant qu'il n'a pas la place
 /** Pose le Bob de l'application dans une boîte, invisible et figé dans la pose de l'image. */
@@ -140,7 +140,7 @@ async function ouvrir() {
     else if (retour && boite) { const [l, g] = await Promise.all([images(), image('img/guerrier.webp')]); jouer(l, g, -1); }
     else if (retour) requestAnimationFrame(() => { R.classList.remove('retour'); nommer(false); });
     else if (boite) relever(boite, vivant);
-  } catch (e) { console.error(e); R.classList.remove('arrivee', 'retour'); if (wb) self.teinter(1); nommer(wb); } // les images fixes suffisent
+  } catch (e) { console.error(e); R.classList.remove('arrivee', 'retour'); self.teinter(+wb); nommer(wb); } // les images fixes suffisent
 }
 ouvrir();
 // Le Bob du bas de page, tourné vers la gauche.

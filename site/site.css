@@ -159,3 +159,13 @@ html:not(.arrivee) .wb .haut .logo img,.retour .haut .logo img{content:url(img/w
 .wb,.wb .franc{transition:background-color 0s .9s,color .4s .25s}.wb footer{background:none;transition:color .4s .25s}.wb main :is(h2,h3,.freins p,.franc b){transition:color .4s .25s}
 .arrivee .wb::before,.arrivee .wb .franc::before{opacity:0}.arrivee .wb{background:var(--clair)}.arrivee .wb .franc{background:var(--ciel)}
 .arrivee .wb,.arrivee .wb :is(footer,.franc,.franc b),.arrivee .wb main .freins p{color:var(--encre)}.arrivee .wb .freins h3{color:#4a5790}
+/* .retour : la même chose à l'envers. Tout l'accueil s'ouvre dans la nuit, sections bleues et cartes comprises, puis les voiles partent ensemble. Le QR code reste blanc, pour rester lisible par un téléphone. */
+body:has(.scene):not(.wb) :is(main>.bande,footer,.rep,.trio li,.relais,.vers li,.toutes .ia){position:relative;isolation:isolate;transition:color .4s .25s}
+body:has(.scene):not(.wb) :is(main>.bande,footer,.rep,.trio li,.relais,.vers li,.toutes .ia)::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:#070a18;opacity:0;transition:opacity .9s;pointer-events:none}
+body:has(.scene):not(.wb) :is(.rep,.trio li,.relais,.vers li,.toutes .ia)::before{background:#141b3d}
+body:has(.scene):not(.wb) :is(dd,.note,.plus a,.trait){transition:color .4s .25s,box-shadow .4s .25s,background .15s}
+.retour body:has(.scene){background:#070a18}.retour body:has(.scene) :is(main>.bande,footer,.rep,.trio li,.relais,.vers li,.toutes .ia){color:#dde3ff}.retour body:has(.scene) :is(main>.bande,footer,.rep,.trio li,.relais,.vers li,.toutes .ia)::before{opacity:1}
+.retour body:has(.scene) :is(dd,.note){color:#a3aed8}.retour body:has(.scene) .plus a{color:#a9b7ff}.retour body:has(.scene) main .trait{color:#dde3ff;box-shadow:inset 0 0 0 2px #5468c9}.retour .bientot img{filter:brightness(0) invert(1)}
+.retour body:has(.scene) :is(.rep,.trio li,.relais,.vers li,.toutes .ia){background:#141b3d}.retour body:has(.scene) .vers li,body:has(.scene):not(.wb) .vers li::before{background:#070a18}
+/* On entre dans .arrivee ou .retour d'un coup, même par le bouton « précédent » ; seule la sortie est animée. */
+.arrivee .wb::before,.arrivee .wb .franc::before,.arrivee .scene::before,.retour .scene::before,.retour body:has(.scene) :is(main>.bande,footer,.rep,.trio li,.relais,.vers li,.toutes .ia)::before{transition:none}
