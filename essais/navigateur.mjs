@@ -52,7 +52,9 @@ await etape('Bob et le logo passent de Thanks Bob à Working Bob et retour, sans
     const accueil = await place();
     const aller = async () => { await p.locator('.duo').click(); await p.waitForURL(/workingbob/); };
     await aller(); await joue(); assert.equal(await nom(), 'Thanks Bob', 'la page s’ouvre sur le logo que l’on quitte'); assert.deepEqual(await place(), accueil, 'Bob ne bouge pas d’une page à l’autre');
-    await fini(); assert.equal(await nom(), 'Working Bob'); assert.equal(await bouche(), 'M104 190Q128 190 152 190', 'la bouche du logo devient droite'); await p.waitForFunction(() => getComputedStyle(document.querySelector('.jetons i+i')).transform === 'none' && getComputedStyle(document.querySelector('.vers-qui b+b')).opacity === '1', null, { timeout: 3000 });   // les jetons ont échangé leur place assert.equal(await opaque('#arme canvas.bob'), '1', 'le Bob vivant a pris la place');
+    await fini(); assert.equal(await nom(), 'Working Bob'); assert.equal(await bouche(), 'M104 190Q128 190 152 190', 'la bouche du logo devient droite'); if (!tel) { await p.mouse.move(5, 5); await p.locator('.duo').hover(); await p.waitForFunction(() => document.querySelector('.jetons i+i').matches('.duo:hover i') && getComputedStyle(document.querySelector('.jetons i+i')).transform !== 'none', null, { timeout: 3000 }); await p.mouse.move(5, 5); } // après l'échange, le bouton réagit encore au survol
+    await p.waitForFunction(() => getComputedStyle(document.querySelector('.jetons i+i')).transform === 'none' && getComputedStyle(document.querySelector('.vers-qui b+b')).opacity === '1', null, { timeout: 3000 }); // les jetons ont échangé leur place
+    assert.equal(await opaque('#arme canvas.bob'), '1', 'le Bob vivant a pris la place');
     assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'rien ne dépasse');
     // Rechargée, la page ne rejoue rien. Il faut la quitter et y revenir.
     await p.reload(); await p.waitForSelector('#arme.joue canvas.bob'); await pause(300); assert.equal(await p.locator('.epique').count(), 0); assert.equal(await nom(), 'Working Bob');
@@ -91,7 +93,7 @@ await etape('les mascottes ne se chatouillent pas, c’est réservé à l’appl
 
 await etape('les pages de Working Bob : une arrivée directe depuis Thanks Bob change aussi le logo, sans erreur', async () => {
   const { p, ctx, soucis } = await ouvrir({ page: '' });
-  for (const page of ['workingbob-coder', 'workingbob-securite']) { await p.goto(ICI); await p.waitForSelector('#arme.joue'); await p.goto(ICI + page); await p.waitForFunction(() => document.querySelector('.marque .enseigne')?.getAttribute('aria-label') === 'Working Bob' && !document.documentElement.matches('.arrivee,.retour')); }
+  for (const page of ['workingbob-coder', 'workingbob-securite']) { await p.goto(ICI); await p.waitForSelector('#arme.joue'); await p.goto(ICI + page); await p.waitForFunction(() => document.querySelector('.marque .enseigne')?.getAttribute('aria-label') === 'Working Bob' && document.querySelector('.duo.tourne') && !document.documentElement.matches('.arrivee,.retour')); }
   await p.locator('.duo').click(); await p.waitForURL(ICI); await p.waitForSelector('#arme.joue'); assert.deepEqual(soucis, []); await ctx.close();
 });
 await etape('rien ne dépasse, dans chaque langue et sur chaque largeur', async () => {
