@@ -18,3 +18,14 @@ document.addEventListener('click', e => {
   for (const m of menus) if (m.open && (e.target.closest('.menu a') || !m.contains(e.target))) m.open = false;
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') for (const m of menus) if (m.open) { m.open = false; m.firstElementChild.focus(); } });
+
+// Le bouton d'un Bob à l'autre : les deux jetons échangent leur place, vite, puis la page change.
+const duo = document.querySelector('.duo');
+duo?.addEventListener('click', e => {
+  if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || matchMedia('(prefers-reduced-motion:reduce)').matches) return; // nouvel onglet, animations refusées : le lien ordinaire
+  e.preventDefault(); if (duo.classList.contains('tourne')) return;
+  const l = document.createElement('link'); l.rel = 'prefetch'; l.href = duo.href; document.head.append(l); // la page se charge pendant ce temps
+  duo.classList.add('tourne');
+  Promise.allSettled(duo.getAnimations({ subtree: true }).filter(a => ['devant', 'derriere', 'monte'].includes(a.animationName)).map(a => a.finished)).then(() => { location.href = duo.href; });
+});
+addEventListener('pageshow', e => { if (e.persisted) duo?.classList.remove('tourne'); });

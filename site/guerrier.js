@@ -8,7 +8,6 @@ const lien = document.querySelector('.haut .logo, .haut .marque');
 let marque; // le logo animé, posé seulement quand il doit changer
 const nommer = on => {
   if (!marque) { lien.classList.replace('logo', 'marque'); lien.innerHTML = enseigne(on); marque = lien.firstElementChild; marque.getBoundingClientRect(); return; }
-  document.querySelector('.duo')?.classList.toggle('tourne', on === wb && +marque.dataset.duo !== +on); // le bouton se retourne avec le logo
   marque.dataset.duo = +on; marque.querySelector('.bouche').setAttribute('d', BOUCHE(on)); marque.setAttribute('aria-label', on ? 'Working Bob' : 'Thanks Bob');
 };
 
