@@ -40,6 +40,9 @@ export function fabriquer() {
   }
   if (manque.size) oublis.push(l + ' non traduit : ' + [...manque].join(' | '));
  }
+ // Le plan du site pour les moteurs de recherche : l'adresse officielle de chaque page, dans chaque langue. Il suit PAGES tout seul.
+ const adresses = [...Object.values(pages).map(h => /rel="canonical" href="([^"]+)"/.exec(h)[1]), BASE + 'confidentialite'];
+ pages['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${adresses.map(a => `<url><loc>${a}</loc></url>\n`).join('')}</urlset>\n`;
  return { pages, oublis };
 }
 

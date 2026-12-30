@@ -29,6 +29,11 @@ test('les pages des autres langues sont à jour et entièrement traduites', () =
   assert.deepEqual(oublis, [], 'ajoutez ces textes à traductions/<langue>.json');
   for (const [f, h] of Object.entries(pages)) assert.equal(lire(f), h, f + ' n’est pas à jour : lancez npm run langues');
 });
+test('moteurs de recherche : le plan du site est annoncé, et chaque adresse existe', () => {
+  assert.match(lire('robots.txt'), /^Sitemap: https:\/\/thanksbob\.app\/sitemap\.xml$/m); assert.doesNotMatch(lire('robots.txt'), /Disallow: \S/);
+  const l = [...lire('sitemap.xml').matchAll(/<loc>https:\/\/thanksbob\.app\/([^<]*)<\/loc>/g)].map(m => m[1]); assert.ok(l.length >= 49); assert.equal(new Set(l).size, l.length);
+  for (const a of l) { const f = !a || a.endsWith('/') ? a + 'index.html' : a + '.html'; assert.ok(existsSync(SITE + f), a); assert.ok(!/noindex/.test(lire(f)), a); }
+});
 test('mentions légales : pas de lien vers la page tant qu’elle est à compléter', () => {
   if (!lire('mentions-legales.html').includes('À COMPLÉTER')) return;
   for (const f of PAGES) if (f !== 'mentions-legales.html') assert.ok(!lire(f).includes('mentions-legales'), f + ' renvoie vers une page encore à compléter');
