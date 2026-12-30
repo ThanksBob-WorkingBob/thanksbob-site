@@ -22,18 +22,18 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?25">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?26">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">Skip to content</a>
 
 <header class="haut bande">
   <details class="menu"><summary><i aria-hidden="true"></i>Menu</summary>
-    <nav aria-label="Menu"><a href="./">Home</a><a href="./#donnees">Your data</a><a href="./#modeles">The AIs</a><a href="./#ecologie">Environment</a><a href="abonnements">Subscriptions</a><a href="a-propos">About</a><a class="btn" href="#prevenir">Notify me</a><nav class="langues" aria-label="Langue"><a href="../workingbob" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob" lang="en" hreflang="en" aria-current="true">English</a><a href="../es/workingbob" lang="es" hreflang="es">Español</a><a href="../de/workingbob" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob" lang="ja" hreflang="ja">日本語</a><a href="../ko/workingbob" lang="ko" hreflang="ko">한국어</a></nav></nav>
+    <nav aria-label="Menu"><a href="workingbob" aria-current="page">Home</a><a href="workingbob-coder">Coding</a><a href="workingbob-ia">The AIs</a><a href="workingbob-couts">Costs</a><a href="workingbob-securite">Safety</a><a class="btn" href="#prevenir">Notify me</a><nav class="langues" aria-label="Langue"><a href="../workingbob" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob" lang="en" hreflang="en" aria-current="true">English</a><a href="../es/workingbob" lang="es" hreflang="es">Español</a><a href="../de/workingbob" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob" lang="ja" hreflang="ja">日本語</a><a href="../ko/workingbob" lang="ko" hreflang="ko">한국어</a></nav></nav>
   </details>
-  <a class="logo" href="./"><img src="../img/logo.svg" alt="Thanks Bob" width="190" height="32"></a>
+  <a class="logo" href="workingbob"><img src="../img/logo.svg" alt="Working Bob" width="190" height="32"></a>
   <a class="duo" href="./" aria-label="Switch to Thanks Bob"><span class="jetons" aria-hidden="true"><i></i><i></i></span><span class="vers-qui" aria-hidden="true"><b>Working<u> Bob</u></b><b>Thanks<u> Bob</u></b></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a>
-  <nav aria-label="Sections"><a href="./">Home</a><a href="./#donnees">Your data</a><a href="./#modeles">The AIs</a><a href="./#ecologie">Environment</a><a href="abonnements">Subscriptions</a><a href="a-propos">About</a></nav>
+  <nav aria-label="Sections"><a href="workingbob" aria-current="page">Home</a><a href="workingbob-coder">Coding</a><a href="workingbob-ia">The AIs</a><a href="workingbob-couts">Costs</a><a href="workingbob-securite">Safety</a></nav>
   <details class="menu lang"><summary><b class="ici">English</b></summary><nav class="langues" aria-label="Langue"><a href="../workingbob" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob" lang="en" hreflang="en" aria-current="true">English</a><a href="../es/workingbob" lang="es" hreflang="es">Español</a><a href="../de/workingbob" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob" lang="ja" hreflang="ja">日本語</a><a href="../ko/workingbob" lang="ko" hreflang="ko">한국어</a></nav></details>
   <a class="btn" href="#prevenir">Notify me</a>
 </header>
@@ -65,18 +65,14 @@
 <section class="bande">
   <div class="large">
     <h2>Whatever slows you down, Bob takes care of it</h2>
-    <ul class="freins">
-      <li><h3>Limits and cost</h3><p>Bob shows the cost of each answer and stops at your monthly limit. When an AI hits its limit, the backup AI you chose takes over the request.</p></li>
-      <li><h3>Provider lock-in</h3><p>Claude Code, Codex, your keys and installed AIs are in the same window. In Auto mode, Bob picks the cheapest AI that is good enough.</p></li>
-      <li><h3>Trust</h3><p>By default, you review each change before it is written. A new command always asks for your approval, and you can go back.</p></li>
-      <li><h3>Code privacy</h3><p>With an installed AI, your code stays on your computer. Key and password files, such as .env, are never shown to an AI.</p></li>
-      <li><h3>Chat memory</h3><p>At 80% of what the AI can keep in mind, Bob summarizes the start of the chat before answering. It is a setting you turn on.</p></li>
-      <li><h3>Checking that it works</h3><p>The terminal and the browser sit next to the code. A screenshot attaches to your message.</p></li>
-      <li><h3>Scattered tools</h3><p>The editor, the terminal, Git, the browser and the chat fit in a single window.</p></li>
-      <li><h3>Long tasks</h3><p>A scheduled task runs at a set time, as long as Working Bob is open. A notification tells you when Bob has finished or is waiting for your approval.</p></li>
+    <ul class="freins portes">
+      <li><h3><a href="workingbob-coder">Coding</a></h3><p>You ask, you review, you run. It all happens in the same window.</p></li>
+      <li><h3><a href="workingbob-ia">The AIs</a></h3><p>Your Claude or ChatGPT subscription, your keys, or a free AI on your computer.</p></li>
+      <li><h3><a href="workingbob-couts">Costs</a></h3><p>The estimated cost of each answer, and a monthly limit where Bob stops.</p></li>
+      <li><h3><a href="workingbob-securite">Safety</a></h3><p>By default, you review each change before it is written.</p></li>
     </ul>
   </div>
-  <div class="large"><p class="franc"><b>Good to know:</b> the coding tools exist on Windows, Mac and Linux, not on phones or in the browser. An online AI receives the code needed for the request. Claude Code and Codex follow their own settings and can write to your files without a review.</p></div>
+  <div class="large"><p class="franc"><b>Good to know:</b> the coding tools exist on Windows, Mac and Linux, not on phones or in the browser. An online AI receives the code needed for the request.</p></div>
 </section>
 
 </main>
@@ -86,7 +82,7 @@
     <div><h2>Your AI, your rules</h2><a class="btn" href="#prevenir">Notify me at launch</a></div>
     <img src="../img/guerrier.webp" alt="" width="1200" height="1200" loading="lazy">
   </div>
-  <p class="large fin"><a href="workingbob">Working Bob</a><a href="abonnements">Subscriptions</a><a href="a-propos">About</a><a href="../confidentialite" hreflang="fr">Privacy</a> The logos and names of the AIs and apps belong to their owners.</p>
+  <p class="large fin"><a href="workingbob-coder">Coding</a><a href="workingbob-ia">The AIs</a><a href="workingbob-couts">Costs</a><a href="workingbob-securite">Safety</a><a href="./">Thanks Bob</a><a href="../confidentialite" hreflang="fr">Privacy</a> The logos and names of the AIs and apps belong to their owners.</p>
 </footer>
-<script src="../site.js?7" defer></script><script src="../guerrier.js?9" type="module"></script>
+<script src="../site.js?7" defer></script><script src="../guerrier.js?10" type="module"></script>
 </body></html>

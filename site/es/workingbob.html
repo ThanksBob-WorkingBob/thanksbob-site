@@ -22,18 +22,18 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?25">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?26">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">Ir al contenido</a>
 
 <header class="haut bande">
   <details class="menu"><summary><i aria-hidden="true"></i>Menú</summary>
-    <nav aria-label="Menú"><a href="./">Inicio</a><a href="./#donnees">Sus datos</a><a href="./#modeles">Las IA</a><a href="./#ecologie">Ecología</a><a href="abonnements">Suscripciones</a><a href="a-propos">Acerca de</a><a class="btn" href="#prevenir">Avisarme</a><nav class="langues" aria-label="Langue"><a href="../workingbob" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob" lang="en" hreflang="en">English</a><a href="../es/workingbob" lang="es" hreflang="es" aria-current="true">Español</a><a href="../de/workingbob" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob" lang="ja" hreflang="ja">日本語</a><a href="../ko/workingbob" lang="ko" hreflang="ko">한국어</a></nav></nav>
+    <nav aria-label="Menú"><a href="workingbob" aria-current="page">Inicio</a><a href="workingbob-coder">Programar</a><a href="workingbob-ia">Las IA</a><a href="workingbob-couts">Costes</a><a href="workingbob-securite">Seguridad</a><a class="btn" href="#prevenir">Avisarme</a><nav class="langues" aria-label="Langue"><a href="../workingbob" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob" lang="en" hreflang="en">English</a><a href="../es/workingbob" lang="es" hreflang="es" aria-current="true">Español</a><a href="../de/workingbob" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob" lang="ja" hreflang="ja">日本語</a><a href="../ko/workingbob" lang="ko" hreflang="ko">한국어</a></nav></nav>
   </details>
-  <a class="logo" href="./"><img src="../img/logo.svg" alt="Thanks Bob" width="190" height="32"></a>
+  <a class="logo" href="workingbob"><img src="../img/logo.svg" alt="Working Bob" width="190" height="32"></a>
   <a class="duo" href="./" aria-label="Ir a Thanks Bob"><span class="jetons" aria-hidden="true"><i></i><i></i></span><span class="vers-qui" aria-hidden="true"><b>Working<u> Bob</u></b><b>Thanks<u> Bob</u></b></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a>
-  <nav aria-label="Secciones"><a href="./">Inicio</a><a href="./#donnees">Sus datos</a><a href="./#modeles">Las IA</a><a href="./#ecologie">Ecología</a><a href="abonnements">Suscripciones</a><a href="a-propos">Acerca de</a></nav>
+  <nav aria-label="Secciones"><a href="workingbob" aria-current="page">Inicio</a><a href="workingbob-coder">Programar</a><a href="workingbob-ia">Las IA</a><a href="workingbob-couts">Costes</a><a href="workingbob-securite">Seguridad</a></nav>
   <details class="menu lang"><summary><b class="ici">Español</b></summary><nav class="langues" aria-label="Langue"><a href="../workingbob" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob" lang="en" hreflang="en">English</a><a href="../es/workingbob" lang="es" hreflang="es" aria-current="true">Español</a><a href="../de/workingbob" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob" lang="ja" hreflang="ja">日本語</a><a href="../ko/workingbob" lang="ko" hreflang="ko">한국어</a></nav></details>
   <a class="btn" href="#prevenir">Avisarme</a>
 </header>
@@ -65,18 +65,14 @@
 <section class="bande">
   <div class="large">
     <h2>Lo que le frena, Bob se encarga</h2>
-    <ul class="freins">
-      <li><h3>Límites y coste</h3><p>Bob muestra el coste de cada respuesta y se detiene en su límite del mes. Cuando una IA llega a su límite, la IA de reserva que usted eligió retoma la petición.</p></li>
-      <li><h3>Dependencia de un proveedor</h3><p>Claude Code, Codex, sus claves y las IA instaladas están en la misma ventana. En modo Auto, Bob elige la IA más barata que basta.</p></li>
-      <li><h3>Confianza</h3><p>Por defecto, usted revisa cada cambio antes de que se escriba. Un comando nuevo siempre pide su aprobación, y usted puede volver atrás.</p></li>
-      <li><h3>Privacidad del código</h3><p>Con una IA instalada, su código se queda en su ordenador. Los archivos de claves y contraseñas, como .env, nunca se muestran a una IA.</p></li>
-      <li><h3>Memoria de la conversación</h3><p>Al 80 % de lo que la IA puede retener, Bob resume el principio de la conversación antes de responder. Es un ajuste que hay que activar.</p></li>
-      <li><h3>Comprobar que funciona</h3><p>El terminal y el navegador están junto al código. Una captura de pantalla se adjunta a su mensaje.</p></li>
-      <li><h3>Dispersión</h3><p>El editor, el terminal, Git, el navegador y la conversación caben en una sola ventana.</p></li>
-      <li><h3>Tareas largas</h3><p>Una tarea programada sale a una hora fija, mientras Working Bob esté abierto. Una notificación le avisa cuando Bob ha terminado o espera su aprobación.</p></li>
+    <ul class="freins portes">
+      <li><h3><a href="workingbob-coder">Programar</a></h3><p>Usted pide, revisa y ejecuta. Todo ocurre en la misma ventana.</p></li>
+      <li><h3><a href="workingbob-ia">Las IA</a></h3><p>Su suscripción a Claude o ChatGPT, sus claves o una IA gratuita en su computadora.</p></li>
+      <li><h3><a href="workingbob-couts">Costes</a></h3><p>El coste estimado de cada respuesta y un límite mensual en el que Bob se detiene.</p></li>
+      <li><h3><a href="workingbob-securite">Seguridad</a></h3><p>De forma predeterminada, usted revisa cada cambio antes de que se escriba.</p></li>
     </ul>
   </div>
-  <div class="large"><p class="franc"><b>Conviene saberlo:</b> las herramientas para programar existen en Windows, Mac y Linux, no en el teléfono ni en el navegador. Una IA en línea recibe el código necesario para la petición. Claude Code y Codex siguen sus propios ajustes y pueden escribir en sus archivos sin revisión.</p></div>
+  <div class="large"><p class="franc"><b>Conviene saberlo:</b> las herramientas para programar existen en Windows, Mac y Linux, no en el teléfono ni en el navegador. Una IA en línea recibe el código útil para la petición.</p></div>
 </section>
 
 </main>
@@ -86,7 +82,7 @@
     <div><h2>Su IA, sus reglas</h2><a class="btn" href="#prevenir">Avisarme del lanzamiento</a></div>
     <img src="../img/guerrier.webp" alt="" width="1200" height="1200" loading="lazy">
   </div>
-  <p class="large fin"><a href="workingbob">Working Bob</a><a href="abonnements">Suscripciones</a><a href="a-propos">Acerca de</a><a href="../confidentialite" hreflang="fr">Privacidad</a> Los logotipos y los nombres de las IA y de las aplicaciones pertenecen a sus propietarios.</p>
+  <p class="large fin"><a href="workingbob-coder">Programar</a><a href="workingbob-ia">Las IA</a><a href="workingbob-couts">Costes</a><a href="workingbob-securite">Seguridad</a><a href="./">Thanks Bob</a><a href="../confidentialite" hreflang="fr">Privacidad</a> Los logotipos y los nombres de las IA y de las aplicaciones pertenecen a sus propietarios.</p>
 </footer>
-<script src="../site.js?7" defer></script><script src="../guerrier.js?9" type="module"></script>
+<script src="../site.js?7" defer></script><script src="../guerrier.js?10" type="module"></script>
 </body></html>

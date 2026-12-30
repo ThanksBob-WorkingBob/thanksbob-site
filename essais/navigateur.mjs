@@ -14,7 +14,7 @@ const serveur = http.createServer(async (q, r) => {
   try { const o = await readFile(join(SITE, c)); r.writeHead(200, { 'Content-Type': TYPES[extname(c)] || 'application/octet-stream' }); r.end(o); } catch { r.writeHead(404); r.end('Introuvable'); }
 });
 await new Promise(ok => serveur.listen(PORT, '127.0.0.1', ok));
-const nav = await chromium.launch(), pause = ms => new Promise(r => setTimeout(r, ms)), LANGUES = ['', 'en/', 'es/', 'de/', 'ja/', 'ko/'], PAGES = ['', 'abonnements', 'workingbob', 'a-propos'];
+const nav = await chromium.launch(), pause = ms => new Promise(r => setTimeout(r, ms)), LANGUES = ['', 'en/', 'es/', 'de/', 'ja/', 'ko/'], PAGES = ['', 'abonnements', 'workingbob', 'workingbob-coder', 'workingbob-ia', 'workingbob-couts', 'workingbob-securite', 'a-propos'];
 let rates = 0;
 
 async function ouvrir({ tel, page = '', routes } = {}) {
@@ -89,6 +89,11 @@ await etape('les mascottes ne se chatouillent pas, c’est réservé à l’appl
   }));
 });
 
+await etape('les pages de Working Bob : une arrivée directe depuis Thanks Bob change aussi le logo, sans erreur', async () => {
+  const { p, ctx, soucis } = await ouvrir({ page: '' });
+  for (const page of ['workingbob-coder', 'workingbob-securite']) { await p.goto(ICI); await p.waitForSelector('#arme.joue'); await p.goto(ICI + page); await p.waitForFunction(() => document.querySelector('.marque .enseigne')?.getAttribute('aria-label') === 'Working Bob' && !document.documentElement.matches('.arrivee,.retour')); }
+  await p.locator('.duo').click(); await p.waitForURL(ICI); await p.waitForSelector('#arme.joue'); assert.deepEqual(soucis, []); await ctx.close();
+});
 await etape('rien ne dépasse, dans chaque langue et sur chaque largeur', async () => {
   const mal = [], file = [360, 390, 768, 1024, 1401, 1440].flatMap(w => LANGUES.flatMap(l => PAGES.map(pg => [w, l + pg]))), n = file.length;
   await Promise.all(Array.from({ length: 4 }, async () => { for (let x; x = file.shift();) {
@@ -97,7 +102,7 @@ await etape('rien ne dépasse, dans chaque langue et sur chaque largeur', async 
     const [l, i] = await p.evaluate(() => { for (const d of document.querySelectorAll('.toutes')) d.open = true; return [document.documentElement.scrollWidth, innerWidth]; });
     if (l > w || i !== w) mal.push(`${page || 'accueil'} en ${w} : ${l}`); await ctx.close();
   } }));
-  assert.equal(n, 144); assert.deepEqual(mal, []);
+  assert.equal(n, 288); assert.deepEqual(mal, []);
 });
 await etape('avant la sortie : l’adresse mail part vers la liste d’attente, dans la langue de la page', async () => {
   for (const [page, l, tel] of [['', 'fr', 0], ['en/', 'en', 1], ['workingbob', 'fr', 1], ['ja/workingbob', 'ja', 0]]) {

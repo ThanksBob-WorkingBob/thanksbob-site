@@ -136,9 +136,9 @@ async function ouvrir() {
   if (wb || retour || marque) nommer(wb ? !arrivee : retour);
   try {
     if (boite) { vivant ??= await vivre(boite, wb ? 'guerrier' : 'salut'); vivant.elan = 0; vivant.style.opacity = 0; }
-    if (arrivee) jouer(await images(), vivant, 1);
+    if (arrivee && boite) jouer(await images(), vivant, 1);
     else if (retour && boite) { const [l, g] = await Promise.all([images(), image('img/guerrier.webp')]); jouer(l, g, -1); }
-    else if (retour) requestAnimationFrame(() => { R.classList.remove('retour'); nommer(false); });
+    else if (arrivee || retour) requestAnimationFrame(() => { R.classList.remove('arrivee', 'retour'); self.teinter(+wb); nommer(wb); }); // page sans grand Bob : le logo seul change
     else if (boite) relever(boite, vivant);
   } catch (e) { console.error(e); R.classList.remove('arrivee', 'retour'); self.teinter(+wb); nommer(wb); } // les images fixes suffisent
 }
