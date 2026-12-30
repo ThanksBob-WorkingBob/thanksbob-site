@@ -50,13 +50,13 @@ await etape('Bob et le logo passent de Thanks Bob à Working Bob et retour, sans
     const bouche = () => p.locator('.marque .bouche').getAttribute('d');
     const joue = () => p.waitForSelector('.epique'), fini = () => p.waitForFunction(() => !document.querySelector('.epique'), null, { timeout: 60000 }), opaque = s => p.evaluate(s => getComputedStyle(document.querySelector(s)).opacity, s);
     const accueil = await place();
-    const aller = async () => { if (tel) await p.locator('.menu summary').first().click(); await p.locator('header a[href$="workingbob"]:visible').first().click(); await p.waitForURL(/workingbob/); };
+    const aller = async () => { await p.locator('.duo').click(); await p.waitForURL(/workingbob/); };
     await aller(); await joue(); assert.equal(await nom(), 'Thanks Bob', 'la page s’ouvre sur le logo que l’on quitte'); assert.deepEqual(await place(), accueil, 'Bob ne bouge pas d’une page à l’autre');
-    await fini(); assert.equal(await nom(), 'Working Bob'); assert.equal(await bouche(), 'M104 190Q128 190 152 190', 'la bouche du logo devient droite'); assert.equal(await opaque('#arme canvas.bob'), '1', 'le Bob vivant a pris la place');
+    await fini(); assert.equal(await nom(), 'Working Bob'); assert.equal(await bouche(), 'M104 190Q128 190 152 190', 'la bouche du logo devient droite'); await p.waitForFunction(() => getComputedStyle(document.querySelector('.jetons i+i')).transform === 'none' && getComputedStyle(document.querySelector('.vers-qui b+b')).opacity === '1', null, { timeout: 3000 });   // les jetons ont échangé leur place assert.equal(await opaque('#arme canvas.bob'), '1', 'le Bob vivant a pris la place');
     assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'rien ne dépasse');
     // Rechargée, la page ne rejoue rien. Il faut la quitter et y revenir.
     await p.reload(); await p.waitForSelector('#arme.joue canvas.bob'); await pause(300); assert.equal(await p.locator('.epique').count(), 0); assert.equal(await nom(), 'Working Bob');
-    await p.locator('header .marque').click(); await joue(); assert.equal(await nom(), 'Working Bob'); await fini(); assert.equal(await nom(), 'Thanks Bob'); assert.equal(await bouche(), 'M94 152Q128 196 162 152', 'et sourit de nouveau'); await p.waitForSelector('#arme.joue');
+    await p.locator('.duo').click(); await joue(); assert.equal(await nom(), 'Working Bob'); await fini(); assert.equal(await nom(), 'Thanks Bob'); assert.equal(await bouche(), 'M94 152Q128 196 162 152', 'et sourit de nouveau'); await p.waitForSelector('#arme.joue');
     await aller(); await joue();
     await p.emulateMedia({ reducedMotion: 'reduce' }); await p.goto(ICI + ''); await p.goto(ICI + 'workingbob'); await p.waitForSelector('.marque .enseigne');
     assert.equal(await nom(), 'Working Bob'); await p.waitForSelector('#arme.joue canvas.guerrier'); assert.equal(await p.locator('.epique').count(), 0);

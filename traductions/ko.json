@@ -284,5 +284,7 @@
 "Un seul mail, le jour de la sortie.": "출시일에 한 통만 보내 드려요.",
 "À la sortie : dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "출시 때 브라우저, Windows, Linux에서 쓸 수 있어요. Mac 앱에는 아직 없어요.",
 "Bientôt sur votre ordinateur": "곧 컴퓨터에서도",
-"Thanks Bob arrive sur Windows, Mac et Linux. Sur Mac, il faudra macOS 26.": "Thanks Bob이 Windows, Mac, Linux에 나와요. Mac에서는 macOS 26이 필요해요."
+"Thanks Bob arrive sur Windows, Mac et Linux. Sur Mac, il faudra macOS 26.": "Thanks Bob이 Windows, Mac, Linux에 나와요. Mac에서는 macOS 26이 필요해요.",
+"Passer à Working Bob": "Working Bob으로 전환",
+"Passer à Thanks Bob": "Thanks Bob으로 전환"
 }
