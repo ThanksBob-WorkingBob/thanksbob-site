@@ -255,7 +255,6 @@
 "Working Bob, le meilleur pour coder avec l’IA": "Working Bob, the best for coding with AI",
 "Claude Code, Codex et les IA open source dans une seule fenêtre, avec le terminal, vos fichiers, Git et le navigateur. Pour Windows, Mac et Linux.": "Claude Code, Codex and open source AIs in a single window, with the terminal, your files, Git and the browser. For Windows, Mac and Linux.",
 "Bob a réuni le meilleur pour coder avec l’IA": "Bob has brought together the best for coding with AI",
-"Ce qui vous freine, Bob s’en occupe": "Whatever slows you down, Bob takes care of it",
 "Claude Code, Codex et les IA open source, dans une seule fenêtre.": "Claude Code, Codex and open source AIs, in a single window.",
 "les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Claude Code et Codex suivent leurs propres réglages et peuvent écrire dans vos fichiers sans relecture.": "the coding tools exist on Windows, Mac and Linux, not on phones or in the browser. An online AI receives the code needed for the request. Claude Code and Codex follow their own settings and can write to your files without a review.",
 "Limites et coût": "Limits and cost",
@@ -363,7 +362,6 @@
 "Vous demandez, vous relisez, vous lancez. Tout se passe dans la même fenêtre.": "You ask, you review, you run. It all happens in the same window.",
 "Votre abonnement Claude ou ChatGPT, vos clés, ou une IA gratuite sur votre ordinateur.": "Your Claude or ChatGPT subscription, your keys, or a free AI on your computer.",
 "Le coût estimé de chaque réponse, et une limite du mois où Bob s’arrête.": "The estimated cost of each answer, and a monthly limit where Bob stops.",
-"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande.": "the coding tools exist on Windows, Mac and Linux, not on phones or in the browser. An online AI receives the code needed for the request.",
 "Coder avec Working Bob": "Coding with Working Bob",
 "Les IA de Working Bob": "The AIs in Working Bob",
 "Les coûts dans Working Bob": "Costs in Working Bob",
@@ -613,5 +611,14 @@
 "Un affichage plus clair": "A clearer display",
 "Plus de réglages": "More settings",
 "Une connexion plus simple à vos IA": "A simpler connection to your AIs",
-"Un meilleur contrôle de vos dépenses": "Better control of your spending"
+"Un meilleur contrôle de vos dépenses": "Better control of your spending",
+"Pourquoi Working Bob": "Why Working Bob",
+"Toutes vos IA au même endroit": "All your AIs in one place",
+"Abonnement Claude ou ChatGPT, clés, IA gratuites. Si l’une est en panne ou sans crédit, une autre peut prendre le relais.": "Claude or ChatGPT subscription, keys, free AIs. If one is down or out of credit, another can take over.",
+"L’IA la moins chère qui suffit": "The cheapest AI that does the job",
+"Auto la choisit à chaque demande. Et les IA reliées par clé s’arrêtent à votre limite du mois.": "Auto picks it for each request. And AIs connected with a key stop at your monthly limit.",
+"Parlez à Bob, il vous répond": "Talk to Bob, he answers",
+"Dictez votre demande, puis écoutez sa réponse avec la voix que vous choisissez.": "Dictate your request, then listen to his answer in the voice you choose.",
+"Et vous gardez la main": "And you stay in control",
+"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Sur Mac, certaines de ces fonctions arriveront plus tard.": "the coding tools exist on Windows, Mac and Linux, not on phones or in the browser. An online AI receives the code needed for the request. On Mac, some of these features will come later."
 }

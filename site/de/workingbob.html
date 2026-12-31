@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?34">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?35">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">Zum Inhalt</a>
@@ -64,6 +64,24 @@
   <button class="pause" type="button" hidden><span>Film anhalten</span><span hidden>Film abspielen</span></button>
 </div></section>
 
+<section class="bande">
+  <div class="large">
+    <h2>Warum Working Bob</h2>
+    <ul class="cartes atouts">
+      <li><div><h3><a href="workingbob-ia">Alle Ihre KIs an einem Ort</a></h3><p>Claude- oder ChatGPT-Abo, Schlüssel, kostenlose KIs. Fällt eine aus oder ist ihr Guthaben leer, kann eine andere übernehmen.</p>
+        <div class="vue mur" aria-hidden="true"><img src="../img/ia/claude.svg" alt="" width="24" height="24"><img src="../img/ia/openai.svg" alt="" width="24" height="24"><img src="../img/ia/gemini.svg" alt="" width="24" height="24"><img src="../img/ia/mistral.svg" alt="" width="24" height="24"><img src="../img/ia/grok.svg" alt="" width="24" height="24"><img src="../img/ia/deepseek.svg" alt="" width="24" height="24"><img src="../img/ia/qwen.svg" alt="" width="24" height="24"><img src="../img/ia/gemma.svg" alt="" width="24" height="24"></div></div>
+        <div class="vue relaye" aria-hidden="true"><p class="bulle">Kunden werden doppelt belastet, wenn das Netz ausfällt</p><p><img src="../img/ia/claude.svg" alt="" width="24" height="24"><span>Claude Opus 5.6</span><em class="non">Kein Guthaben</em></p><p class="repond"><img src="../img/ia/mistral.svg" alt="" width="24" height="24"><span>Mistral</span><em class="oui">Antwortet stattdessen</em></p></div>
+      </li>
+      <li><h3><a href="workingbob-couts">Die günstigste KI, die ausreicht</a></h3><p>Auto wählt sie bei jeder Anfrage. Und KIs mit Schlüssel halten an Ihrem Monatslimit an.</p>
+        <div class="vue courbe" aria-hidden="true"><p>Limit auf 20 $ festgelegt</p><div><i style="--h:0.0%"></i><i style="--h:2.0%"></i><i style="--h:4.5%"></i><i style="--h:4.5%"></i><i style="--h:8.0%"></i><i style="--h:11.5%"></i><i style="--h:14.5%"></i><i style="--h:14.5%"></i><i style="--h:15.0%"></i><i style="--h:19.0%"></i><i style="--h:24.5%"></i><i style="--h:28.0%"></i><i style="--h:30.5%"></i><i style="--h:30.5%"></i><i style="--h:32.0%"></i><i style="--h:37.5%"></i><i style="--h:43.0%"></i><i style="--h:46.5%"></i><i style="--h:52.0%"></i><i style="--h:52.0%"></i><i style="--h:53.5%"></i><i style="--h:63.8%"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i></div></div>
+      </li>
+      <li><h3><a href="workingbob-coder">Sprechen Sie mit Bob, er antwortet</a></h3><p>Diktieren Sie Ihre Anfrage und hören Sie seine Antwort mit der Stimme, die Sie wählen.</p>
+        <div class="vue parole" aria-hidden="true"><p class="bulle"><span class="onde"><i style="--h:30%"></i><i style="--h:55%"></i><i style="--h:85%"></i><i style="--h:60%"></i><i style="--h:100%"></i><i style="--h:70%"></i><i style="--h:40%"></i><i style="--h:75%"></i><i style="--h:95%"></i><i style="--h:50%"></i><i style="--h:65%"></i><i style="--h:35%"></i><i style="--h:80%"></i><i style="--h:55%"></i><i style="--h:25%"></i></span></p><p class="reponse-voix"><img src="../img/jeton-working.webp" alt="" width="56" height="56"><span class="onde"><i style="--h:25%"></i><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:40%"></i><i style="--h:60%"></i><i style="--h:90%"></i><i style="--h:100%"></i><i style="--h:65%"></i><i style="--h:80%"></i><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:95%"></i><i style="--h:60%"></i><i style="--h:35%"></i><i style="--h:55%"></i><i style="--h:75%"></i><i style="--h:40%"></i><i style="--h:20%"></i></span></p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
 <section class="bande" id="essai">
   <div class="large">
     <h2>Testen Sie es auf dieser Seite</h2>
@@ -96,23 +114,17 @@
 
 <section class="bande">
   <div class="large">
-    <h2>Was Sie ausbremst, übernimmt Bob</h2>
+    <h2>Und Sie behalten die Kontrolle</h2>
     <ul class="cartes">
       <li><h3><a href="workingbob-coder">Programmieren</a></h3><p>Sie fragen, prüfen und starten. Alles passiert im selben Fenster.</p>
         <div class="vue code" aria-hidden="true"><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre></div>
-      </li>
-      <li><h3><a href="workingbob-ia">Die KIs</a></h3><p>Ihr Claude- oder ChatGPT-Abo, Ihre Schlüssel oder eine kostenlose KI auf Ihrem Computer.</p>
-        <div class="vue mur" aria-hidden="true"><img src="../img/ia/claude.svg" alt="" width="24" height="24"><img src="../img/ia/openai.svg" alt="" width="24" height="24"><img src="../img/ia/gemini.svg" alt="" width="24" height="24"><img src="../img/ia/mistral.svg" alt="" width="24" height="24"><img src="../img/ia/grok.svg" alt="" width="24" height="24"><img src="../img/ia/deepseek.svg" alt="" width="24" height="24"><img src="../img/ia/qwen.svg" alt="" width="24" height="24"><img src="../img/ia/gemma.svg" alt="" width="24" height="24"></div>
-      </li>
-      <li><h3><a href="workingbob-couts">Kosten</a></h3><p>Die geschätzten Kosten jeder Antwort und ein Monatslimit, bei dem Bob stoppt.</p>
-        <div class="vue courbe" aria-hidden="true"><p>Limit auf 20 $ festgelegt</p><div><i style="--h:0.0%"></i><i style="--h:2.0%"></i><i style="--h:4.5%"></i><i style="--h:4.5%"></i><i style="--h:8.0%"></i><i style="--h:11.5%"></i><i style="--h:14.5%"></i><i style="--h:14.5%"></i><i style="--h:15.0%"></i><i style="--h:19.0%"></i><i style="--h:24.5%"></i><i style="--h:28.0%"></i><i style="--h:30.5%"></i><i style="--h:30.5%"></i><i style="--h:32.0%"></i><i style="--h:37.5%"></i><i style="--h:43.0%"></i><i style="--h:46.5%"></i><i style="--h:52.0%"></i><i style="--h:52.0%"></i><i style="--h:53.5%"></i><i style="--h:63.8%"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i></div></div>
       </li>
       <li><h3><a href="workingbob-securite">Sicherheit</a></h3><p>Standardmäßig prüfen Sie jede Änderung, bevor sie geschrieben wird.</p>
         <div class="vue accord" aria-hidden="true"><p class="choisir"><b>In Dateien schreiben</b><span>Alles verwerfen</span></p></div>
       </li>
     </ul>
   </div>
-  <div class="large"><p class="franc"><b>Gut zu wissen:</b> Die Werkzeuge zum Programmieren gibt es für Windows, Mac und Linux, nicht fürs Handy und nicht im Browser. Eine Online-KI erhält den für die Anfrage nötigen Code.</p></div>
+  <div class="large"><p class="franc"><b>Gut zu wissen:</b> Die Werkzeuge zum Programmieren gibt es für Windows, Mac und Linux, nicht fürs Handy und nicht im Browser. Eine Online-KI erhält den für die Anfrage nötigen Code. Auf dem Mac kommen einige dieser Funktionen später.</p></div>
 </section>
 
 </main>

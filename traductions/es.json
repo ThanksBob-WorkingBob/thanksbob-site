@@ -255,7 +255,6 @@
 "Working Bob, le meilleur pour coder avec l’IA": "Working Bob, lo mejor para programar con IA",
 "Claude Code, Codex et les IA open source dans une seule fenêtre, avec le terminal, vos fichiers, Git et le navigateur. Pour Windows, Mac et Linux.": "Claude Code, Codex y las IA open source en una sola ventana, con el terminal, sus archivos, Git y el navegador. Para Windows, Mac y Linux.",
 "Bob a réuni le meilleur pour coder avec l’IA": "Bob ha reunido lo mejor para programar con IA",
-"Ce qui vous freine, Bob s’en occupe": "Lo que le frena, Bob se encarga",
 "Claude Code, Codex et les IA open source, dans une seule fenêtre.": "Claude Code, Codex y las IA open source, en una sola ventana.",
 "les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Claude Code et Codex suivent leurs propres réglages et peuvent écrire dans vos fichiers sans relecture.": "las herramientas para programar existen en Windows, Mac y Linux, no en el teléfono ni en el navegador. Una IA en línea recibe el código necesario para la petición. Claude Code y Codex siguen sus propios ajustes y pueden escribir en sus archivos sin revisión.",
 "Limites et coût": "Límites y coste",
@@ -363,7 +362,6 @@
 "Vous demandez, vous relisez, vous lancez. Tout se passe dans la même fenêtre.": "Usted pide, revisa y ejecuta. Todo ocurre en la misma ventana.",
 "Votre abonnement Claude ou ChatGPT, vos clés, ou une IA gratuite sur votre ordinateur.": "Su suscripción a Claude o ChatGPT, sus claves o una IA gratuita en su computadora.",
 "Le coût estimé de chaque réponse, et une limite du mois où Bob s’arrête.": "El coste estimado de cada respuesta y un límite mensual en el que Bob se detiene.",
-"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande.": "las herramientas para programar existen en Windows, Mac y Linux, no en el teléfono ni en el navegador. Una IA en línea recibe el código útil para la petición.",
 "Coder avec Working Bob": "Programar con Working Bob",
 "Les IA de Working Bob": "Las IA de Working Bob",
 "Les coûts dans Working Bob": "Los costes en Working Bob",
@@ -613,5 +611,14 @@
 "Un affichage plus clair": "Una presentación más clara",
 "Plus de réglages": "Más ajustes",
 "Une connexion plus simple à vos IA": "Una conexión más sencilla con sus IA",
-"Un meilleur contrôle de vos dépenses": "Un mejor control de sus gastos"
+"Un meilleur contrôle de vos dépenses": "Un mejor control de sus gastos",
+"Pourquoi Working Bob": "Por qué Working Bob",
+"Toutes vos IA au même endroit": "Todas sus IA en el mismo lugar",
+"Abonnement Claude ou ChatGPT, clés, IA gratuites. Si l’une est en panne ou sans crédit, une autre peut prendre le relais.": "Suscripción a Claude o ChatGPT, claves, IA gratuitas. Si una falla o se queda sin crédito, otra puede tomar el relevo.",
+"L’IA la moins chère qui suffit": "La IA más barata que basta",
+"Auto la choisit à chaque demande. Et les IA reliées par clé s’arrêtent à votre limite du mois.": "Auto la elige en cada solicitud. Y las IA conectadas con clave se detienen en su límite del mes.",
+"Parlez à Bob, il vous répond": "Hable con Bob, él le responde",
+"Dictez votre demande, puis écoutez sa réponse avec la voix que vous choisissez.": "Dicte su solicitud y escuche su respuesta con la voz que elija.",
+"Et vous gardez la main": "Y usted mantiene el control",
+"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Sur Mac, certaines de ces fonctions arriveront plus tard.": "las herramientas para programar existen en Windows, Mac y Linux, no en el teléfono ni en el navegador. Una IA en línea recibe el código útil para la petición. En Mac, algunas de estas funciones llegarán más adelante."
 }

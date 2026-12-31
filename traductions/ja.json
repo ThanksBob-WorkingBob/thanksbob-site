@@ -255,7 +255,6 @@
 "Working Bob, le meilleur pour coder avec l’IA": "Working Bob、AIでコードを書くための最良の道具",
 "Claude Code, Codex et les IA open source dans une seule fenêtre, avec le terminal, vos fichiers, Git et le navigateur. Pour Windows, Mac et Linux.": "Claude Code、Codex、オープンソースのAIを、ターミナル、ファイル、Git、ブラウザと一緒にひとつのウィンドウで。Windows、Mac、Linuxに対応。",
 "Bob a réuni le meilleur pour coder avec l’IA": "AIでコードを書くための最良の道具を、Bobがひとつに",
-"Ce qui vous freine, Bob s’en occupe": "あなたの足を止めるものは、Bobが引き受けます",
 "Claude Code, Codex et les IA open source, dans une seule fenêtre.": "Claude Code、Codex、オープンソースのAIを、ひとつのウィンドウで。",
 "les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Claude Code et Codex suivent leurs propres réglages et peuvent écrire dans vos fichiers sans relecture.": "コーディング用のツールはWindows、Mac、Linuxで使えます。スマートフォンとブラウザでは使えません。オンラインのAIには、依頼に必要なコードが送信されます。Claude CodeとCodexはそれぞれの設定に従い、確認なしでファイルに書き込むことがあります。",
 "Limites et coût": "上限と費用",
@@ -363,7 +362,6 @@
 "Vous demandez, vous relisez, vous lancez. Tout se passe dans la même fenêtre.": "頼む、確かめる、実行する。すべて同じウィンドウの中でできます。",
 "Votre abonnement Claude ou ChatGPT, vos clés, ou une IA gratuite sur votre ordinateur.": "ClaudeやChatGPTのプラン、自分のAPIキー、またはパソコンで動く無料のAI。",
 "Le coût estimé de chaque réponse, et une limite du mois où Bob s’arrête.": "答えごとの推定料金と、Bobが止まる月の上限。",
-"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande.": "コードを書く機能はWindows、Mac、Linuxで使えます。スマートフォンやブラウザでは使えません。オンラインのAIには、依頼に必要なコードが送られます。",
 "Coder avec Working Bob": "Working Bobでコードを書く",
 "Les IA de Working Bob": "Working Bobで使えるAI",
 "Les coûts dans Working Bob": "Working Bobの料金管理",
@@ -613,5 +611,14 @@
 "Un affichage plus clair": "表示がより見やすく",
 "Plus de réglages": "設定が増えました",
 "Une connexion plus simple à vos IA": "AIとの接続がより簡単に",
-"Un meilleur contrôle de vos dépenses": "支出をより管理しやすく"
+"Un meilleur contrôle de vos dépenses": "支出をより管理しやすく",
+"Pourquoi Working Bob": "Working Bobを選ぶ理由",
+"Toutes vos IA au même endroit": "お使いのAIをひとつの場所に",
+"Abonnement Claude ou ChatGPT, clés, IA gratuites. Si l’une est en panne ou sans crédit, une autre peut prendre le relais.": "ClaudeやChatGPTのサブスクリプション、キー、無料のAI。ひとつが止まったりクレジットが切れたりしたら、別のAIに引き継げます。",
+"L’IA la moins chère qui suffit": "十分にこなせる、いちばん安いAI",
+"Auto la choisit à chaque demande. Et les IA reliées par clé s’arrêtent à votre limite du mois.": "依頼ごとにAutoが選びます。キーでつないだAIは、月の上限で止まります。",
+"Parlez à Bob, il vous répond": "Bobに話しかけると、答えてくれます",
+"Dictez votre demande, puis écoutez sa réponse avec la voix que vous choisissez.": "依頼を声で伝えて、選んだ声で答えを聞けます。",
+"Et vous gardez la main": "決めるのは、いつもあなた",
+"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Sur Mac, certaines de ces fonctions arriveront plus tard.": "コードを書く機能はWindows、Mac、Linuxで使えます。スマートフォンやブラウザでは使えません。オンラインのAIには、依頼に必要なコードが送られます。Macでは、一部の機能は後日の提供です。"
 }

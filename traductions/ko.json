@@ -255,7 +255,6 @@
 "Working Bob, le meilleur pour coder avec l’IA": "Working Bob, AI 코딩을 위한 최고의 도구",
 "Claude Code, Codex et les IA open source dans une seule fenêtre, avec le terminal, vos fichiers, Git et le navigateur. Pour Windows, Mac et Linux.": "Claude Code, Codex, 오픈 소스 AI를 터미널, 파일, Git, 브라우저와 함께 한 창에서. Windows, Mac, Linux용.",
 "Bob a réuni le meilleur pour coder avec l’IA": "Bob이 AI 코딩에 가장 좋은 것들을 한데 모았어요",
-"Ce qui vous freine, Bob s’en occupe": "발목을 잡는 문제는 Bob이 맡아요",
 "Claude Code, Codex et les IA open source, dans une seule fenêtre.": "Claude Code, Codex, 오픈 소스 AI를 한 창에서.",
 "les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Claude Code et Codex suivent leurs propres réglages et peuvent écrire dans vos fichiers sans relecture.": "코딩 도구는 Windows, Mac, Linux에서 쓸 수 있고, 휴대폰과 브라우저에서는 쓸 수 없습니다. 온라인 AI에는 요청에 필요한 코드가 전송됩니다. Claude Code와 Codex는 자체 설정을 따르며, 검토 없이 파일에 쓸 수 있습니다.",
 "Limites et coût": "한도와 비용",
@@ -363,7 +362,6 @@
 "Vous demandez, vous relisez, vous lancez. Tout se passe dans la même fenêtre.": "부탁하고, 검토하고, 실행해요. 모두 한 창에서 이루어져요.",
 "Votre abonnement Claude ou ChatGPT, vos clés, ou une IA gratuite sur votre ordinateur.": "Claude나 ChatGPT 구독, 내 API 키, 또는 내 컴퓨터의 무료 AI.",
 "Le coût estimé de chaque réponse, et une limite du mois où Bob s’arrête.": "답변마다의 예상 비용과 Bob이 멈추는 월 한도.",
-"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande.": "코딩 도구는 Windows, Mac, Linux에서 쓸 수 있고, 휴대폰이나 브라우저에서는 쓸 수 없어요. 온라인 AI는 요청에 필요한 코드를 받아요.",
 "Coder avec Working Bob": "Working Bob으로 코딩하기",
 "Les IA de Working Bob": "Working Bob의 AI",
 "Les coûts dans Working Bob": "Working Bob의 비용",
@@ -613,5 +611,14 @@
 "Un affichage plus clair": "더 또렷한 화면",
 "Plus de réglages": "더 많은 설정",
 "Une connexion plus simple à vos IA": "AI와 더 쉽게 연결",
-"Un meilleur contrôle de vos dépenses": "더 나은 지출 관리"
+"Un meilleur contrôle de vos dépenses": "더 나은 지출 관리",
+"Pourquoi Working Bob": "왜 Working Bob인가",
+"Toutes vos IA au même endroit": "모든 AI를 한곳에서",
+"Abonnement Claude ou ChatGPT, clés, IA gratuites. Si l’une est en panne ou sans crédit, une autre peut prendre le relais.": "Claude나 ChatGPT 구독, 키, 무료 AI. 하나가 멈추거나 크레딧이 떨어지면 다른 AI가 이어받을 수 있습니다.",
+"L’IA la moins chère qui suffit": "충분히 해내는 가장 저렴한 AI",
+"Auto la choisit à chaque demande. Et les IA reliées par clé s’arrêtent à votre limite du mois.": "요청마다 Auto가 골라 줍니다. 키로 연결한 AI는 월 한도에서 멈춥니다.",
+"Parlez à Bob, il vous répond": "Bob에게 말하면 대답해 줘요",
+"Dictez votre demande, puis écoutez sa réponse avec la voix que vous choisissez.": "요청을 말로 하고, 고른 목소리로 답을 들으세요.",
+"Et vous gardez la main": "결정은 언제나 당신이",
+"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Sur Mac, certaines de ces fonctions arriveront plus tard.": "코딩 도구는 Windows, Mac, Linux에서 쓸 수 있고, 휴대폰이나 브라우저에서는 쓸 수 없어요. 온라인 AI는 요청에 필요한 코드를 받아요. Mac에서는 일부 기능이 나중에 제공됩니다."
 }
