@@ -264,3 +264,8 @@ body:not(.wb) .tourne b+b,.wb .tourne b:first-child{animation:monte .2s ease-out
 @media(max-width:1500px){:lang(de)>.wb .haut>nav,:lang(de)>.wb .haut>.menu.lang{display:none!important}:lang(de)>.wb .haut>.menu:not(.lang){display:block}}
 .pied .boutons{display:flex;flex-wrap:wrap;gap:12px;margin:0;max-width:none}
 .wb main>.bande:has(.etape)+.bande:has(.etape){margin-top:calc(16px - clamp(44px,6vw,84px))}.wb main>.bande+.bande>.etape:first-child{padding-top:clamp(24px,3vw,40px)}
+/* Questions de Working Bob : une case par question, le contact en bleu. */
+.faq.cases{gap:16px;margin-top:0}.faq.cases>div{padding:clamp(24px,3vw,40px);border-radius:28px;background:#4d68ff24}.wb .faq.cases dt{font-size:clamp(1.5rem,2.2vw,1.9rem);margin-bottom:.8rem}.wb .faq.cases dd{color:#dde3ff;font-size:clamp(1.12rem,1.5vw,1.25rem);line-height:1.5}
+.faq.cases>div:last-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:16px 48px;align-items:center;background:var(--marque);padding:clamp(28px,4vw,52px)}.wb .faq.cases>div:last-child dt{font-size:clamp(1.9rem,3.4vw,2.7rem);margin:0}.wb .faq.cases>div:last-child dd{color:#fff}.wb .faq.cases .btn{display:flex;width:fit-content;max-width:100%;margin-top:1.4rem;background:#fff;color:var(--marque)}
+.wb #installer .freins h3{color:#fff;font:600 clamp(1.5rem,2.2vw,1.9rem)/1.2 Outfit,"Atkinson Hyperlegible Next",sans-serif;margin-bottom:.8rem}
+@media(max-width:700px){.faq.cases>div:last-child{grid-template-columns:minmax(0,1fr)}}
