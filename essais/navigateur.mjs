@@ -122,10 +122,10 @@ await etape('avant la sortie : l’adresse mail part vers la liste d’attente, 
 const github = json => c => c.route('https://api.github.com/**', r => r.fulfill({ json, headers: { 'Access-Control-Allow-Origin': '*' } }));
 await etape('télécharger Working Bob : le bon numéro, et l’installeur dans la langue de la page', async () => {
   const noms = ['Windows.exe', 'Linux.deb'].flatMap(f => ['', '-fr', '-en', '-ja'].map(l => `WorkingBob-${f.replace('.', l + '.')}`));
-  for (const [page, l, tag, wb, neuf] of [['workingbob', 'fr', 'v2.4.0', '2.4.0', 0], ['workingbob', 'fr', 'v2.4.4-wb3.0.0', '3.0.0', 1], ['ja/workingbob', 'ja', 'v2.7.0-wb4.4.0', '4.4.0', 1]]) {
-    const { p, ctx, soucis } = await ouvrir({ page, routes: github({ tag_name: tag, body: 'Fichier Mac : version 2.0.0.', assets: neuf ? noms.map(name => ({ name })) : [] }) });
+  for (const [page, l, tag, wb, neuf, meme] of [['workingbob', 'fr', 'v2.4.0', '2.4.0', 0], ['workingbob', 'fr', 'v2.4.4-wb3.0.0', '3.0.0', 1], ['ja/workingbob', 'ja', 'v2.7.0-wb4.4.0', '4.4.0', 1], ['workingbob', 'fr', 'v3.1.1-wb7.0.0', '7.0.0', 1, 1]]) {
+    const { p, ctx, soucis } = await ouvrir({ page, routes: github({ tag_name: tag, body: meme ? '' : 'Fichier Mac : version 2.0.0.', assets: neuf ? noms.map(name => ({ name })) : [] }) });
     await p.waitForSelector('[data-os=win] .ver:not([hidden])'); const s = neuf ? '-' + l : '', lu = os => p.locator(`[data-os=${os}] .ver`).innerText(), va = os => p.locator(`[data-os=${os}] a`).getAttribute('href').then(h => h.split('/').pop());
-    assert.match(await lu('win'), new RegExp(wb + '$')); assert.match(await lu('linux'), new RegExp(wb + '$')); assert.match(await lu('mac'), /2\.0\.0$/);
+    assert.match(await lu('win'), new RegExp(wb + '$')); assert.match(await lu('linux'), new RegExp(wb + '$')); assert.match(await lu('mac'), meme ? /7\.0\.0$/ : /2\.0\.0$/, 'sans mention dans la publication, le fichier Mac a le numéro de Working Bob');
     assert.deepEqual([await va('win'), await va('linux'), await va('mac')], [`WorkingBob-Windows${s}.exe`, `WorkingBob-Linux${s}.deb`, 'ThanksBob-Mac.dmg']);
     assert.equal(await p.locator('.tele .btn:not(.trait)').count(), 1, 'un seul bouton plein'); assert.deepEqual(soucis, []); await ctx.close();
   }

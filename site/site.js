@@ -19,7 +19,7 @@ const vers = document.querySelectorAll('.ver');
 if (vers.length) fetch('https://api.github.com/repos/ThanksBob-WorkingBob/workingbob-appPC/releases/latest').then(r => r.ok ? r.json() : Promise.reject(r.status)).then(r => {
   const [, v, wb = v] = /^v([\d.]+)(?:-wb([\d.]+))?$/.exec(r.tag_name), mac = /Fichier Mac : version ([\d.]+\d)/.exec(r.body)?.[1], noms = (r.assets || []).map(x => x.name);
   for (const a of document.querySelectorAll('a[href*="/releases/latest/download/"]')) { const f = a.href.split('/').pop(), l = f.replace(/\.\w+$/, x => `-${document.documentElement.lang}${x}`); if (noms.includes(l)) a.href = a.href.replace(f, l); }
-  for (const x of vers) { const n = x.parentNode.dataset.os === 'mac' ? mac : wb; if (n) { x.lastElementChild.textContent = n; x.hidden = false; } }
+  for (const x of vers) { const n = x.parentNode.dataset.os === 'mac' ? mac || wb : wb; if (n) { x.lastElementChild.textContent = n; x.hidden = false; } }
 }).catch(() => {});
 
 // Menus : ils se referment quand on choisit une page, qu'on touche à côté ou avec Échap.
