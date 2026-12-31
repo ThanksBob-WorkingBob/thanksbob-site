@@ -4,7 +4,7 @@
 // À relancer après chaque changement des pages françaises.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 const R = new URL('..', import.meta.url).pathname, D = R + 'site/', BASE = 'https://thanksbob.app/';
-const PAGES = ['index.html', 'abonnements.html', 'workingbob.html', 'workingbob-coder.html', 'workingbob-ia.html', 'workingbob-couts.html', 'workingbob-securite.html', 'workingbob-questions.html', 'workingbob-nouveautes.html', 'workingbob-debit.html', 'workingbob-test.html', 'workingbob-lenteur.html', 'a-propos.html', 'questions.html'], LANGUES = { fr: ['Français', 'fr_FR'], en: ['English', 'en_US'], es: ['Español', 'es_ES'], de: ['Deutsch', 'de_DE'], ja: ['日本語', 'ja_JP'], ko: ['한국어', 'ko_KR'] };
+const PAGES = ['index.html', 'abonnements.html', 'workingbob.html', 'workingbob-coder.html', 'workingbob-ia.html', 'workingbob-couts.html', 'workingbob-securite.html', 'workingbob-questions.html', 'workingbob-nouveautes.html', 'workingbob-a-propos.html', 'workingbob-debit.html', 'workingbob-test.html', 'workingbob-lenteur.html', 'a-propos.html', 'questions.html'], LANGUES = { fr: ['Français', 'fr_FR'], en: ['English', 'en_US'], es: ['Español', 'es_ES'], de: ['Deutsch', 'de_DE'], ja: ['日本語', 'ja_JP'], ko: ['한국어', 'ko_KR'] };
 
 /** Remplace chaque texte visible par f(texte). Les noms propres et les nombres reviennent tels quels s'ils ne sont pas traduits. */
 function parcourir(html, f) {

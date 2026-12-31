@@ -14,7 +14,7 @@ const serveur = http.createServer(async (q, r) => {
   try { const o = await readFile(join(SITE, c)); r.writeHead(200, { 'Content-Type': TYPES[extname(c)] || 'application/octet-stream' }); r.end(o); } catch { r.writeHead(404); r.end('Introuvable'); }
 });
 await new Promise(ok => serveur.listen(PORT, '127.0.0.1', ok));
-const nav = await chromium.launch(), pause = ms => new Promise(r => setTimeout(r, ms)), LANGUES = ['', 'en/', 'es/', 'de/', 'ja/', 'ko/'], PAGES = ['', 'abonnements', 'workingbob', 'workingbob-coder', 'workingbob-ia', 'workingbob-couts', 'workingbob-securite', 'workingbob-questions', 'workingbob-nouveautes', 'workingbob-debit', 'workingbob-test', 'workingbob-lenteur', 'a-propos', 'questions'];
+const nav = await chromium.launch(), pause = ms => new Promise(r => setTimeout(r, ms)), LANGUES = ['', 'en/', 'es/', 'de/', 'ja/', 'ko/'], PAGES = ['', 'abonnements', 'workingbob', 'workingbob-coder', 'workingbob-ia', 'workingbob-couts', 'workingbob-securite', 'workingbob-questions', 'workingbob-nouveautes', 'workingbob-a-propos', 'workingbob-debit', 'workingbob-test', 'workingbob-lenteur', 'a-propos', 'questions'];
 let rates = 0;
 
 async function ouvrir({ tel, page = '', routes } = {}) {
@@ -108,7 +108,7 @@ await etape('rien ne dépasse, dans chaque langue et sur chaque largeur', async 
     const [l, i] = await p.evaluate(() => { for (const d of document.querySelectorAll('.toutes')) d.open = true; return [document.documentElement.scrollWidth, innerWidth]; });
     if (l > w || i !== w) mal.push(`${page || 'accueil'} en ${w} : ${l}`); await ctx.close();
   } }));
-  assert.equal(n, 504); assert.deepEqual(mal, []);
+  assert.equal(n, 540); assert.deepEqual(mal, []);
 });
 await etape('avant la sortie : l’adresse mail part vers la liste d’attente, dans la langue de la page', async () => {
   for (const [page, l, tel] of [['', 'fr', 0], ['en/', 'en', 1]]) {
