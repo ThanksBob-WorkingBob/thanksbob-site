@@ -252,3 +252,6 @@ body:not(.wb) .tourne b+b,.wb .tourne b:first-child{animation:monte .2s ease-out
 .wb .suite-bob p{font-size:clamp(1.15rem,1.5vw,1.3rem);color:#c3ccf0;max-width:52ch}.suite-bob p+p{margin-top:.8rem}.wb .suite-bob .boutons{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.8rem;max-width:none}
 @media(max-width:700px){.points{grid-template-columns:minmax(0,1fr)}.solution .tete img{width:min(64%,260px)}.wb .etape h2{max-width:none}}
 .ecrire{margin-top:clamp(32px,4vw,52px);font-size:clamp(1.15rem,1.5vw,1.3rem)}
+/* Working Bob a huit liens en haut : un peu plus serrés, et l'allemand, plus long, garde le menu jusqu'à 1500 px. */
+@media(min-width:1401px) and (max-width:1780px){.wb .haut>nav{gap:13px;font-size:1rem}}
+@media(max-width:1500px){:lang(de)>.wb .haut>nav,:lang(de)>.wb .haut>.menu.lang{display:none!important}:lang(de)>.wb .haut>.menu:not(.lang){display:block}}
