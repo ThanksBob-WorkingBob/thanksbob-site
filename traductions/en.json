@@ -620,5 +620,15 @@
 "Parlez à Bob, il vous répond": "Talk to Bob, he answers",
 "Dictez votre demande, puis écoutez sa réponse avec la voix que vous choisissez.": "Dictate your request, then listen to his answer in the voice you choose.",
 "Et vous gardez la main": "And you stay in control",
-"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Sur Mac, certaines de ces fonctions arriveront plus tard.": "the coding tools exist on Windows, Mac and Linux, not on phones or in the browser. An online AI receives the code needed for the request. On Mac, some of these features will come later."
+"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Sur Mac, certaines de ces fonctions arriveront plus tard.": "the coding tools exist on Windows, Mac and Linux, not on phones or in the browser. An online AI receives the code needed for the request. On Mac, some of these features will come later.",
+"Plusieurs avis, un seul choix": "Several opinions, one choice",
+"Jusqu’à quatre IA en ligne répondent à la même demande. Vous gardez la meilleure réponse.": "Up to four online AIs answer the same request. You keep the best answer.",
+"Montrez, Bob comprend": "Point, and Bob understands",
+"Cliquez sur votre site ou dessinez dessus, puis dites ce qu’il faut changer.": "Click on your site or draw on it, then say what to change.",
+"Plusieurs travaux à la fois": "Several jobs at once",
+"Bob travaille à l’heure dite": "Bob works on schedule",
+"Un résumé le matin, des essais le soir, tant que l’application est ouverte.": "A summary in the morning, tests in the evening, as long as the app is open.",
+"Votre code peut rester chez vous": "Your code can stay with you",
+"Avec une IA installée, gratuite, il ne quitte pas votre ordinateur.": "With an installed, free AI, it never leaves your computer.",
+"Bob montre ce qu’il en reste, et quand il repart à zéro.": "Bob shows what is left of it, and when it resets."
 }

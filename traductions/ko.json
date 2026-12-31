@@ -620,5 +620,15 @@
 "Parlez à Bob, il vous répond": "Bob에게 말하면 대답해 줘요",
 "Dictez votre demande, puis écoutez sa réponse avec la voix que vous choisissez.": "요청을 말로 하고, 고른 목소리로 답을 들으세요.",
 "Et vous gardez la main": "결정은 언제나 당신이",
-"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Sur Mac, certaines de ces fonctions arriveront plus tard.": "코딩 도구는 Windows, Mac, Linux에서 쓸 수 있고, 휴대폰이나 브라우저에서는 쓸 수 없어요. 온라인 AI는 요청에 필요한 코드를 받아요. Mac에서는 일부 기능이 나중에 제공됩니다."
+"les outils pour coder existent sur Windows, Mac et Linux, pas sur téléphone ni dans le navigateur. Une IA en ligne reçoit le code utile à la demande. Sur Mac, certaines de ces fonctions arriveront plus tard.": "코딩 도구는 Windows, Mac, Linux에서 쓸 수 있고, 휴대폰이나 브라우저에서는 쓸 수 없어요. 온라인 AI는 요청에 필요한 코드를 받아요. Mac에서는 일부 기능이 나중에 제공됩니다.",
+"Plusieurs avis, un seul choix": "여러 의견, 하나의 선택",
+"Jusqu’à quatre IA en ligne répondent à la même demande. Vous gardez la meilleure réponse.": "온라인 AI가 최대 네 개까지 같은 요청에 답합니다. 가장 좋은 답을 고르세요.",
+"Montrez, Bob comprend": "가리키면 Bob이 알아들어요",
+"Cliquez sur votre site ou dessinez dessus, puis dites ce qu’il faut changer.": "사이트를 클릭하거나 그 위에 그린 뒤, 바꿀 점을 말하세요.",
+"Plusieurs travaux à la fois": "여러 작업을 한꺼번에",
+"Bob travaille à l’heure dite": "정한 시간에 Bob이 일해요",
+"Un résumé le matin, des essais le soir, tant que l’application est ouverte.": "앱이 열려 있는 동안 아침에는 요약, 저녁에는 테스트.",
+"Votre code peut rester chez vous": "코드를 내 컴퓨터에만 둘 수 있어요",
+"Avec une IA installée, gratuite, il ne quitte pas votre ordinateur.": "설치한 무료 AI를 쓰면 컴퓨터 밖으로 나가지 않습니다.",
+"Bob montre ce qu’il en reste, et quand il repart à zéro.": "얼마나 남았는지, 언제 초기화되는지 보여 줍니다."
 }

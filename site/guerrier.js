@@ -103,12 +103,12 @@ function jouer([bleu, nu, planche], fin, sens) {
   };
 
   let t = sens > 0 ? 0 : FIN, avant = 0, vu = true;
-  const oeil = new IntersectionObserver(([e]) => { vu = e.isIntersecting; }); oeil.observe(boite); // hors de l'écran, on attend
+  const oeil = new IntersectionObserver(([e]) => { vu = e.isIntersecting; }); oeil.observe(boite); // hors de l'écran, on ne dessine pas, mais le temps passe : la page change de couleur avec lui
   const finir = () => { if (sens > 0) { fin.style.opacity = 1; fin.elan = 1; } c.remove(); oeil.disconnect(); if (sens < 0) { boite.classList.remove('joue'); relever(boite, vivant); } }; // dans la même image : jamais un instant sans Bob
   boite.append(c); dessiner(t); boite.classList.add('joue');
   requestAnimationFrame(function tour(ms) {
     if (!c.isConnected) return;
-    if (vu && avant) t += sens * Math.min((ms - avant) / 1000, .05) * (sens > 0 ? 1 : t > 5 ? 3.4 : 2.3); // une machine lente ralentit, elle ne saute rien
+    if (avant) t += sens * Math.min((ms - avant) / 1000, .05) * (sens > 0 ? 1 : t > 5 ? 3.4 : 2.3); // une machine lente ralentit, elle ne saute rien
     avant = ms;
     if (sens > 0 && t > NOIR && R.classList.contains('arrivee')) { R.classList.remove('arrivee'); teindre(); nommer(true); }
     if (sens < 0 && t < 2.6 && R.classList.contains('retour')) { R.classList.remove('retour'); teindre(); nommer(false); }

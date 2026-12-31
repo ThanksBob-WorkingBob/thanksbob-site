@@ -145,6 +145,12 @@ await etape('le film : il se joue quand on le voit, se met en pause, et attend s
   await p.locator('.film .pause').click(); assert.ok(await arret()); await p.locator('.film .pause').click(); await p.waitForFunction(() => !document.querySelector('.film video').paused);
   await p.emulateMedia({ reducedMotion: 'reduce' }); await p.reload(); await p.locator('.film').scrollIntoViewIfNeeded(); await pause(600); assert.ok(await arret()); assert.deepEqual(soucis, []); await ctx.close();
 });
+await etape('Working Bob : la page passe à la nuit même si on descend avant la fin de la transformation', async () => {
+  const { p, ctx, soucis } = await ouvrir({ page: 'workingbob' }); await p.evaluate(() => scrollTo({ top: 2600, behavior: 'instant' }));
+  await p.waitForFunction(() => !document.documentElement.classList.contains('arrivee'), null, { timeout: 20000 });
+  assert.deepEqual(soucis, []); await ctx.close();
+});
+
 await etape('quelle IA pour mon appareil : une seule réponse, et elle suit le choix', async () => {
   const { p, ctx, soucis } = await ouvrir(); const vues = () => p.$$eval('.conseils>div', l => l.filter(x => getComputedStyle(x).visibility === 'visible').map(x => x.dataset.pour));
   for (const v of ['tel', 'peu', 'moyen', 'fort']) { await p.locator(`[name=appareil][value=${v}]`).check(); assert.deepEqual(await vues(), [v]); }
