@@ -251,3 +251,4 @@ body:not(.wb) .tourne b+b,.wb .tourne b:first-child{animation:monte .2s ease-out
 .wb main>.apres.bande{padding-top:0;margin-top:calc(-1*clamp(110px,19vw,290px))}.wb main>.apres.bande>.large:first-child{border:0;padding-top:0}
 .wb .suite-bob p{font-size:clamp(1.15rem,1.5vw,1.3rem);color:#c3ccf0;max-width:52ch}.suite-bob p+p{margin-top:.8rem}.wb .suite-bob .boutons{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.8rem;max-width:none}
 @media(max-width:700px){.points{grid-template-columns:minmax(0,1fr)}.solution .tete img{width:min(64%,260px)}.wb .etape h2{max-width:none}}
+.ecrire{margin-top:clamp(32px,4vw,52px);font-size:clamp(1.15rem,1.5vw,1.3rem)}
