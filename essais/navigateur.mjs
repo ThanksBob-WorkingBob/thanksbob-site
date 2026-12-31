@@ -7,14 +7,14 @@ import { extname, join, normalize } from 'node:path';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const SITE = new URL('../site/', import.meta.url).pathname, PORT = 8772, ICI = `http://127.0.0.1:${PORT}/`;
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.ico': 'image/x-icon', '.woff2': 'font/woff2' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.webm': 'video/webm', '.mp4': 'video/mp4', '.ico': 'image/x-icon', '.woff2': 'font/woff2' };
 // Sert le dossier site/ comme GitHub Pages : /a-propos sert a-propos.html.
 const serveur = http.createServer(async (q, r) => {
   let c = normalize(decodeURIComponent(new URL(q.url, ICI).pathname)); if (c.endsWith('/')) c += 'index.html'; else if (!extname(c)) c += '.html';
   try { const o = await readFile(join(SITE, c)); r.writeHead(200, { 'Content-Type': TYPES[extname(c)] || 'application/octet-stream' }); r.end(o); } catch { r.writeHead(404); r.end('Introuvable'); }
 });
 await new Promise(ok => serveur.listen(PORT, '127.0.0.1', ok));
-const nav = await chromium.launch(), pause = ms => new Promise(r => setTimeout(r, ms)), LANGUES = ['', 'en/', 'es/', 'de/', 'ja/', 'ko/'], PAGES = ['', 'abonnements', 'workingbob', 'workingbob-coder', 'workingbob-ia', 'workingbob-couts', 'workingbob-securite', 'a-propos'];
+const nav = await chromium.launch(), pause = ms => new Promise(r => setTimeout(r, ms)), LANGUES = ['', 'en/', 'es/', 'de/', 'ja/', 'ko/'], PAGES = ['', 'abonnements', 'workingbob', 'workingbob-coder', 'workingbob-ia', 'workingbob-couts', 'workingbob-securite', 'workingbob-questions', 'workingbob-nouveautes', 'workingbob-debit', 'workingbob-test', 'workingbob-lenteur', 'a-propos', 'questions'];
 let rates = 0;
 
 async function ouvrir({ tel, page = '', routes } = {}) {
@@ -108,10 +108,10 @@ await etape('rien ne dépasse, dans chaque langue et sur chaque largeur', async 
     const [l, i] = await p.evaluate(() => { for (const d of document.querySelectorAll('.toutes')) d.open = true; return [document.documentElement.scrollWidth, innerWidth]; });
     if (l > w || i !== w) mal.push(`${page || 'accueil'} en ${w} : ${l}`); await ctx.close();
   } }));
-  assert.equal(n, 288); assert.deepEqual(mal, []);
+  assert.equal(n, 504); assert.deepEqual(mal, []);
 });
 await etape('avant la sortie : l’adresse mail part vers la liste d’attente, dans la langue de la page', async () => {
-  for (const [page, l, tel] of [['', 'fr', 0], ['en/', 'en', 1], ['workingbob', 'fr', 1], ['ja/workingbob', 'ja', 0]]) {
+  for (const [page, l, tel] of [['', 'fr', 0], ['en/', 'en', 1]]) {
     let etat = 500; const recus = [];
     const { p, ctx, soucis } = await ouvrir({ page, tel, routes: c => c.route('https://caztpugtctkskksrxgxv.supabase.co/rest/v1/rpc/prevenir', r => { recus.push(r.request().postDataJSON()); return r.fulfill({ status: etat, headers: { 'Access-Control-Allow-Origin': '*' } }); }) });
     const vu = s => p.locator('#prevenir ' + s).isVisible(), envoyer = () => p.locator('#prevenir button').click();
@@ -120,6 +120,37 @@ await etape('avant la sortie : l’adresse mail part vers la liste d’attente, 
     etat = 204; await envoyer(); await p.waitForSelector('#prevenir .recu:not([hidden])'); assert.ok(!await vu('.rate') && !await vu('#mail'));
     assert.deepEqual(recus, Array(2).fill({ p_mail: 'zoe@exemple.fr', p_langue: l })); assert.deepEqual(soucis.filter(s => !/500/.test(s)), []); await ctx.close();
   }
+});
+const github = json => c => c.route('https://api.github.com/**', r => r.fulfill({ json, headers: { 'Access-Control-Allow-Origin': '*' } }));
+await etape('télécharger Working Bob : le bon numéro, et l’installeur dans la langue de la page', async () => {
+  const noms = ['Windows.exe', 'Linux.deb'].flatMap(f => ['', '-fr', '-en', '-ja'].map(l => `WorkingBob-${f.replace('.', l + '.')}`));
+  for (const [page, l, tag, wb, neuf] of [['workingbob', 'fr', 'v2.4.0', '2.4.0', 0], ['workingbob', 'fr', 'v2.4.4-wb3.0.0', '3.0.0', 1], ['ja/workingbob', 'ja', 'v2.7.0-wb4.4.0', '4.4.0', 1]]) {
+    const { p, ctx, soucis } = await ouvrir({ page, routes: github({ tag_name: tag, body: 'Fichier Mac : version 2.0.0.', assets: neuf ? noms.map(name => ({ name })) : [] }) });
+    await p.waitForSelector('[data-os=win] .ver:not([hidden])'); const s = neuf ? '-' + l : '', lu = os => p.locator(`[data-os=${os}] .ver`).innerText(), va = os => p.locator(`[data-os=${os}] a`).getAttribute('href').then(h => h.split('/').pop());
+    assert.match(await lu('win'), new RegExp(wb + '$')); assert.match(await lu('linux'), new RegExp(wb + '$')); assert.match(await lu('mac'), /2\.0\.0$/);
+    assert.deepEqual([await va('win'), await va('linux'), await va('mac')], [`WorkingBob-Windows${s}.exe`, `WorkingBob-Linux${s}.deb`, 'ThanksBob-Mac.dmg']);
+    assert.equal(await p.locator('.tele .btn:not(.trait)').count(), 1, 'un seul bouton plein'); assert.deepEqual(soucis, []); await ctx.close();
+  }
+  const { p, ctx } = await ouvrir({ page: 'workingbob', tel: 1 }); assert.ok(await p.locator('.surtel').isVisible() && !await p.locator('.tele').isVisible(), 'sur téléphone, on invite à passer sur ordinateur'); await ctx.close();
+});
+await etape('la démonstration : l’essai échoue, Bob propose, on accepte ou on annule', async () => {
+  await Promise.all([0, 1].map(async tel => {
+    const { p, ctx, soucis } = await ouvrir({ page: 'workingbob', tel }); const clic = n => p.locator('.gestes button:visible').nth(n).click(), vu = s => p.locator('.demo ' + s).first().isVisible();
+    assert.ok(!await vu('.non') && !await vu('ins')); await clic(0); assert.ok(await vu('.non')); await clic(0); await p.waitForSelector('.demo[data-pas="3"]'); assert.ok(await vu('ins') && await vu('del'));
+    await clic(1); assert.ok(await vu('.non') && !await vu('ins'), 'annuler laisse le code comme avant'); await clic(0); assert.ok(!await vu('.non')); await clic(0); await clic(0); await p.waitForSelector('.demo[data-pas="3"]');
+    await clic(0); assert.ok(await vu('.oui') && !await vu('.non')); assert.ok(await vu('a[href="workingbob-debit"]')); assert.deepEqual(soucis, []); await ctx.close();
+  }));
+});
+await etape('le film : il se joue quand on le voit, se met en pause, et attend si les animations sont refusées', async () => {
+  const { p, ctx, soucis } = await ouvrir({ page: 'workingbob' }); const arret = () => p.evaluate(() => document.querySelector('.film video').paused);
+  assert.ok(await arret(), 'pas avant d’être à l’écran'); await p.locator('.film').scrollIntoViewIfNeeded(); await p.waitForSelector('.film video.joue'); assert.ok(!await arret());
+  await p.locator('.film .pause').click(); assert.ok(await arret()); await p.locator('.film .pause').click(); await p.waitForFunction(() => !document.querySelector('.film video').paused);
+  await p.emulateMedia({ reducedMotion: 'reduce' }); await p.reload(); await p.locator('.film').scrollIntoViewIfNeeded(); await pause(600); assert.ok(await arret()); assert.deepEqual(soucis, []); await ctx.close();
+});
+await etape('quelle IA pour mon appareil : une seule réponse, et elle suit le choix', async () => {
+  const { p, ctx, soucis } = await ouvrir(); const vues = () => p.$$eval('.conseils>div', l => l.filter(x => getComputedStyle(x).visibility === 'visible').map(x => x.dataset.pour));
+  for (const v of ['tel', 'peu', 'moyen', 'fort']) { await p.locator(`[name=appareil][value=${v}]`).check(); assert.deepEqual(await vues(), [v]); }
+  assert.deepEqual(soucis, []); await ctx.close();
 });
 await etape('anciennes adresses : /site/… et les pages inconnues mènent au bon endroit', async () => {
   const f = await readFile(SITE + 'ailleurs.js', 'utf8'), va = (pathname, search = '') => { let u; new Function('location', f)({ pathname, search, hash: '', replace: x => { u = x; } }); return u; };

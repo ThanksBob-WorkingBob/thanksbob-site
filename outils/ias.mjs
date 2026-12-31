@@ -11,8 +11,8 @@ export function aJour(html, CATALOGUE, famille) {
   const liste = l.map(m => `      <li><img src="img/ia/${famille(m.n)}.svg" alt=""><b>${m.n}<small>${m.e}</small></b><span>${phrases[m.n] ?? `<strong>${m.t}</strong> ${m.p || ''}`.trim()}</span><i style="--t:${(m.mo / max * 100).toFixed(1)}%"></i><em>${go(m.mo)}</em></li>`).join('\n');
   return html
     .replace(/(<ul class="ia">\n)[\s\S]*?(\n    <\/ul>)/, (_, a, b) => a + liste + b)
-    .replace(/<h2>[^<]* IA open source, trois pour commencer<\/h2>/, `<h2>${nombre} IA open source, trois pour commencer</h2>`)
+    .replace(/<h2>[^<]* IA open source\. Laquelle pour vous\s\?<\/h2>/, `<h2>${nombre} IA open source. Laquelle pour vous\u00a0?</h2>`)
     .replace(/<summary>Voir les [^<]* IA<\/summary>/, `<summary>Voir les ${nombre.toLowerCase()} IA</summary>`)
-    // Les trois IA montrées d'abord : leur choix est écrit dans la page, leur taille vient du catalogue.
+    // L'IA conseillée pour chaque appareil : leur choix est écrit dans la page, leur taille vient du catalogue.
     .replace(/(<p class="nom">.*?<b>)([^<]+)(<\/b><em>)[^<]*/g, (_, a, n, b) => { const m = l.find(m => m.n === n); if (!m) throw new Error(n + ' n’est plus dans le catalogue : choisissez une autre IA dans site/index.html'); return a + n + b + go(m.mo); });
 }

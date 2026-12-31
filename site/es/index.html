@@ -22,14 +22,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.ico?5" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/web-192.png?5"><link rel="apple-touch-icon" href="../apple-touch-180.png?5">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?30">
 <script src="../passage.js?6"></script>
 </head><body>
 <a class="saut" href="#contenu">Ir al contenido</a>
 
 <header class="haut bande">
   <details class="menu"><summary><i aria-hidden="true"></i>Menú</summary>
-    <nav aria-label="Menú"><a href="./" aria-current="page">Inicio</a><a href="#donnees">Sus datos</a><a href="#modeles">Las IA</a><a href="#ecologie">Ecología</a><a href="abonnements">Suscripciones</a><a href="a-propos">Acerca de</a><a class="btn" href="#prevenir">Avisarme</a><nav class="langues" aria-label="Langue"><a href="../" lang="fr" hreflang="fr">Français</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../es/" lang="es" hreflang="es" aria-current="true">Español</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></nav></nav>
+    <nav aria-label="Menú"><a href="./" aria-current="page">Inicio</a><a href="#donnees">Sus datos</a><a href="#modeles">Las IA</a><a href="#ecologie">Ecología</a><a href="abonnements">Suscripciones</a><a href="a-propos">Acerca de</a><a href="questions">Preguntas</a><a class="btn" href="#prevenir">Avisarme</a><nav class="langues" aria-label="Langue"><a href="../" lang="fr" hreflang="fr">Français</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../es/" lang="es" hreflang="es" aria-current="true">Español</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></nav></nav>
   </details>
   <a class="logo" href="./"><img src="../img/logo.svg" alt="Thanks Bob" width="190" height="32"></a>
   <a class="duo" href="workingbob" aria-label="Ir a Working Bob"><span class="jetons" aria-hidden="true"><i></i><i></i></span><span class="vers-qui" aria-hidden="true"><b>Working<u> Bob</u></b><b>Thanks<u> Bob</u></b></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a>
@@ -38,7 +38,8 @@
   <a class="btn" href="#prevenir">Avisarme</a>
 </header>
 
-<main id="contenu">
+<main id="contenu" itemscope itemtype="https://schema.org/SoftwareApplication">
+<meta itemprop="name" content="Thanks Bob"><meta itemprop="applicationCategory" content="UtilitiesApplication"><meta itemprop="operatingSystem" content="Windows, macOS, Linux, iOS, Android"><meta itemprop="description" content="Una IA gratuita y privada, que responde incluso sin Internet."><link itemprop="url" href="https://thanksbob.app/es/"><link itemprop="image" href="https://thanksbob.app/img/partage.png">
 <div class="scene"><section class="hero bande">
   <div class="mots">
     <h1>La IA que se queda con usted</h1>
@@ -131,14 +132,23 @@
 <section class="bande bleu" id="modeles">
   <div class="large">
     <div class="intro">
-      <h2>Veinte IA open source, tres para empezar</h2>
+      <h2>Veinte IA de código abierto. ¿Cuál es la suya?</h2>
       <p>Las hacen Google, Mistral, Microsoft y otros, que permiten que todo el mundo las use gratis. ¿Tiene dudas? Thanks Bob le recomienda una.</p>
     </div>
-    <ul class="trio">
-      <li><h3>En un teléfono</h3><p>Para las preguntas de todos los días. Ni demasiado grande ni demasiado limitada.</p><p class="nom"><img src="../img/ia/qwen.svg" alt=""><b>Qwen3.5 2B</b><em>1,3 GB</em></p></li>
-      <li><h3>Para sus fotos</h3><p>Lee sus facturas y sus cartas en foto.</p><p class="nom"><img src="../img/ia/qwen.svg" alt=""><b>Qwen3-VL 4B</b><em>2,5 GB</em></p></li>
-      <li><h3>Sur un ordinateur</h3><p>Más potente, hecha en Francia. Necesita mucha memoria: 16 GB.</p><p class="nom"><img src="../img/ia/mistral.svg" alt=""><b>Ministral 3 8B</b><em>5,2 GB</em></p></li>
-    </ul>
+    <div class="lequel">
+      <fieldset><legend>Su dispositivo</legend>
+        <label><input type="radio" name="appareil" value="tel"><span>Un teléfono</span></label>
+        <label><input type="radio" name="appareil" value="peu"><span>Un ordenador con 4 GB de memoria</span></label>
+        <label><input type="radio" name="appareil" value="moyen" checked><span>Un ordenador con 8 GB de memoria</span></label>
+        <label><input type="radio" name="appareil" value="fort"><span>Un ordenador con 16 GB o más</span></label>
+      </fieldset>
+      <div class="conseils">
+        <div data-pour="tel"><p>La más pequeña, para empezar sin riesgo. En un teléfono reciente, pruebe después Qwen3.5 2B.</p><p class="nom"><img src="../img/ia/qwen.svg" alt=""><b>Qwen3.5 0.8B</b><em>0,5 GB</em></p></div>
+        <div data-pour="peu"><p>Ni demasiado grande ni demasiado limitada: para las preguntas de cada día.</p><p class="nom"><img src="../img/ia/qwen.svg" alt=""><b>Qwen3.5 2B</b><em>1,3 GB</em></p></div>
+        <div data-pour="moyen"><p>Hecha en Francia por Mistral AI. También lee sus fotos.</p><p class="nom"><img src="../img/ia/mistral.svg" alt=""><b>Ministral 3 3B</b><em>2,1 GB</em></p></div>
+        <div data-pour="fort"><p>La más potente de Mistral en esta lista, para peticiones difíciles.</p><p class="nom"><img src="../img/ia/mistral.svg" alt=""><b>Ministral 3 8B</b><em>5,2 GB</em></p></div>
+      </div>
+    </div>
     <details class="toutes"><summary>Ver las veinte IA</summary>
     <ul class="ia">
       <li><img src="../img/ia/qwen.svg" alt=""><b>Qwen3.5 0.8B<small>Alibaba</small></b><span><strong>La más pequeña</strong> Cabe en un teléfono pequeño y responde rápido.</span><i style="--t:9.4%"></i><em>0,5 GB</em></li>
@@ -212,11 +222,12 @@
 </main>
 
 <footer class="bande">
+  <div itemscope itemtype="https://schema.org/WebSite"><meta itemprop="name" content="Thanks Bob"><meta itemprop="alternateName" content="Working Bob"><link itemprop="url" href="https://thanksbob.app/"><div itemprop="publisher" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Thanks Bob"><link itemprop="url" href="https://thanksbob.app/"><link itemprop="logo" href="https://thanksbob.app/img/web-192.png"></div></div>
   <div class="large pied">
     <div><h2>Su IA, sus reglas</h2><a class="btn" href="#prevenir">Avisarme del lanzamiento</a></div>
     <img src="../img/bob.webp" alt="" width="1280" height="1280" loading="lazy">
   </div>
-  <p class="large fin"><a href="workingbob">Working Bob</a><a href="abonnements">Suscripciones</a><a href="a-propos">Acerca de</a><a href="../confidentialite" hreflang="fr">Privacidad</a> Los logotipos y los nombres de las IA y de las aplicaciones pertenecen a sus propietarios.</p>
+  <p class="large fin"><a href="workingbob">Working Bob</a><a href="abonnements">Suscripciones</a><a href="a-propos">Acerca de</a><a href="questions">Preguntas</a><a href="../confidentialite" hreflang="fr">Privacidad</a> Los logotipos y los nombres de las IA y de las aplicaciones pertenecen a sus propietarios.</p>
 </footer>
-<script src="../site.js?8" defer></script><script src="../guerrier.js?12" type="module"></script>
+<script src="../site.js?9" defer></script><script src="../guerrier.js?12" type="module"></script>
 </body></html>

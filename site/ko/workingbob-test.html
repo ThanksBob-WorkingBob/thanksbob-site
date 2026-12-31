@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>세 번에 한 번 실패하던 테스트 · Working Bob</title>
+<meta name="description" content="내 컴퓨터에서는 되는데 CI에서는 깨지고, 이유는 아무도 몰라요.">
+<meta name="theme-color" content="#070a18">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="canonical" href="https://thanksbob.app/ko/workingbob-test">
+<link rel="alternate" hreflang="fr" href="https://thanksbob.app/workingbob-test">
+<link rel="alternate" hreflang="en" href="https://thanksbob.app/en/workingbob-test">
+<link rel="alternate" hreflang="es" href="https://thanksbob.app/es/workingbob-test">
+<link rel="alternate" hreflang="de" href="https://thanksbob.app/de/workingbob-test">
+<link rel="alternate" hreflang="ja" href="https://thanksbob.app/ja/workingbob-test">
+<link rel="alternate" hreflang="ko" href="https://thanksbob.app/ko/workingbob-test">
+<link rel="alternate" hreflang="x-default" href="https://thanksbob.app/en/workingbob-test">
+<meta property="og:type" content="website"><meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://thanksbob.app/ko/workingbob-test">
+<meta property="og:site_name" content="Thanks Bob">
+<meta property="og:title" content="세 번에 한 번 실패하던 테스트">
+<meta property="og:description" content="내 컴퓨터에서는 되는데 CI에서는 깨지고, 이유는 아무도 몰라요.">
+<meta property="og:image" content="https://thanksbob.app/img/partage-workingbob-ko.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
+<link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../img/bob.webp" as="image">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?30">
+<script src="../passage.js?6"></script>
+</head><body class="wb">
+<a class="saut" href="#contenu">본문으로 가기</a>
+
+<header class="haut bande">
+  <details class="menu"><summary><i aria-hidden="true"></i>메뉴</summary>
+    <nav aria-label="메뉴"><a href="workingbob">홈</a><a href="workingbob-coder">코딩</a><a href="workingbob-ia">AI 소개</a><a href="workingbob-couts">비용</a><a href="workingbob-securite">안전</a><a href="workingbob-questions">질문</a><a href="workingbob-nouveautes">새 소식</a><a class="btn" href="workingbob#telecharger">다운로드</a><nav class="langues" aria-label="Langue"><a href="../workingbob-test" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob-test" lang="en" hreflang="en">English</a><a href="../es/workingbob-test" lang="es" hreflang="es">Español</a><a href="../de/workingbob-test" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob-test" lang="ja" hreflang="ja">日本語</a><a href="../ko/workingbob-test" lang="ko" hreflang="ko" aria-current="true">한국어</a></nav></nav>
+  </details>
+  <a class="logo" href="workingbob"><img src="../img/logo.svg" alt="Working Bob" width="190" height="32"></a>
+  <a class="duo" href="./" aria-label="Thanks Bob으로 전환"><span class="jetons" aria-hidden="true"><i></i><i></i></span><span class="vers-qui" aria-hidden="true"><b>Working<u> Bob</u></b><b>Thanks<u> Bob</u></b></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a>
+  <nav aria-label="메뉴"><a href="workingbob">홈</a><a href="workingbob-coder">코딩</a><a href="workingbob-ia">AI 소개</a><a href="workingbob-couts">비용</a><a href="workingbob-securite">안전</a></nav>
+  <details class="menu lang"><summary><b class="ici">한국어</b></summary><nav class="langues" aria-label="Langue"><a href="../workingbob-test" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob-test" lang="en" hreflang="en">English</a><a href="../es/workingbob-test" lang="es" hreflang="es">Español</a><a href="../de/workingbob-test" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob-test" lang="ja" hreflang="ja">日本語</a><a href="../ko/workingbob-test" lang="ko" hreflang="ko" aria-current="true">한국어</a></nav></details>
+  <a class="btn" href="workingbob#telecharger">다운로드</a>
+</header>
+
+<main id="contenu">
+<section class="bande entree">
+  <div class="large">
+    <h1>세 번에 한 번 실패하던 테스트</h1>
+    <p>내 컴퓨터에서는 되는데 CI에서는 깨지고, 이유는 아무도 몰라요.</p>
+  </div>
+</section>
+<section class="bande">
+  <div class="large">
+    <ol class="actes suite">
+      <li><div class="dit"><h2>문제</h2><p>통과할 때까지 CI를 다시 돌려요. 언젠가 그 테스트가 진짜 결함을 가려요.</p></div>
+        <div class="vue terminal" aria-hidden="true"><p>CI #412</p><p class="oui">✓ adds an item to the cart</p><p>CI #413</p><p class="non">✗ adds an item to the cart</p><p>expected 1 item, received 0</p></div>
+      </li>
+      <li><div class="dit"><h2>원인</h2><p>Bob이 성공한 실행과 실패한 실행을 비교해요. 서버가 장바구니를 다 저장하기 전에 테스트가 읽고 있었어요.</p></div>
+        <div class="vue code" aria-hidden="true"><p>tests/checkout.test.ts</p><pre><span>await page.click('#add');</span><span>expect(await cart()).toHaveLength(1);</span></pre></div>
+      </li>
+      <li><div class="dit"><h2>수정</h2><p>임의의 시간이 아니라 서버의 응답을 기다려요.</p></div>
+        <div class="vue code" aria-hidden="true"><p>tests/checkout.test.ts</p><pre><ins>const saved = page.waitForResponse('/api/cart');</ins><span>await page.click('#add');</span><ins>await saved;</ins><span>expect(await cart()).toHaveLength(1);</span></pre><p class="choisir"><b>파일에 쓰기</b><span>모두 취소</span></p></div>
+      </li>
+      <li><div class="dit"><h2>확인</h2><p>불안정한 테스트는 여러 번 확인해야 해요. Bob이 50번 실행해요.</p></div>
+        <div class="vue terminal" aria-hidden="true"><p><i>checkout-api $</i> npx playwright test --repeat-each=50</p><p class="oui">50 passed</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>알아 두세요.</b> 이 페이지를 위해 쓴 예시예요. Bob도 틀릴 수 있으니 제안은 항상 확인하세요.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-lenteur"><span><b>여는 데 8초 걸리던 페이지</b> <span>주문이 10건이면 괜찮아요. 500건이면 페이지가 느려져요.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
+</main>
+
+<footer class="bande">
+  <div class="large pied">
+    <div><h2>나의 AI, 나의 규칙</h2><a class="btn" href="workingbob#telecharger">Working Bob 다운로드</a></div>
+    <img src="../img/guerrier.webp" alt="" width="1200" height="1200" loading="lazy">
+  </div>
+  <p class="large fin"><a href="workingbob-coder">코딩</a><a href="workingbob-ia">AI 소개</a><a href="workingbob-couts">비용</a><a href="workingbob-securite">안전</a><a href="workingbob-questions">질문</a><a href="workingbob-nouveautes">새 소식</a><a href="./">Thanks Bob</a><a href="../confidentialite" hreflang="fr">개인정보 보호</a> AI와 앱의 로고와 이름은 각 소유자의 것이에요.</p>
+</footer>
+<script src="../site.js?9" defer></script><script src="../guerrier.js?12" type="module"></script>
+</body></html>

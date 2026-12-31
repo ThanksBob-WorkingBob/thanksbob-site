@@ -4,7 +4,7 @@
 <title>Working Bob、AIでコードを書くための最良の道具</title>
 <meta name="description" content="Claude Code、Codex、オープンソースのAIを、ターミナル、ファイル、Git、ブラウザと一緒にひとつのウィンドウで。Windows、Mac、Linuxに対応。">
 <meta name="theme-color" content="#070a18">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://caztpugtctkskksrxgxv.supabase.co; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.github.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <link rel="canonical" href="https://thanksbob.app/ja/workingbob">
 <link rel="alternate" hreflang="fr" href="https://thanksbob.app/workingbob">
 <link rel="alternate" hreflang="en" href="https://thanksbob.app/en/workingbob">
@@ -16,52 +16,84 @@
 <meta property="og:type" content="website"><meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://thanksbob.app/ja/workingbob">
 <meta property="og:site_name" content="Thanks Bob">
-<meta property="og:title" content="コードを書くためのWorking Bob">
-<meta property="og:description" content="お使いの機器にインストールする、オープンソースのAI。">
-<meta property="og:image" content="https://thanksbob.app/img/partage.png">
+<meta property="og:title" content="Working Bob、AIでコードを書くための最良の道具">
+<meta property="og:description" content="Claude Code、Codex、オープンソースのAIを、ひとつのウィンドウで。">
+<meta property="og:image" content="https://thanksbob.app/img/partage-workingbob-ja.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?30">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">本文へ移動</a>
 
 <header class="haut bande">
   <details class="menu"><summary><i aria-hidden="true"></i>メニュー</summary>
-    <nav aria-label="メニュー"><a href="workingbob" aria-current="page">ホーム</a><a href="workingbob-coder">コードを書く</a><a href="workingbob-ia">AI一覧</a><a href="workingbob-couts">料金</a><a href="workingbob-securite">安全</a><a class="btn" href="#prevenir">通知を受け取る</a><nav class="langues" aria-label="Langue"><a href="../workingbob" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob" lang="en" hreflang="en">English</a><a href="../es/workingbob" lang="es" hreflang="es">Español</a><a href="../de/workingbob" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../ko/workingbob" lang="ko" hreflang="ko">한국어</a></nav></nav>
+    <nav aria-label="メニュー"><a href="workingbob" aria-current="page">ホーム</a><a href="workingbob-coder">コードを書く</a><a href="workingbob-ia">AI一覧</a><a href="workingbob-couts">料金</a><a href="workingbob-securite">安全</a><a href="workingbob-questions">質問</a><a href="workingbob-nouveautes">新着情報</a><a class="btn" href="#telecharger">ダウンロード</a><nav class="langues" aria-label="Langue"><a href="../workingbob" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob" lang="en" hreflang="en">English</a><a href="../es/workingbob" lang="es" hreflang="es">Español</a><a href="../de/workingbob" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../ko/workingbob" lang="ko" hreflang="ko">한국어</a></nav></nav>
   </details>
   <a class="logo" href="workingbob"><img src="../img/logo.svg" alt="Working Bob" width="190" height="32"></a>
   <a class="duo" href="./" aria-label="Thanks Bobに切り替える"><span class="jetons" aria-hidden="true"><i></i><i></i></span><span class="vers-qui" aria-hidden="true"><b>Working<u> Bob</u></b><b>Thanks<u> Bob</u></b></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a>
   <nav aria-label="ページ内の項目"><a href="workingbob" aria-current="page">ホーム</a><a href="workingbob-coder">コードを書く</a><a href="workingbob-ia">AI一覧</a><a href="workingbob-couts">料金</a><a href="workingbob-securite">安全</a></nav>
   <details class="menu lang"><summary><b class="ici">日本語</b></summary><nav class="langues" aria-label="Langue"><a href="../workingbob" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob" lang="en" hreflang="en">English</a><a href="../es/workingbob" lang="es" hreflang="es">Español</a><a href="../de/workingbob" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../ko/workingbob" lang="ko" hreflang="ko">한국어</a></nav></details>
-  <a class="btn" href="#prevenir">通知を受け取る</a>
+  <a class="btn" href="#telecharger">ダウンロード</a>
 </header>
 
-<main id="contenu">
+<main id="contenu" itemscope itemtype="https://schema.org/SoftwareApplication">
+<meta itemprop="name" content="Working Bob"><meta itemprop="applicationCategory" content="DeveloperApplication"><meta itemprop="operatingSystem" content="Windows, macOS, Linux"><meta itemprop="description" content="Claude Code、Codex、オープンソースのAIを、ひとつのウィンドウで。"><link itemprop="url" href="https://thanksbob.app/ja/workingbob"><link itemprop="image" href="https://thanksbob.app/img/partage-workingbob-ja.jpg">
+<div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="0"><meta itemprop="priceCurrency" content="EUR"></div>
 <div class="scene"><section class="hero bande">
   <div class="mots">
     <h1>AIでコードを書くための最良の道具を、Bobがひとつに</h1>
     <p>Claude Code、Codex、オープンソースのAIを、ひとつのウィンドウで。</p>
-    <form class="prevenir" id="prevenir">
-      <p class="sort">Working Bob、まもなく公開</p>
-      <div class="champs">
-        <label for="mail">メールアドレス</label>
-        <input id="mail" name="mail" type="email" autocomplete="email" maxlength="254" required>
-        <button class="btn">通知を受け取る</button>
-      </div>
-      <div role="status">
-        <p class="recu" hidden>登録しました。公開日にメールでお知らせします。</p>
-        <p class="rate" hidden>メールアドレスを登録できませんでした。少し待ってからもう一度お試しください。</p>
-      </div>
-      <p class="petit">お送りするのは、公開日の1通だけです。 <a href="../confidentialite" hreflang="fr">プライバシー</a></p>
-    </form>
+    <div id="telecharger">
+      <p class="surtel">Working Bobをダウンロードするには、このページをパソコンで開いてください。</p>
+      <ul class="tele surpc">
+        <li data-os="win"><a class="btn" href="https://github.com/ThanksBob-WorkingBob/workingbob-appPC/releases/latest/download/WorkingBob-Windows.exe">Windows版をダウンロード</a><p class="ver" hidden>バージョン <b></b></p></li>
+        <li data-os="mac"><a class="btn trait" href="https://github.com/ThanksBob-WorkingBob/workingbob-appPC/releases/latest/download/ThanksBob-Mac.dmg">Mac版をダウンロード</a><p class="ver" hidden>バージョン <b></b></p></li>
+        <li data-os="linux"><a class="btn trait" href="https://github.com/ThanksBob-WorkingBob/workingbob-appPC/releases/latest/download/WorkingBob-Linux.deb">Linux版をダウンロード</a><p class="ver" hidden>バージョン <b></b></p></li>
+      </ul>
+      <p class="petit">無料のベータ版です。Mac用は少し古い版で、新しい版を準備中です。 <a href="workingbob-questions#installer">はじめて開くとき</a></p>
+    </div>
   </div>
   <div class="bob" id="arme"><img src="../img/bob.webp" alt="戦士になったBob：黒い毛並み、よろい、はちまき、背中の刀" width="1200" height="1200" fetchpriority="high"></div>
 </section></div>
 
-<section class="bande vitrine"><div class="large"><img class="mac" src="../img/workingbob-atelier-ja.webp" alt="Working Bobの画面：AIとの会話、ターミナル、プロジェクトのファイル、確認待ちの変更" width="2000" height="1144" loading="lazy"></div></section>
+<section class="bande vitrine"><div class="large film">
+  <img class="mac" src="../img/workingbob-atelier-ja.webp" alt="Working Bobの画面：AIとの会話、ターミナル、プロジェクトのファイル、確認待ちの変更" width="2000" height="1144" loading="lazy">
+  <video muted loop playsinline preload="none" aria-hidden="true" hidden><source src="../img/workingbob-film-ja.webm" type="video/webm"><source src="../img/workingbob-film-ja.mp4" type="video/mp4"></video>
+  <button class="pause" type="button" hidden><span>動画を一時停止</span><span hidden>動画を再生</span></button>
+</div></section>
+
+<section class="bande" id="essai">
+  <div class="large">
+    <h2>このページで試す</h2>
+    <p>通信が切れると、お客様が二重に支払ってしまいます。テストで再現できます。</p>
+    <div class="demo">
+      <div class="parle" aria-live="polite">
+        <p data-pas="0">テストを実行して、エラーを見てみましょう。</p>
+        <p data-pas="1">お客様は1人、請求は2回。Bobに頼みましょう。</p>
+        <p class="bulle" data-pas="2 3 4 5">原因を見つけて直して</p>
+        <p class="bob" data-pas="2" hidden><img src="../img/jeton-working.webp" alt="" width="28" height="28"><span>Bobがコードを読んでいます…</span></p>
+        <p class="bob" data-pas="3 4 5"><img src="../img/jeton-working.webp" alt="" width="28" height="28"><span>切断後にサーバーが決済を再試行し、Stripeが2件目を作っています。冪等キーで防げます。</span></p>
+        <p data-pas="4">書き込みました。テストも通り、請求は1回だけです。 <a href="workingbob-debit">全体の流れを読む</a></p>
+        <p data-pas="5" hidden>何も書き込まれていません。決めるのはあなたです。</p>
+        <div class="gestes" hidden>
+          <button class="btn" type="button" data-pas="0" data-va="1">テストを実行</button>
+          <button class="btn" type="button" data-pas="1" data-va="2">Bobに頼む</button>
+          <button class="btn" type="button" data-pas="3" data-va="4">ファイルに書き込む</button>
+          <button class="btn trait" type="button" data-pas="3" data-va="5">すべて取り消す</button>
+          <button class="btn trait" type="button" data-pas="4 5" data-va="0">最初から</button>
+        </div>
+      </div>
+      <div class="montre">
+        <div class="vue code"><p>src/payments/charge.ts</p><div data-pas="0 1 2 5" hidden><pre><span>return retry(() =&gt;</span><span>  stripe.paymentIntents.create(payment)</span><span>);</span></pre></div><div data-pas="3"><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre></div><div data-pas="4" hidden><pre><span>return retry(() =&gt;</span><span>  stripe.paymentIntents.create(payment, {</span><span>    idempotencyKey: `order-${order.id}`,</span><span>  })</span><span>);</span></pre></div></div>
+        <div class="vue terminal"><p><i>checkout-api $</i> <span data-pas="1 2 3 4 5">npm test</span></p><p class="non" data-pas="1 2 3 5">✗ charges once when the network drops</p><p data-pas="1 2 3 5">expected 1 charge, received 2</p><p class="oui" data-pas="4">✓ charges once when the network drops</p></div>
+      </div>
+    </div>
+    <p class="note">あらかじめ用意したデモです。ここではAIは答えていません。</p>
+  </div>
+</section>
 
 <section class="bande">
   <div class="large">
@@ -88,10 +120,10 @@
 
 <footer class="bande">
   <div class="large pied">
-    <div><h2>あなたのAI、あなたのルール</h2><a class="btn" href="#prevenir">公開の通知を受け取る</a></div>
+    <div><h2>あなたのAI、あなたのルール</h2><a class="btn" href="#telecharger">Working Bobをダウンロード</a></div>
     <img src="../img/guerrier.webp" alt="" width="1200" height="1200" loading="lazy">
   </div>
-  <p class="large fin"><a href="workingbob-coder">コードを書く</a><a href="workingbob-ia">AI一覧</a><a href="workingbob-couts">料金</a><a href="workingbob-securite">安全</a><a href="./">Thanks Bob</a><a href="../confidentialite" hreflang="fr">プライバシー</a> AIとアプリのロゴと名前は、それぞれの所有者のものです。</p>
+  <p class="large fin"><a href="workingbob-coder">コードを書く</a><a href="workingbob-ia">AI一覧</a><a href="workingbob-couts">料金</a><a href="workingbob-securite">安全</a><a href="workingbob-questions">質問</a><a href="workingbob-nouveautes">新着情報</a><a href="./">Thanks Bob</a><a href="../confidentialite" hreflang="fr">プライバシー</a> AIとアプリのロゴと名前は、それぞれの所有者のものです。</p>
 </footer>
-<script src="../site.js?8" defer></script><script src="../guerrier.js?12" type="module"></script>
+<script src="../site.js?9" defer></script><script src="../guerrier.js?12" type="module"></script><script src="../demo.js?1" defer></script>
 </body></html>

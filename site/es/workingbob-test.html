@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Un test fallaba una de cada tres veces · Working Bob</title>
+<meta name="description" content="Funciona en su máquina, falla en la CI y nadie sabe por qué.">
+<meta name="theme-color" content="#070a18">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="canonical" href="https://thanksbob.app/es/workingbob-test">
+<link rel="alternate" hreflang="fr" href="https://thanksbob.app/workingbob-test">
+<link rel="alternate" hreflang="en" href="https://thanksbob.app/en/workingbob-test">
+<link rel="alternate" hreflang="es" href="https://thanksbob.app/es/workingbob-test">
+<link rel="alternate" hreflang="de" href="https://thanksbob.app/de/workingbob-test">
+<link rel="alternate" hreflang="ja" href="https://thanksbob.app/ja/workingbob-test">
+<link rel="alternate" hreflang="ko" href="https://thanksbob.app/ko/workingbob-test">
+<link rel="alternate" hreflang="x-default" href="https://thanksbob.app/en/workingbob-test">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://thanksbob.app/es/workingbob-test">
+<meta property="og:site_name" content="Thanks Bob">
+<meta property="og:title" content="Un test fallaba una de cada tres veces">
+<meta property="og:description" content="Funciona en su máquina, falla en la CI y nadie sabe por qué.">
+<meta property="og:image" content="https://thanksbob.app/img/partage-workingbob-es.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
+<link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../img/bob.webp" as="image">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?30">
+<script src="../passage.js?6"></script>
+</head><body class="wb">
+<a class="saut" href="#contenu">Ir al contenido</a>
+
+<header class="haut bande">
+  <details class="menu"><summary><i aria-hidden="true"></i>Menú</summary>
+    <nav aria-label="Menú"><a href="workingbob">Inicio</a><a href="workingbob-coder">Programar</a><a href="workingbob-ia">Las IA</a><a href="workingbob-couts">Costes</a><a href="workingbob-securite">Seguridad</a><a href="workingbob-questions">Preguntas</a><a href="workingbob-nouveautes">Novedades</a><a class="btn" href="workingbob#telecharger">Descargar</a><nav class="langues" aria-label="Langue"><a href="../workingbob-test" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob-test" lang="en" hreflang="en">English</a><a href="../es/workingbob-test" lang="es" hreflang="es" aria-current="true">Español</a><a href="../de/workingbob-test" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob-test" lang="ja" hreflang="ja">日本語</a><a href="../ko/workingbob-test" lang="ko" hreflang="ko">한국어</a></nav></nav>
+  </details>
+  <a class="logo" href="workingbob"><img src="../img/logo.svg" alt="Working Bob" width="190" height="32"></a>
+  <a class="duo" href="./" aria-label="Ir a Thanks Bob"><span class="jetons" aria-hidden="true"><i></i><i></i></span><span class="vers-qui" aria-hidden="true"><b>Working<u> Bob</u></b><b>Thanks<u> Bob</u></b></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a>
+  <nav aria-label="Secciones"><a href="workingbob">Inicio</a><a href="workingbob-coder">Programar</a><a href="workingbob-ia">Las IA</a><a href="workingbob-couts">Costes</a><a href="workingbob-securite">Seguridad</a></nav>
+  <details class="menu lang"><summary><b class="ici">Español</b></summary><nav class="langues" aria-label="Langue"><a href="../workingbob-test" lang="fr" hreflang="fr">Français</a><a href="../en/workingbob-test" lang="en" hreflang="en">English</a><a href="../es/workingbob-test" lang="es" hreflang="es" aria-current="true">Español</a><a href="../de/workingbob-test" lang="de" hreflang="de">Deutsch</a><a href="../ja/workingbob-test" lang="ja" hreflang="ja">日本語</a><a href="../ko/workingbob-test" lang="ko" hreflang="ko">한국어</a></nav></details>
+  <a class="btn" href="workingbob#telecharger">Descargar</a>
+</header>
+
+<main id="contenu">
+<section class="bande entree">
+  <div class="large">
+    <h1>Un test fallaba una de cada tres veces</h1>
+    <p>Funciona en su máquina, falla en la CI y nadie sabe por qué.</p>
+  </div>
+</section>
+<section class="bande">
+  <div class="large">
+    <ol class="actes suite">
+      <li><div class="dit"><h2>El problema</h2><p>Relanza la CI hasta que pasa. Un día, el test esconde un fallo de verdad.</p></div>
+        <div class="vue terminal" aria-hidden="true"><p>CI #412</p><p class="oui">✓ adds an item to the cart</p><p>CI #413</p><p class="non">✗ adds an item to the cart</p><p>expected 1 item, received 0</p></div>
+      </li>
+      <li><div class="dit"><h2>La causa</h2><p>Bob compara las ejecuciones buenas y malas. El test lee la cesta antes de que el servidor termine de guardarla.</p></div>
+        <div class="vue code" aria-hidden="true"><p>tests/checkout.test.ts</p><pre><span>await page.click('#add');</span><span>expect(await cart()).toHaveLength(1);</span></pre></div>
+      </li>
+      <li><div class="dit"><h2>La corrección</h2><p>El test espera la respuesta del servidor, no un tiempo al azar.</p></div>
+        <div class="vue code" aria-hidden="true"><p>tests/checkout.test.ts</p><pre><ins>const saved = page.waitForResponse('/api/cart');</ins><span>await page.click('#add');</span><ins>await saved;</ins><span>expect(await cart()).toHaveLength(1);</span></pre><p class="choisir"><b>Escribir en los archivos</b><span>Cancelar todo</span></p></div>
+      </li>
+      <li><div class="dit"><h2>La comprobación</h2><p>Un test inestable se comprueba varias veces. Bob lo ejecuta cincuenta veces.</p></div>
+        <div class="vue terminal" aria-hidden="true"><p><i>checkout-api $</i> npx playwright test --repeat-each=50</p><p class="oui">50 passed</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>Conviene saberlo:</b> es un ejemplo escrito para esta página. Bob puede equivocarse: revise siempre lo que propone.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-lenteur"><span><b>Una página tardaba 8 segundos en abrirse</b> <span>Con diez pedidos, todo va bien. Con quinientos, la página se arrastra.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
+</main>
+
+<footer class="bande">
+  <div class="large pied">
+    <div><h2>Su IA, sus reglas</h2><a class="btn" href="workingbob#telecharger">Descargar Working Bob</a></div>
+    <img src="../img/guerrier.webp" alt="" width="1200" height="1200" loading="lazy">
+  </div>
+  <p class="large fin"><a href="workingbob-coder">Programar</a><a href="workingbob-ia">Las IA</a><a href="workingbob-couts">Costes</a><a href="workingbob-securite">Seguridad</a><a href="workingbob-questions">Preguntas</a><a href="workingbob-nouveautes">Novedades</a><a href="./">Thanks Bob</a><a href="../confidentialite" hreflang="fr">Privacidad</a> Los logotipos y los nombres de las IA y de las aplicaciones pertenecen a sus propietarios.</p>
+</footer>
+<script src="../site.js?9" defer></script><script src="../guerrier.js?12" type="module"></script>
+</body></html>
