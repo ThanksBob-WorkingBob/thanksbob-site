@@ -24,7 +24,7 @@ Ce dépôt contient tout le site https://thanksbob.app/, et rien d'autre. L'appl
 - `site/site.css` ou un script change : augmentez le numéro derrière son nom dans les pages (`site.css?20`), sinon les visiteurs gardent l'ancien.
 - Bob, le logo, les logos et la liste des IA viennent de l'application : `npm run app` les reprend. Ne les modifiez pas ici, la reprise suivante effacerait le changement. À lancer quand les IA proposées ou Bob changent ; chaque publication signale s'il y a un écart.
 - Working Bob se télécharge depuis sa page d’accueil (`#telecharger`). Thanks Bob n’est pas sorti : ses pages proposent seulement de laisser son adresse mail (`#prevenir`). Le Mac n’a encore qu’un fichier plus ancien, celui de Thanks Bob : la page le dit.
-- Une nouvelle version de Working Bob sort : ajoutez deux lignes en haut de `workingbob-nouveautes.html`.
+- Une nouvelle version de Working Bob sort : mettez-la en grand en haut de `workingbob-nouveautes.html` (numéro, date, deux à quatre points courts). La page garde la dernière en grand, les quatre d’avant en cases, et les plus anciennes en boutons : celle qui sort des cases devient un bouton, avec sa ligne `data-v` dans `site.css`.
 - Les boutons de téléchargement mènent aux versions publiées par `ThanksBob-WorkingBob/workingbob-appPC`. `site/site.js` lit le numéro dans le nom de la version : `v2.4.0`, ou `v2.4.4-wb3.0.0` quand Working Bob a le sien.
 - Les images montrent l'application dans un MacBook ou un iPhone, jamais l'application web. Celles du Mac, et le film de l'accueil de Working Bob, viennent de la vraie application faite avec Xcode, jamais de la version Windows ou Linux (demande du propriétaire). Elles se font dans le dépôt de l'application, branche `claude/photos-mac` (`apple/photos-site/`) : l'envoi lance un Mac de GitHub, qui rend les images et le film dans les six langues. Copiez-les ensuite dans `site/img/`.
 - Le film a une version par langue (`img/workingbob-film-<langue>.webm` et `.mp4`), l'image de partage de Working Bob aussi (`img/partage-workingbob-<langue>.jpg`).
@@ -35,6 +35,7 @@ Ce dépôt contient tout le site https://thanksbob.app/, et rien d'autre. L'appl
 ## Choix du propriétaire
 
 - Thanks Bob est clair : bleus très pâles et sections au bleu de l'application, pas de fond blanc, pas d'étoiles autour de Bob. La nuit est réservée à Working Bob.
+- Pas de barre de séparation sur les pages Working Bob : des cases.
 - Bob ne se chatouille pas sur le site : c'est réservé à l'application.
 - Le guerrier ne combat pas le code sur le site (`img/combat.webm`) : c'est réservé à l'application.
 - Peu de texte, des affirmations précises et vérifiables. Pas de tableau comparatif ni de liste à cocher sur la page Working Bob.

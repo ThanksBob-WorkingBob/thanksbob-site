@@ -50,7 +50,10 @@ test('Working Bob se télécharge ; Thanks Bob n’est pas sorti et propose seul
   }
 });
 test('nouveautés : la page dit ce que contient chaque version, la plus récente en premier', () => {
-  const l = [...lire('workingbob-nouveautes.html').matchAll(/class="quand">Working Bob (\d+)\.(\d+)\.(\d+) · /g)].map(m => m[1] * 1e4 + m[2] * 100 + +m[3]); assert.ok(l.length >= 3); assert.deepEqual(l, [...l].sort((a, b) => b - a));
+  const h = lire('workingbob-nouveautes.html'), l = [...h.matchAll(/class="num">(\d+)\.(\d+)</g)].map(m => m[1] * 100 + +m[2]); assert.ok(l.length >= 5); assert.deepEqual(l, [...new Set(l)].sort((a, b) => b - a));
+  for (const x of h.split('class="num">').slice(1)) assert.match(x, /^[^]*?<ul>(<li>[^<]+<\/li>)+<\/ul>/, x.slice(0, 5));
+  const v = [...h.matchAll(/name="version" value="([^"]+)"/g)].map(m => m[1]), css = lire('site.css'); assert.ok(v.length);
+  for (const n of v) assert.ok(h.includes(`data-v="${n}"`) && css.includes(`[value="${n}"]:checked) [data-v="${n}"]`), `le bouton ${n} n’ouvre rien`);
 });
 test('image de partage : celle de Working Bob sur ses pages, dans leur langue', () => {
   for (const f of PAGES) { const l = /^(..)\//.exec(f)?.[1], m = /property="og:image" content="[^"]*\/([^"/]+)"/.exec(lire(f)); if (m) assert.equal(m[1], /(^|\/)workingbob/.test(f) ? `partage-workingbob${l ? '-' + l : ''}.jpg` : 'partage.png', f); }
