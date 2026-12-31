@@ -284,3 +284,7 @@ body:not(.wb) .tourne b+b,.wb .tourne b:first-child{animation:monte .2s ease-out
 @media(max-width:1100px){.atouts li:nth-child(n+4){grid-column:span 6}}@media(max-width:640px){.atouts li:nth-child(n+4){grid-column:1/-1}}
 /* La dernière version : ses points en cases, avec un dessin. */
 .derniere>ul{gap:12px}.derniere>ul li{display:flex;align-items:center;gap:18px;padding:clamp(16px,1.8vw,22px) clamp(18px,2vw,26px);border-radius:22px;background:#ffffff24;font-weight:600;font-size:clamp(1.15rem,1.7vw,1.4rem)}.derniere>ul li::before{content:none}.derniere>ul svg{flex:none;width:52px;height:52px;padding:12px;box-sizing:border-box;border-radius:16px;background:#fff;fill:none;stroke:var(--marque);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* Thanks Bob, accueil : les trois étapes en cases, et l'annonce pour ordinateur, sans image */
+.etapes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:2.2rem 0 0}.etapes>li{margin:0;padding:30px 28px;border-radius:28px;background:#f4f6ff}.etapes>li::before{position:static;margin-bottom:18px}
+.annonce{display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:24px 48px;align-items:center;padding:48px;border-radius:32px;background:#f4f6ff}.annonce h2,.annonce p{margin-bottom:0}.annonce .boutons{display:grid;gap:14px;margin:0;justify-items:start}.annonce .plus{margin:0}
+@media(max-width:900px){.etapes,.annonce{grid-template-columns:minmax(0,1fr)}.annonce{padding:32px 24px}}

@@ -23,7 +23,6 @@
 "Installez-la une fois": "1回だけインストール",
 "C’est un gros fichier, de 0,5 à 5,7 Go. Faites-le chez vous, en Wi-Fi.": "0.5〜5.7 GBの大きなファイルです。ご自宅のWi-Fiで行ってください。",
 "Posez vos questions": "質問する",
-"La liste des IA dans Thanks Bob, sur un MacBook": "MacBook で開いた Thanks Bob の AI 一覧",
 "Téléchargez Bob sur votre ordinateur": "パソコンにBobをダウンロード",
 "Télécharger pour Windows": "Windows版をダウンロード",
 "Si un message bleu apparaît, cliquez sur « Informations complémentaires », puis « Exécuter quand même ».": "青いメッセージが出たら、「詳細情報」をクリックし、次に「実行」をクリックしてください。",
@@ -31,7 +30,6 @@
 "Télécharger pour Linux": "Linux版をダウンロード",
 "Pour Ubuntu et Debian. Ouvrez le fichier, puis cliquez sur Installer.": "UbuntuとDebian用です。ファイルを開き、「インストール」をクリックしてください。",
 "Votre ordinateur peut afficher un message de prudence : Microsoft et Apple n’ont pas encore validé Thanks Bob.": "パソコンに注意のメッセージが出ることがあります。MicrosoftとAppleが、まだThanks Bobを確認していないためです。",
-"L’accueil de Thanks Bob sur un MacBook": "MacBookに表示したThanks Bobのホーム",
 "Pas d’eau pour refroidir": "冷やすための水がいらない",
 "Vos questions restent sur votre appareil. Elles ne font pas chauffer ces grandes salles.": "質問はお使いの機器の外に出ません。大きな施設を熱くすることもありません。",
 "Rien à racheter": "買い替えはいりません",
@@ -211,7 +209,6 @@
 "Voir les vingt IA": "20種類のAIをすべて見る",
 "Un profil pour vos enfants": "お子さま用のプロフィール",
 "Créez-leur un profil à part. C’est vous qui choisissez les IA permises et le temps par jour.": "お子さま専用のプロフィールを作れます。使えるAIと1日の利用時間は、あなたが決めます。",
-"Disponible dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "ブラウザ、Windows、Linuxで使えます。Mac版アプリにはまだありません。",
 "Pas d’Internet dans les discussions": "会話の中でインターネットは使いません",
 "Ni recherche, ni application reliée, ni lien à toucher.": "検索も、アプリとの連携も、タップできるリンクもありません。",
 "Un code pour en sortir": "終了するにはコードが必要",
@@ -280,9 +277,7 @@
 "C’est noté. Vous recevrez un mail le jour de la sortie.": "登録しました。公開日にメールでお知らせします。",
 "Votre adresse n’a pas pu être enregistrée. Réessayez dans un instant.": "メールアドレスを登録できませんでした。少し待ってからもう一度お試しください。",
 "Un seul mail, le jour de la sortie.": "お送りするのは、公開日の1通だけです。",
-"À la sortie : dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "公開時はブラウザ、Windows、Linuxで使えます。Mac版アプリにはまだありません。",
 "Bientôt sur votre ordinateur": "まもなくパソコンにも",
-"Thanks Bob arrive sur Windows, Mac et Linux. Sur Mac, il faudra macOS 26.": "Thanks BobはWindows、Mac、Linuxに登場します。MacではmacOS 26が必要です。",
 "Passer à Working Bob": "Working Bobに切り替える",
 "Passer à Thanks Bob": "Thanks Bobに切り替える",
 "Coder": "コードを書く",
@@ -642,5 +637,7 @@
 "Au départ, Bob demande avant d’effacer en masse, de publier ou d’installer depuis Internet.": "初期設定では、大量の削除、公開、インターネットからのインストールの前に、Bobが確認します。",
 "Il lit votre projet et prépare la modification. Si vous le voulez, vous la relisez avant qu’elle soit écrite.": "プロジェクトを読み、変更を準備します。希望すれば、書き込む前に確認できます。",
 "Oui, dans votre dépôt, avec le réglage de départ. Choisissez « Demander » pour relire chaque modification avant. Vous pouvez aussi revenir en arrière.": "はい。初期設定では、リポジトリ内で書き込みます。「確認する」を選ぶと、変更ごとに事前に確認できます。元に戻すこともできます。",
-"Des agents qui préparent vos demandes en attente": "待機中の依頼を、エージェントが準備"
+"Des agents qui préparent vos demandes en attente": "待機中の依頼を、エージェントが準備",
+"Thanks Bob arrive sur Windows et Linux.": "Thanks BobがWindowsとLinuxに登場します。",
+"À la sortie : dans le navigateur, sur Windows et sur Linux.": "公開時：ブラウザ、Windows、Linuxで使えます。"
 }

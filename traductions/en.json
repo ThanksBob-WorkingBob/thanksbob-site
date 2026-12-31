@@ -23,7 +23,6 @@
 "Installez-la une fois": "Install it once",
 "C’est un gros fichier, de 0,5 à 5,7 Go. Faites-le chez vous, en Wi-Fi.": "It’s a big file, from 0.5 to 5.7 GB. Do it at home, on Wi-Fi.",
 "Posez vos questions": "Ask your questions",
-"La liste des IA dans Thanks Bob, sur un MacBook": "The list of AIs in Thanks Bob, on a MacBook",
 "Téléchargez Bob sur votre ordinateur": "Download Bob on your computer",
 "Télécharger pour Windows": "Download for Windows",
 "Si un message bleu apparaît, cliquez sur « Informations complémentaires », puis « Exécuter quand même ».": "If a blue message appears, click “More info”, then “Run anyway”.",
@@ -31,7 +30,6 @@
 "Télécharger pour Linux": "Download for Linux",
 "Pour Ubuntu et Debian. Ouvrez le fichier, puis cliquez sur Installer.": "For Ubuntu and Debian. Open the file, then click Install.",
 "Votre ordinateur peut afficher un message de prudence : Microsoft et Apple n’ont pas encore validé Thanks Bob.": "Your computer may show a warning: Microsoft and Apple have not approved Thanks Bob yet.",
-"L’accueil de Thanks Bob sur un MacBook": "The Thanks Bob home screen on a MacBook",
 "Pas d’eau pour refroidir": "No water for cooling",
 "Vos questions restent sur votre appareil. Elles ne font pas chauffer ces grandes salles.": "Your questions stay on your device. They don’t heat up those huge rooms.",
 "Rien à racheter": "Nothing new to buy",
@@ -211,7 +209,6 @@
 "Voir les vingt IA": "See all twenty AIs",
 "Un profil pour vos enfants": "A profile for your children",
 "Créez-leur un profil à part. C’est vous qui choisissez les IA permises et le temps par jour.": "Give them their own profile. You choose which AIs they can use and how much time they get each day.",
-"Disponible dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "Available in the browser, on Windows and on Linux. Not yet in the Mac app.",
 "Pas d’Internet dans les discussions": "No internet in conversations",
 "Ni recherche, ni application reliée, ni lien à toucher.": "No searches, no connected apps, no links to tap.",
 "Un code pour en sortir": "A code to leave it",
@@ -280,9 +277,7 @@
 "C’est noté. Vous recevrez un mail le jour de la sortie.": "You’re on the list. You’ll get an email on launch day.",
 "Votre adresse n’a pas pu être enregistrée. Réessayez dans un instant.": "Your address couldn’t be saved. Please try again in a moment.",
 "Un seul mail, le jour de la sortie.": "Just one email, on launch day.",
-"À la sortie : dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "At launch: in the browser, on Windows and on Linux. Not yet in the Mac app.",
 "Bientôt sur votre ordinateur": "Coming soon to your computer",
-"Thanks Bob arrive sur Windows, Mac et Linux. Sur Mac, il faudra macOS 26.": "Thanks Bob is coming to Windows, Mac and Linux. On a Mac, you’ll need macOS 26.",
 "Passer à Working Bob": "Switch to Working Bob",
 "Passer à Thanks Bob": "Switch to Thanks Bob",
 "Coder": "Coding",
@@ -642,5 +637,7 @@
 "Au départ, Bob demande avant d’effacer en masse, de publier ou d’installer depuis Internet.": "By default, Bob asks before mass deleting, publishing or installing from the Internet.",
 "Il lit votre projet et prépare la modification. Si vous le voulez, vous la relisez avant qu’elle soit écrite.": "He reads your project and prepares the change. If you like, you review it before it is written.",
 "Oui, dans votre dépôt, avec le réglage de départ. Choisissez « Demander » pour relire chaque modification avant. Vous pouvez aussi revenir en arrière.": "Yes, in your repository, with the default setting. Choose “Ask” to review each change first. You can also go back.",
-"Des agents qui préparent vos demandes en attente": "Agents that prepare your waiting requests"
+"Des agents qui préparent vos demandes en attente": "Agents that prepare your waiting requests",
+"Thanks Bob arrive sur Windows et Linux.": "Thanks Bob is coming to Windows and Linux.",
+"À la sortie : dans le navigateur, sur Windows et sur Linux.": "At launch: in the browser, on Windows and on Linux."
 }

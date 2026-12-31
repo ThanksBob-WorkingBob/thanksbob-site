@@ -23,7 +23,6 @@
 "Installez-la une fois": "Einmal installieren",
 "C’est un gros fichier, de 0,5 à 5,7 Go. Faites-le chez vous, en Wi-Fi.": "Es ist eine große Datei, 0,5 bis 5,7 GB. Laden Sie sie zu Hause im WLAN herunter.",
 "Posez vos questions": "Fragen stellen",
-"La liste des IA dans Thanks Bob, sur un MacBook": "Die Liste der KIs in Thanks Bob auf einem MacBook",
 "Téléchargez Bob sur votre ordinateur": "Bob auf Ihren Computer herunterladen",
 "Télécharger pour Windows": "Für Windows herunterladen",
 "Si un message bleu apparaît, cliquez sur « Informations complémentaires », puis « Exécuter quand même ».": "Wenn eine blaue Meldung erscheint, klicken Sie auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.",
@@ -31,7 +30,6 @@
 "Télécharger pour Linux": "Für Linux herunterladen",
 "Pour Ubuntu et Debian. Ouvrez le fichier, puis cliquez sur Installer.": "Für Ubuntu und Debian. Öffnen Sie die Datei und klicken Sie dann auf „Installieren“.",
 "Votre ordinateur peut afficher un message de prudence : Microsoft et Apple n’ont pas encore validé Thanks Bob.": "Ihr Computer zeigt vielleicht eine Warnung an: Microsoft und Apple haben Thanks Bob noch nicht geprüft.",
-"L’accueil de Thanks Bob sur un MacBook": "Die Startseite von Thanks Bob auf einem MacBook",
 "Pas d’eau pour refroidir": "Kein Wasser zum Kühlen",
 "Vos questions restent sur votre appareil. Elles ne font pas chauffer ces grandes salles.": "Ihre Fragen bleiben auf Ihrem Gerät. In den großen Hallen entsteht dafür keine Wärme.",
 "Rien à racheter": "Nichts neu kaufen",
@@ -211,7 +209,6 @@
 "Voir les vingt IA": "Alle zwanzig KIs ansehen",
 "Un profil pour vos enfants": "Ein Profil für Ihre Kinder",
 "Créez-leur un profil à part. C’est vous qui choisissez les IA permises et le temps par jour.": "Richten Sie ihnen ein eigenes Profil ein. Sie bestimmen, welche KIs erlaubt sind und wie viel Zeit es pro Tag gibt.",
-"Disponible dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "Verfügbar im Browser, unter Windows und unter Linux. Noch nicht in der Mac-App.",
 "Pas d’Internet dans les discussions": "Kein Internet in den Gesprächen",
 "Ni recherche, ni application reliée, ni lien à toucher.": "Keine Suche, keine verbundenen Apps, keine Links zum Antippen.",
 "Un code pour en sortir": "Ein Code zum Verlassen",
@@ -280,9 +277,7 @@
 "C’est noté. Vous recevrez un mail le jour de la sortie.": "Notiert. Sie erhalten am Tag der Veröffentlichung eine E-Mail.",
 "Votre adresse n’a pas pu être enregistrée. Réessayez dans un instant.": "Ihre Adresse konnte nicht gespeichert werden. Versuchen Sie es gleich noch einmal.",
 "Un seul mail, le jour de la sortie.": "Nur eine E-Mail, am Tag der Veröffentlichung.",
-"À la sortie : dans le navigateur, sur Windows et sur Linux. Pas encore dans l’application Mac.": "Zum Start: im Browser, unter Windows und unter Linux. Noch nicht in der Mac-App.",
 "Bientôt sur votre ordinateur": "Bald auf Ihrem Computer",
-"Thanks Bob arrive sur Windows, Mac et Linux. Sur Mac, il faudra macOS 26.": "Thanks Bob kommt für Windows, Mac und Linux. Auf dem Mac ist macOS 26 nötig.",
 "Passer à Working Bob": "Zu Working Bob wechseln",
 "Passer à Thanks Bob": "Zu Thanks Bob wechseln",
 "Coder": "Programmieren",
@@ -642,5 +637,7 @@
 "Au départ, Bob demande avant d’effacer en masse, de publier ou d’installer depuis Internet.": "Standardmäßig fragt Bob, bevor er massenhaft löscht, veröffentlicht oder aus dem Internet installiert.",
 "Il lit votre projet et prépare la modification. Si vous le voulez, vous la relisez avant qu’elle soit écrite.": "Er liest Ihr Projekt und bereitet die Änderung vor. Wenn Sie möchten, prüfen Sie sie, bevor sie geschrieben wird.",
 "Oui, dans votre dépôt, avec le réglage de départ. Choisissez « Demander » pour relire chaque modification avant. Vous pouvez aussi revenir en arrière.": "Ja, in Ihrem Repository, mit der Standardeinstellung. Wählen Sie „Fragen“, um jede Änderung vorher zu prüfen. Sie können auch zurückgehen.",
-"Des agents qui préparent vos demandes en attente": "Agenten, die Ihre wartenden Anfragen vorbereiten"
+"Des agents qui préparent vos demandes en attente": "Agenten, die Ihre wartenden Anfragen vorbereiten",
+"Thanks Bob arrive sur Windows et Linux.": "Thanks Bob kommt für Windows und Linux.",
+"À la sortie : dans le navigateur, sur Windows et sur Linux.": "Zum Start: im Browser, unter Windows und unter Linux."
 }
