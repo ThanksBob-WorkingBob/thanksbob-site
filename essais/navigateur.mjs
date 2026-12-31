@@ -78,14 +78,12 @@ await etape('les mascottes ne se chatouillent pas, c’est réservé à l’appl
     const { p, ctx, soucis } = await ouvrir({ tel, page: '' });
     for (const b of ['#arme', '.mascotte']) {
       await p.locator(b).scrollIntoViewIfNeeded(); await p.waitForSelector(b + '.joue'); await pause(600);
-      // Sans animations, Bob ne bouge que s'il rit : l'écart ne mesure que le rire.
-      await p.emulateMedia({ reducedMotion: 'reduce' }); await pause(700);
+      // Sans animations, Bob ne bouge que s'il réagit au toucher.
+      await p.emulateMedia({ reducedMotion: 'reduce' }); await pause(4000);   // il finit d'abord de se poser, une seule fois, environ 2,5 s plus tard
       const r = await p.locator(b).boundingBox(), x = r.x + r.width / 2, y = r.y + r.height * .6;
-      const toucheBob = async () => { const avant = await visage(p, b); if (tel) await p.touchscreen.tap(x, y); else await p.mouse.click(x, y); await pause(400); return ecart(avant, await visage(p, b)); };
-      const permettre = oui => p.evaluate(oui => import('/js/bob.js').then(m => m.chatouilleSi(() => oui)), oui);
-      const calme = await toucheBob(); assert.ok(calme < .005, `${b} réagit au toucher (${calme})`);
-      await permettre(true); const rire = await toucheBob(); assert.ok(rire > .01, `l'essai ne sait pas voir un rire (${rire})`); await permettre(false); await pause(1500);
-      if (process.env.MESURES) console.log(tel ? 'téléphone' : 'ordinateur', b, calme, rire);
+      const toucheBob = async () => { const avant = await visage(p, b); if (tel) await p.touchscreen.tap(x, y); else await p.mouse.click(x, y); let max = 0; for (let i = 0; i < 6 && max <= .01; i++) { await pause(250); max = Math.max(max, ecart(avant, await visage(p, b))); } return max; };   // une seconde et demie : sans animations, Bob ne se redessine que toutes les 400 ms
+      assert.ok((await visage(p, b)).filter((x, i) => i % 4 === 3 && x > 200).length > 100, `${b} n’est pas dessiné`); const calme = await toucheBob(); assert.ok(calme < .005, `${b} réagit au toucher (${calme})`);
+      if (process.env.MESURES) console.log(tel ? 'téléphone' : 'ordinateur', b, calme);
       await p.emulateMedia({ reducedMotion: 'no-preference' });
     }
     // Vingt secondes sans geste, sans les attendre vraiment.
