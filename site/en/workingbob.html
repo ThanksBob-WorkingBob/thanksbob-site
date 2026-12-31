@@ -137,7 +137,7 @@
       <li><h3><a href="workingbob-coder">Coding</a></h3><p>You ask, you review, you run. It all happens in the same window.</p>
         <div class="vue code" aria-hidden="true"><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre></div>
       </li>
-      <li><h3><a href="workingbob-securite">Safety</a></h3><p>By default, you review each change before it is written.</p>
+      <li><h3><a href="workingbob-securite">Safety</a></h3><p>You choose what Bob can do without asking you.</p>
         <div class="vue accord" aria-hidden="true"><p class="choisir"><b>Write to files</b><span>Discard all</span></p></div>
       </li>
     </ul>

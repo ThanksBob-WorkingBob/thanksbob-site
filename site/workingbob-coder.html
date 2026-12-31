@@ -53,7 +53,7 @@
       <li><div class="dit"><h2>Vous demandez</h2><p>Avec vos mots, une photo d’écran, un fichier, ou à la voix.</p></div>
         <div class="vue demande" aria-hidden="true"><p class="bulle">Des clients sont débités deux fois quand le réseau coupe</p><p class="jointe">src/payments/charge.ts</p></div>
       </li>
-      <li><div class="dit"><h2>Bob propose</h2><p>Il lit votre projet et prépare la modification. Par défaut, rien n’est écrit sans votre accord.</p></div>
+      <li><div class="dit"><h2>Bob propose</h2><p>Il lit votre projet et prépare la modification. Si vous le voulez, vous la relisez avant qu’elle soit écrite.</p></div>
         <div class="vue code" aria-hidden="true"><p>src/payments/charge.ts</p><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre><p class="choisir"><b>Écrire dans les fichiers</b><span>Tout annuler</span></p></div>
       </li>
       <li><div class="dit"><h2>Vous lancez</h2><p>Une commande échoue ? Bob peut trouver la cause, corriger, puis la relancer pour vérifier.</p></div>

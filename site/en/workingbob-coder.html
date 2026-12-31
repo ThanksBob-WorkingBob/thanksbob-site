@@ -52,7 +52,7 @@
       <li><div class="dit"><h2>You ask</h2><p>In your own words, with a screenshot, a file, or by voice.</p></div>
         <div class="vue demande" aria-hidden="true"><p class="bulle">Customers get charged twice when the network drops</p><p class="jointe">src/payments/charge.ts</p></div>
       </li>
-      <li><div class="dit"><h2>Bob suggests</h2><p>He reads your project and prepares the change. By default, nothing is written without your approval.</p></div>
+      <li><div class="dit"><h2>Bob suggests</h2><p>He reads your project and prepares the change. If you like, you review it before it is written.</p></div>
         <div class="vue code" aria-hidden="true"><p>src/payments/charge.ts</p><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre><p class="choisir"><b>Write to files</b><span>Discard all</span></p></div>
       </li>
       <li><div class="dit"><h2>You run it</h2><p>A command fails? Bob can find the cause, fix it, then run it again to check.</p></div>

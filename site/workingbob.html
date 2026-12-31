@@ -138,7 +138,7 @@
       <li><h3><a href="workingbob-coder">Coder</a></h3><p>Vous demandez, vous relisez, vous lancez. Tout se passe dans la même fenêtre.</p>
         <div class="vue code" aria-hidden="true"><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre></div>
       </li>
-      <li><h3><a href="workingbob-securite">Sécurité</a></h3><p>Par défaut, vous relisez chaque modification avant qu’elle soit écrite.</p>
+      <li><h3><a href="workingbob-securite">Sécurité</a></h3><p>Vous choisissez ce que Bob peut faire sans vous demander.</p>
         <div class="vue accord" aria-hidden="true"><p class="choisir"><b>Écrire dans les fichiers</b><span>Tout annuler</span></p></div>
       </li>
     </ul>

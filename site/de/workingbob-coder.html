@@ -52,7 +52,7 @@
       <li><div class="dit"><h2>Sie fragen</h2><p>Mit Ihren Worten, einem Screenshot, einer Datei oder per Stimme.</p></div>
         <div class="vue demande" aria-hidden="true"><p class="bulle">Kunden werden doppelt belastet, wenn das Netz ausfällt</p><p class="jointe">src/payments/charge.ts</p></div>
       </li>
-      <li><div class="dit"><h2>Bob schlägt vor</h2><p>Er liest Ihr Projekt und bereitet die Änderung vor. Standardmäßig wird nichts ohne Ihre Zustimmung geschrieben.</p></div>
+      <li><div class="dit"><h2>Bob schlägt vor</h2><p>Er liest Ihr Projekt und bereitet die Änderung vor. Wenn Sie möchten, prüfen Sie sie, bevor sie geschrieben wird.</p></div>
         <div class="vue code" aria-hidden="true"><p>src/payments/charge.ts</p><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre><p class="choisir"><b>In Dateien schreiben</b><span>Alles verwerfen</span></p></div>
       </li>
       <li><div class="dit"><h2>Sie starten</h2><p>Ein Befehl schlägt fehl? Bob kann die Ursache finden, sie beheben und ihn zur Kontrolle erneut starten.</p></div>

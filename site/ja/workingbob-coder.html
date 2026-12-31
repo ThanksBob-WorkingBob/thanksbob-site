@@ -52,7 +52,7 @@
       <li><div class="dit"><h2>頼む</h2><p>言葉でも、スクリーンショットでも、ファイルでも、声でも。</p></div>
         <div class="vue demande" aria-hidden="true"><p class="bulle">ネットワークが切れると、二重に請求される</p><p class="jointe">src/payments/charge.ts</p></div>
       </li>
-      <li><div class="dit"><h2>Bobが提案する</h2><p>プロジェクトを読み、変更を準備します。初期設定では、許可なしに書き込むことはありません。</p></div>
+      <li><div class="dit"><h2>Bobが提案する</h2><p>プロジェクトを読み、変更を準備します。希望すれば、書き込む前に確認できます。</p></div>
         <div class="vue code" aria-hidden="true"><p>src/payments/charge.ts</p><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre><p class="choisir"><b>ファイルに書き込む</b><span>すべて取り消す</span></p></div>
       </li>
       <li><div class="dit"><h2>実行する</h2><p>コマンドが失敗したら、Bobが原因を探して直し、もう一度実行して確かめます。</p></div>

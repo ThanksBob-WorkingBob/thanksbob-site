@@ -137,7 +137,7 @@
       <li><h3><a href="workingbob-coder">コードを書く</a></h3><p>頼む、確かめる、実行する。すべて同じウィンドウの中でできます。</p>
         <div class="vue code" aria-hidden="true"><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre></div>
       </li>
-      <li><h3><a href="workingbob-securite">安全</a></h3><p>初期設定では、書き込まれる前にすべての変更を確認できます。</p>
+      <li><h3><a href="workingbob-securite">安全</a></h3><p>Bobが確認なしでできることを、あなたが決めます。</p>
         <div class="vue accord" aria-hidden="true"><p class="choisir"><b>ファイルに書き込む</b><span>すべて取り消す</span></p></div>
       </li>
     </ul>

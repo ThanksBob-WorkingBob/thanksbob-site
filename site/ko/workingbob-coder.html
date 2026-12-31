@@ -52,7 +52,7 @@
       <li><div class="dit"><h2>부탁해요</h2><p>글로, 스크린샷으로, 파일로, 또는 목소리로 말하세요.</p></div>
         <div class="vue demande" aria-hidden="true"><p class="bulle">네트워크가 끊기면 고객에게 두 번 청구돼</p><p class="jointe">src/payments/charge.ts</p></div>
       </li>
-      <li><div class="dit"><h2>Bob이 제안해요</h2><p>프로젝트를 읽고 변경을 준비해요. 기본적으로 승인 없이는 아무것도 쓰지 않아요.</p></div>
+      <li><div class="dit"><h2>Bob이 제안해요</h2><p>프로젝트를 읽고 변경을 준비해요. 원하면 쓰기 전에 확인할 수 있어요.</p></div>
         <div class="vue code" aria-hidden="true"><p>src/payments/charge.ts</p><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre><p class="choisir"><b>파일에 쓰기</b><span>모두 취소</span></p></div>
       </li>
       <li><div class="dit"><h2>실행해요</h2><p>명령이 실패했나요? Bob이 원인을 찾아 고치고, 다시 실행해 확인할 수 있어요.</p></div>

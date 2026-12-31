@@ -137,7 +137,7 @@
       <li><h3><a href="workingbob-coder">코딩</a></h3><p>부탁하고, 검토하고, 실행해요. 모두 한 창에서 이루어져요.</p>
         <div class="vue code" aria-hidden="true"><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre></div>
       </li>
-      <li><h3><a href="workingbob-securite">안전</a></h3><p>기본적으로 모든 변경은 저장되기 전에 직접 검토해요.</p>
+      <li><h3><a href="workingbob-securite">안전</a></h3><p>Bob이 묻지 않고 할 수 있는 일을 직접 정해요.</p>
         <div class="vue accord" aria-hidden="true"><p class="choisir"><b>파일에 쓰기</b><span>모두 취소</span></p></div>
       </li>
     </ul>

@@ -2,7 +2,7 @@
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>La sécurité dans Working Bob</title>
-<meta name="description" content="Par défaut, vous relisez chaque modification avant qu’elle soit écrite.">
+<meta name="description" content="Vous choisissez ce que Bob peut faire sans vous demander.">
 <meta name="theme-color" content="#070a18">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <link rel="canonical" href="https://thanksbob.app/workingbob-securite">
@@ -17,7 +17,7 @@
 <meta property="og:url" content="https://thanksbob.app/workingbob-securite">
 <meta property="og:site_name" content="Thanks Bob">
 <meta property="og:title" content="La sécurité dans Working Bob">
-<meta property="og:description" content="Par défaut, vous relisez chaque modification avant qu’elle soit écrite.">
+<meta property="og:description" content="Vous choisissez ce que Bob peut faire sans vous demander.">
 <meta property="og:image" content="https://thanksbob.app/img/partage-workingbob.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="img/working-bob-192.png"><link rel="apple-touch-icon" href="img/working-bob-180.png">
@@ -43,8 +43,8 @@
 <main id="contenu">
 <section class="bande entree">
   <div class="large">
-    <h1>C’est vous qui dites oui</h1>
-    <p>Par défaut, vous relisez chaque modification avant qu’elle soit écrite.</p>
+    <h1>C’est vous qui décidez</h1>
+    <p>Vous choisissez ce que Bob peut faire sans vous demander.</p>
   </div>
 </section>
 <section class="bande">
@@ -60,7 +60,7 @@
 <section class="bande">
   <div class="large">
     <ol class="actes">
-      <li><div class="dit"><h2>Une commande demande votre accord</h2><p>Une nouvelle commande de Bob demande toujours votre accord.</p></div>
+      <li><div class="dit"><h2>Une commande sensible demande votre accord</h2><p>Au départ, Bob demande avant d’effacer en masse, de publier ou d’installer depuis Internet.</p></div>
         <div class="vue terminal" aria-hidden="true"><p><i>checkout-api $</i> npx prisma migrate deploy</p><p class="choisir"><b>Lancer</b><span>Refuser</span></p></div>
       </li>
       <li><div class="dit"><h2>Vos mots de passe restent cachés</h2><p>Bob ne montre pas aux IA les fichiers de clés et de mots de passe, comme .env.</p></div>
