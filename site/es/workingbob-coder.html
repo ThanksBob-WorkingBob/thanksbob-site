@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">Ir al contenido</a>
@@ -46,30 +46,38 @@
     <p>El editor, el terminal, Git, el navegador y la conversación caben en una sola ventana.</p>
   </div>
 </section>
-<section class="bande vitrine"><div class="large"><img class="mac" src="../img/workingbob-atelier-es.webp" alt="Working Bob: la conversación con la IA, el terminal, los archivos del proyecto y un cambio por revisar" width="2000" height="1144" loading="lazy"></div></section>
 <section class="bande">
   <div class="large">
-    <h2>Muestre en vez de explicar</h2>
-    <ul class="freins">
-      <li><h3>En la página</h3><p>Haga clic en un elemento de su sitio, o dibuje encima, y diga qué hay que cambiar.</p></li>
-      <li><h3>En la terminal</h3><p>¿Falla un comando? Bob puede encontrar la causa, corregirla y volver a lanzarlo para comprobar.</p></li>
-      <li><h3>En el editor</h3><p>Mientras escribe, la IA propone la continuación en gris. Tab la acepta, Esc la ignora.</p></li>
-      <li><h3>Con la voz</h3><p>Dicte su mensaje y reléalo antes de enviarlo.</p></li>
-    </ul>
+    <ol class="actes suite">
+      <li><div class="dit"><h2>Usted pide</h2><p>Con sus palabras, una captura de pantalla, un archivo o la voz.</p></div>
+        <div class="vue demande" aria-hidden="true"><p class="bulle">A algunos clientes se les cobra dos veces cuando se corta la red</p><p class="jointe">src/payments/charge.ts</p></div>
+      </li>
+      <li><div class="dit"><h2>Bob propone</h2><p>Lee su proyecto y prepara el cambio. De forma predeterminada, no se escribe nada sin su aprobación.</p></div>
+        <div class="vue code" aria-hidden="true"><p>src/payments/charge.ts</p><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre><p class="choisir"><b>Escribir en los archivos</b><span>Cancelar todo</span></p></div>
+      </li>
+      <li><div class="dit"><h2>Usted ejecuta</h2><p>¿Falla un comando? Bob puede encontrar la causa, corregirla y volver a lanzarlo para comprobar.</p></div>
+        <div class="vue terminal" aria-hidden="true"><p><i>checkout-api $</i> npm test</p><p class="non">✗ charges once when the network drops</p><p>expected 1 charge, received 2</p><p class="bob"><img src="../img/jeton-working.webp" alt="" width="28" height="28"><span>Bob lo ha corregido y vuelve a lanzar el comando.</span></p><p><i>checkout-api $</i> npm test</p><p class="oui">✓ charges once when the network drops</p></div>
+      </li>
+      <li><div class="dit"><h2>Usted señala</h2><p>Haga clic en un elemento de su sitio, o dibuje encima, y diga qué hay que cambiar.</p></div>
+        <div class="vue page" aria-hidden="true"><p class="adresse">localhost:3000</p><div class="toile"><i></i><i></i><b>Pagar</b><p class="bulle">En iPhone, el teclado lo tapa</p></div></div>
+      </li>
+    </ol>
   </div>
 </section>
 <section class="bande">
   <div class="large">
     <h2>Avance en varias cosas a la vez</h2>
-    <ul class="freins">
-      <li><h3>Varias conversaciones</h3><p>Véalas una junto a otra. Cada una puede tener su copia del proyecto y su rama.</p></li>
+    <p>Cada conversación puede tener su copia del proyecto y su rama. Su carpeta abierta no cambia.</p>
+    <img class="mac" src="../img/workingbob-cote-es.webp" alt="Tres conversaciones una junto a otra en Working Bob, en un MacBook: un cobro doble, un test inestable y una página lenta" width="2000" height="1144" loading="lazy">
+    <ul class="freins trois">
       <li><h3>Varias IA</h3><p>Hasta cuatro IA en línea responden a la misma petición. Usted compara y se queda con la mejor respuesta.</p></li>
       <li><h3>Tareas programadas</h3><p>Un resumen por la mañana, pruebas cada noche: Bob los lanza a la hora fijada, mientras la aplicación esté abierta.</p></li>
       <li><h3>GitHub</h3><p>Con GitHub conectado, revise y fusione sus pull requests sin cambiar de ventana.</p></li>
     </ul>
   </div>
-  <div class="large"><p class="franc"><b>Conviene saberlo:</b> las herramientas para programar existen en Windows, Mac y Linux, no en el teléfono ni en el navegador. En Mac, algunas de estas funciones llegarán más tarde.</p></div>
 </section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>Conviene saberlo:</b> las herramientas para programar existen en Windows, Mac y Linux, no en el teléfono ni en el navegador. En Mac, algunas de estas funciones llegarán más tarde.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-ia"><span><b>Las IA</b> <span>Su suscripción a Claude o ChatGPT, sus claves o una IA gratuita en su computadora.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

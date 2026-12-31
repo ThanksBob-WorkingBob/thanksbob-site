@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">Skip to content</a>
@@ -46,30 +46,38 @@
     <p>The editor, the terminal, Git, the browser and the chat fit in a single window.</p>
   </div>
 </section>
-<section class="bande vitrine"><div class="large"><img class="mac" src="../img/workingbob-atelier-en.webp" alt="Working Bob: the chat with the AI, the terminal, the project files and a change to review" width="2000" height="1144" loading="lazy"></div></section>
 <section class="bande">
   <div class="large">
-    <h2>Show instead of explaining</h2>
-    <ul class="freins">
-      <li><h3>In the page</h3><p>Click an element of your site, or draw on it, then say what to change.</p></li>
-      <li><h3>In the terminal</h3><p>A command fails? Bob can find the cause, fix it, then run it again to check.</p></li>
-      <li><h3>In the editor</h3><p>As you type, the AI suggests what comes next in gray. Tab accepts it, Esc ignores it.</p></li>
-      <li><h3>By voice</h3><p>Dictate your message, then read it over before sending.</p></li>
-    </ul>
+    <ol class="actes suite">
+      <li><div class="dit"><h2>You ask</h2><p>In your own words, with a screenshot, a file, or by voice.</p></div>
+        <div class="vue demande" aria-hidden="true"><p class="bulle">Customers get charged twice when the network drops</p><p class="jointe">src/payments/charge.ts</p></div>
+      </li>
+      <li><div class="dit"><h2>Bob suggests</h2><p>He reads your project and prepares the change. By default, nothing is written without your approval.</p></div>
+        <div class="vue code" aria-hidden="true"><p>src/payments/charge.ts</p><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre><p class="choisir"><b>Write to files</b><span>Discard all</span></p></div>
+      </li>
+      <li><div class="dit"><h2>You run it</h2><p>A command fails? Bob can find the cause, fix it, then run it again to check.</p></div>
+        <div class="vue terminal" aria-hidden="true"><p><i>checkout-api $</i> npm test</p><p class="non">✗ charges once when the network drops</p><p>expected 1 charge, received 2</p><p class="bob"><img src="../img/jeton-working.webp" alt="" width="28" height="28"><span>Bob fixed it and is running the command again.</span></p><p><i>checkout-api $</i> npm test</p><p class="oui">✓ charges once when the network drops</p></div>
+      </li>
+      <li><div class="dit"><h2>You point</h2><p>Click an element of your site, or draw on it, then say what to change.</p></div>
+        <div class="vue page" aria-hidden="true"><p class="adresse">localhost:3000</p><div class="toile"><i></i><i></i><b>Pay</b><p class="bulle">On iPhone, the keyboard hides it</p></div></div>
+      </li>
+    </ol>
   </div>
 </section>
 <section class="bande">
   <div class="large">
     <h2>Move several things forward at once</h2>
-    <ul class="freins">
-      <li><h3>Several chats</h3><p>Show them side by side. Each can have its own copy of the project and its own branch.</p></li>
+    <p>Each chat can have its own copy of the project and its own branch. Your open folder does not change.</p>
+    <img class="mac" src="../img/workingbob-cote-en.webp" alt="Three chats side by side in Working Bob, on a MacBook: a double charge, a flaky test and a slow page" width="2000" height="1144" loading="lazy">
+    <ul class="freins trois">
       <li><h3>Several AIs</h3><p>Up to four online AIs answer the same request. You compare and keep the best answer.</p></li>
       <li><h3>Scheduled tasks</h3><p>A summary in the morning, tests every evening: Bob starts them on time, as long as the app is open.</p></li>
       <li><h3>GitHub</h3><p>Once GitHub is connected, review and merge your pull requests without switching windows.</p></li>
     </ul>
   </div>
-  <div class="large"><p class="franc"><b>Good to know:</b> the coding tools exist on Windows, Mac and Linux, not on phones or in the browser. On Mac, some of these features will arrive later.</p></div>
 </section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>Good to know:</b> the coding tools exist on Windows, Mac and Linux, not on phones or in the browser. On Mac, some of these features will arrive later.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-ia"><span><b>The AIs</b> <span>Your Claude or ChatGPT subscription, your keys, or a free AI on your computer.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

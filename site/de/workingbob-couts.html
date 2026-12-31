@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">Zum Inhalt</a>
@@ -48,25 +48,35 @@
 </section>
 <section class="bande">
   <div class="large">
-    <div class="compte">
-      <div><p>Diese Antwort</p><strong>0,05 $</strong><p>Claude Opus 5.6, 35,1 k tokens</p></div>
-      <div><p>Diesen Monat</p><strong>12 $</strong><i><i style="width:60%"></i></i><p>Limit auf 20 $ festgelegt</p></div>
+    <div class="mois">
+      <div class="total"><p>Diesen Monat</p><strong>12,77 $</strong></div>
+      <div class="courbe" aria-hidden="true"><p>Limit auf 20 $ festgelegt</p><div><i style="--h:0.0%"></i><i style="--h:2.0%"></i><i style="--h:4.5%"></i><i style="--h:4.5%"></i><i style="--h:8.0%"></i><i style="--h:11.5%"></i><i style="--h:14.5%"></i><i style="--h:14.5%"></i><i style="--h:15.0%"></i><i style="--h:19.0%"></i><i style="--h:24.5%"></i><i style="--h:28.0%"></i><i style="--h:30.5%"></i><i style="--h:30.5%"></i><i style="--h:32.0%"></i><i style="--h:37.5%"></i><i style="--h:43.0%"></i><i style="--h:46.5%"></i><i style="--h:52.0%"></i><i style="--h:52.0%"></i><i style="--h:53.5%"></i><i style="--h:63.8%"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i></div></div>
+      <p class="reponse"><img src="../img/ia/claude.svg" alt="" width="24" height="24"><span>Claude Opus 5.6, 100k Tokens</span><b>0,20 $</b></p>
     </div>
-    <p class="note">Beispiel für diese Seite.</p>
+    <p class="note">Beispielbeträge.</p>
   </div>
 </section>
 <section class="bande">
   <div class="large">
-    <h2>Keine bösen Überraschungen</h2>
-    <ul class="freins">
-      <li><h3>Ein Monatslimit</h3><p>Sie legen einen Betrag fest. Ist er erreicht, pausieren die per Schlüssel verbundenen KIs.</p></li>
-      <li><h3>Eine Ersatz-KI</h3><p>Ist die gewählte KI gestört, am Limit oder ohne Guthaben, übernimmt die Ersatz-KI die Anfrage.</p></li>
-      <li><h3>Ihre Abos</h3><p>Bob zeigt, wie viel von Ihrem Claude- oder ChatGPT-Abo übrig ist und wann es zurückgesetzt wird.</p></li>
-      <li><h3>Lange Gespräche</h3><p>Bob kann den Anfang zusammenfassen. Die folgenden Antworten kosten weniger.</p></li>
-    </ul>
+    <ol class="actes">
+      <li><div class="dit"><h2>Am Limit stoppt Bob</h2><p>Die per Schlüssel verbundenen KIs pausieren bis zum 1. des Monats. Die auf Ihrem Computer arbeiten kostenlos weiter.</p></div>
+        <div class="vue liste" aria-hidden="true"><p><img src="../img/ia/claude.svg" alt="" width="24" height="24"><span>Claude Opus 5.6</span><em class="non">Pausiert</em></p><p><img src="../img/ia/openai.svg" alt="" width="24" height="24"><span>GPT-6.2 Sol</span><em class="non">Pausiert</em></p><p><img src="../img/ia/gemma.svg" alt="" width="24" height="24"><span>Gemma 4 E2B</span><em class="oui">Kostenlos</em></p></div>
+      </li>
+      <li><div class="dit"><h2>Eine andere übernimmt</h2><p>Ist die gewählte KI gestört, am Limit oder ohne Guthaben, übernimmt die Ersatz-KI die Anfrage.</p></div>
+        <div class="vue relaye" aria-hidden="true"><p class="bulle">Kunden werden doppelt belastet, wenn das Netz ausfällt</p><p><img src="../img/ia/claude.svg" alt="" width="24" height="24"><span>Claude Opus 5.6</span><em class="non">Kein Guthaben</em></p><p class="repond"><img src="../img/ia/mistral.svg" alt="" width="24" height="24"><span>Mistral</span><em class="oui">Antwortet stattdessen</em></p></div>
+      </li>
+      <li><div class="dit"><h2>Ihr Abo im Blick</h2><p>Bob zeigt, wie viel von Ihrem Claude- oder ChatGPT-Abo übrig ist und wann es zurückgesetzt wird.</p></div>
+        <div class="vue jauges" aria-hidden="true"><p><img src="../img/ia/claude.svg" alt="" width="24" height="24"><span>Claude</span><em>64 % genutzt</em></p><i style="--t:64%"></i><p><img src="../img/ia/openai.svg" alt="" width="24" height="24"><span>ChatGPT</span><em>20 % genutzt</em></p><i style="--t:20%"></i></div>
+      </li>
+      <li><div class="dit"><h2>Lange Gespräche kosten weniger</h2><p>Je länger ein Gespräch, desto mehr kostet jede Antwort. Bob kann den Anfang zusammenfassen.</p></div>
+        <div class="vue resume" aria-hidden="true"><div><i></i><i></i><i></i><i></i><i></i><i></i></div><svg viewBox="0 0 18 18"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg><div><b>Zusammenfassung</b><i></i><i></i></div></div>
+      </li>
+    </ol>
   </div>
-  <div class="large"><p class="franc"><b>Gut zu wissen:</b> Diese Kosten sind anhand der veröffentlichten Preise geschätzt, ohne Steuern. Maßgeblich ist nur die Rechnung Ihres Anbieters.</p></div>
 </section>
+<section class="bande vitrine"><div class="large"><img class="mac" src="../img/workingbob-couts-de.webp" alt="Die Nutzungsseite von Working Bob, auf einem MacBook: die geschätzten Kosten jeder KI, Tag für Tag" width="2000" height="1144" loading="lazy"></div></section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>Gut zu wissen:</b> Diese Kosten sind anhand der veröffentlichten Preise geschätzt, ohne Steuern. Maßgeblich ist nur die Rechnung Ihres Anbieters.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-securite"><span><b>Sicherheit</b> <span>Standardmäßig prüfen Sie jede Änderung, bevor sie geschrieben wird.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

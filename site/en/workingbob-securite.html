@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">Skip to content</a>
@@ -48,25 +48,31 @@
 </section>
 <section class="bande">
   <div class="large">
-    <div class="relire">
-      <p>src/prix.js</p>
-      <pre><del>export function prix(ht) {</del><del>  return ht * 1.2;</del><ins>export function prix(ht, taux = 0.2) {</ins><ins>  return ht * (1 + taux);</ins><span>}</span></pre>
-      <p class="choisir"><b>Write to files</b><span>Discard all</span></p>
-    </div>
+    <form class="relire">
+      <p>src/payments/charge.ts</p>
+      <pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre>
+      <fieldset class="choisir"><legend>Try it: what should happen to this change?</legend><label><input type="radio" name="accord" value="oui"><span>Write to files</span></label><label><input type="radio" name="accord" value="non"><span>Discard all</span></label></fieldset>
+      <div class="effet"><p>Nothing is written yet.</p><p>It is written. You can still go back.</p><p>Discarded. Your file has not changed.</p></div>
+    </form>
   </div>
 </section>
 <section class="bande">
   <div class="large">
-    <h2>What depends on your approval</h2>
-    <ul class="freins">
-      <li><h3>Writing</h3><p>Each change can be accepted or discarded. You can also go back afterwards.</p></li>
-      <li><h3>Running a command</h3><p>A new command from Bob always asks for your approval.</p></li>
-      <li><h3>Your passwords</h3><p>Bob does not show AIs your key and password files, such as .env.</p></li>
-      <li><h3>Your code</h3><p>With an installed AI, it stays on your computer. An online AI receives the code needed for the request.</p></li>
-    </ul>
+    <ol class="actes">
+      <li><div class="dit"><h2>A command asks for your approval</h2><p>A new command from Bob always asks for your approval.</p></div>
+        <div class="vue terminal" aria-hidden="true"><p><i>checkout-api $</i> npx prisma migrate deploy</p><p class="choisir"><b>Run</b><span>Refuse</span></p></div>
+      </li>
+      <li><div class="dit"><h2>Your passwords stay hidden</h2><p>Bob does not show AIs your key and password files, such as .env.</p></div>
+        <div class="vue liste fichiers" aria-hidden="true"><p><span>index.html</span></p><p><span>charge.ts</span></p><p class="secret"><svg viewBox="0 0 18 18"><path d="M5 8V6a4 4 0 0 1 8 0v2M4 8h10v7H4z"/></svg><span>.env</span><em>Never shown to an AI</em></p></div>
+      </li>
+      <li><div class="dit"><h2>You choose where your code goes</h2><p>With an installed AI, it does not leave your computer. An online AI receives the code needed for the request.</p></div>
+        <div class="vue trajet" aria-hidden="true"><div><p>Your computer</p><b>Your code</b><b class="chez"><img src="../img/ia/gemma.svg" alt="" width="24" height="24">Installed AI</b></div><i></i><b class="loin"><img src="../img/ia/claude.svg" alt="" width="24" height="24">Online AI</b></div>
+      </li>
+    </ol>
   </div>
-  <div class="large"><p class="franc"><b>Good to know:</b> with a ChatGPT subscription, Codex follows its own settings. It runs its commands without asking and can read password files. If your project contains any, Working Bob warns you before the first request.</p></div>
 </section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>Good to know:</b> with a ChatGPT subscription, Codex follows its own settings. It runs its commands without asking and can read password files. If your project contains any, Working Bob warns you before the first request.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-coder"><span><b>Coding</b> <span>You ask, you review, you run. It all happens in the same window.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

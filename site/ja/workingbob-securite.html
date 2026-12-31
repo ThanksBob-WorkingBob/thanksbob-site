@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">本文へ移動</a>
@@ -48,25 +48,31 @@
 </section>
 <section class="bande">
   <div class="large">
-    <div class="relire">
-      <p>src/prix.js</p>
-      <pre><del>export function prix(ht) {</del><del>  return ht * 1.2;</del><ins>export function prix(ht, taux = 0.2) {</ins><ins>  return ht * (1 + taux);</ins><span>}</span></pre>
-      <p class="choisir"><b>ファイルに書き込む</b><span>すべて取り消す</span></p>
-    </div>
+    <form class="relire">
+      <p>src/payments/charge.ts</p>
+      <pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre>
+      <fieldset class="choisir"><legend>お試しください。この変更をどうしますか？</legend><label><input type="radio" name="accord" value="oui"><span>ファイルに書き込む</span></label><label><input type="radio" name="accord" value="non"><span>すべて取り消す</span></label></fieldset>
+      <div class="effet"><p>まだ何も書き込まれていません。</p><p>書き込みました。まだ元に戻せます。</p><p>取り消しました。ファイルは変わっていません。</p></div>
+    </form>
   </div>
 </section>
 <section class="bande">
   <div class="large">
-    <h2>あなたの許可が必要なこと</h2>
-    <ul class="freins">
-      <li><h3>書き込み</h3><p>変更ごとに、受け入れるか取り消すかを選べます。後から元に戻すこともできます。</p></li>
-      <li><h3>コマンドの実行</h3><p>Bobの新しいコマンドは、必ずあなたの許可を求めます。</p></li>
-      <li><h3>パスワード</h3><p>.envなど、キーやパスワードのファイルをBobがAIに見せることはありません。</p></li>
-      <li><h3>コード</h3><p>インストールしたAIなら、パソコンの外に出ません。オンラインのAIには、依頼に必要なコードが送られます。</p></li>
-    </ul>
+    <ol class="actes">
+      <li><div class="dit"><h2>コマンドは許可を求める</h2><p>Bobの新しいコマンドは、必ずあなたの許可を求めます。</p></div>
+        <div class="vue terminal" aria-hidden="true"><p><i>checkout-api $</i> npx prisma migrate deploy</p><p class="choisir"><b>実行</b><span>拒否</span></p></div>
+      </li>
+      <li><div class="dit"><h2>パスワードは見せない</h2><p>.envなど、キーやパスワードのファイルをBobがAIに見せることはありません。</p></div>
+        <div class="vue liste fichiers" aria-hidden="true"><p><span>index.html</span></p><p><span>charge.ts</span></p><p class="secret"><svg viewBox="0 0 18 18"><path d="M5 8V6a4 4 0 0 1 8 0v2M4 8h10v7H4z"/></svg><span>.env</span><em>AIには見せません</em></p></div>
+      </li>
+      <li><div class="dit"><h2>コードの行き先を選べる</h2><p>インストールしたAIなら、パソコンの外に出ません。オンラインのAIには、依頼に必要なコードが送られます。</p></div>
+        <div class="vue trajet" aria-hidden="true"><div><p>自分のパソコン</p><b>コード</b><b class="chez"><img src="../img/ia/gemma.svg" alt="" width="24" height="24">インストールしたAI</b></div><i></i><b class="loin"><img src="../img/ia/claude.svg" alt="" width="24" height="24">オンラインのAI</b></div>
+      </li>
+    </ol>
   </div>
-  <div class="large"><p class="franc"><b>知っておいてください：</b> ChatGPTのプランでは、Codexは独自の設定で動きます。確認なしでコマンドを実行し、パスワードのファイルも読めます。プロジェクトに含まれる場合は、最初の依頼の前にWorking Bobがお知らせします。</p></div>
 </section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>知っておいてください：</b> ChatGPTのプランでは、Codexは独自の設定で動きます。確認なしでコマンドを実行し、パスワードのファイルも読めます。プロジェクトに含まれる場合は、最初の依頼の前にWorking Bobがお知らせします。</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-coder"><span><b>コードを書く</b> <span>頼む、確かめる、実行する。すべて同じウィンドウの中でできます。</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

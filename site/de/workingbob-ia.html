@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">Zum Inhalt</a>
@@ -49,24 +49,33 @@
 <section class="bande">
   <div class="large">
     <ul class="trio">
-      <li><p class="logos"><img src="../img/ia/openai.svg" alt="" width="30" height="30"></p><h3>Ihr Abo</h3><p>Claude oder ChatGPT, mit Claude Code und Codex. Kein Schlüssel nötig.</p></li>
-      <li><p class="logos"><img src="../img/ia/mistral.svg" alt="" width="30" height="30"><img src="../img/ia/deepseek.svg" alt="" width="30" height="30"></p><h3>Ihr Schlüssel</h3><p>Anthropic, OpenAI, Google, Mistral, xAI, DeepSeek, Groq oder OpenRouter. Sie zahlen, was Sie nutzen.</p></li>
+      <li><p class="logos"><img src="../img/ia/claude.svg" alt="" width="30" height="30"><img src="../img/ia/openai.svg" alt="" width="30" height="30"></p><h3>Ihr Abo</h3><p>Claude oder ChatGPT, mit Claude Code und Codex. Kein Schlüssel nötig.</p></li>
+      <li><p class="logos"><img src="../img/ia/claude.svg" alt="" width="30" height="30"><img src="../img/ia/openai.svg" alt="" width="30" height="30"><img src="../img/ia/gemini.svg" alt="" width="30" height="30"><img src="../img/ia/mistral.svg" alt="" width="30" height="30"><img src="../img/ia/grok.svg" alt="" width="30" height="30"><img src="../img/ia/deepseek.svg" alt="" width="30" height="30"><img src="../img/ia/groq.svg" alt="" width="30" height="30"><img src="../img/ia/openrouter.svg" alt="" width="30" height="30"></p><h3>Ihr Schlüssel</h3><p>Anthropic, OpenAI, Google, Mistral, xAI, DeepSeek, Groq oder OpenRouter. Sie zahlen, was Sie nutzen.</p></li>
       <li><p class="logos"><img src="../img/ia/qwen.svg" alt="" width="30" height="30"><img src="../img/ia/gemma.svg" alt="" width="30" height="30"><img src="../img/ia/mistral.svg" alt="" width="30" height="30"><img src="../img/ia/hf.svg" alt="" width="30" height="30"></p><h3>Ihr Computer</h3><p>Kostenlose Open-Source-KIs, bei Ihnen installiert. Ihr Code bleibt auf Ihrem Computer.</p></li>
     </ul>
   </div>
 </section>
 <section class="bande vitrine"><div class="large"><img class="mac" src="../img/workingbob-choix-de.webp" alt="Die Auswahl der KI in Working Bob, auf einem MacBook" width="2000" height="1144" loading="lazy"></div></section>
-<section class="bande">
-  <div class="large">
-    <h2>Automatisch wählt für Sie</h2>
-    <p>Bob ordnet jede Anfrage auf Ihrem Computer ein, ohne Kosten. Dann nimmt er die günstigste KI, die ausreicht.</p>
-    <ul class="paliers">
-      <li><span>Übersetzen, umbenennen, zusammenfassen</span><i style="--t:22%"></i><b>Kleine KI</b></li>
-      <li><span>Erstellen, korrigieren, erklären</span><i style="--t:55%"></i><b>Mittlere KI</b></li>
-      <li><span>Entwerfen, ein ganzes Projekt überarbeiten</span><i style="--t:100%"></i><b>Große KI</b></li>
+<section class="bande bleu">
+  <div class="large auto">
+    <div>
+      <h2>Automatisch wählt für Sie</h2>
+      <p>Bob ordnet jede Anfrage auf Ihrem Computer ein, ohne Kosten. Dann nimmt er die günstigste KI, die ausreicht.</p>
+      <fieldset><legend>Probieren Sie eine Anfrage</legend>
+      <label><input type="radio" name="auto" value="1"><span>Schreib die Nachricht für diesen Commit</span></label>
+      <label><input type="radio" name="auto" value="2" checked><span>Die Bestellseite braucht 8 Sekunden zum Öffnen</span></label>
+      <label><input type="radio" name="auto" value="3"><span>Teile diesen Monolithen in drei Dienste auf</span></label>
+      </fieldset>
+    </div>
+    <ul class="tailles">
+      <li><img src="../img/jeton-working.webp" alt="" width="96" height="96"><b>Kleine KI</b></li>
+      <li><img src="../img/jeton-working.webp" alt="" width="96" height="96"><b>Mittlere KI</b></li>
+      <li><img src="../img/jeton-working.webp" alt="" width="96" height="96"><b>Große KI</b></li>
     </ul>
   </div>
 </section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>Gut zu wissen:</b> Eine Online-KI erhält den für die Anfrage nötigen Code. Mit einer installierten KI bleibt alles auf Ihrem Computer.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-couts"><span><b>Kosten</b> <span>Die geschätzten Kosten jeder Antwort und ein Monatslimit, bei dem Bob stoppt.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

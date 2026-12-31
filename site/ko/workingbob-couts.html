@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">본문으로 가기</a>
@@ -48,25 +48,35 @@
 </section>
 <section class="bande">
   <div class="large">
-    <div class="compte">
-      <div><p>이 답변</p><strong>0,05 $</strong><p>Claude Opus 5.6, 35,1 k tokens</p></div>
-      <div><p>이번 달</p><strong>12 $</strong><i><i style="width:60%"></i></i><p>한도 20달러로 설정</p></div>
+    <div class="mois">
+      <div class="total"><p>이번 달</p><strong>$12.77</strong></div>
+      <div class="courbe" aria-hidden="true"><p>한도 20달러로 설정</p><div><i style="--h:0.0%"></i><i style="--h:2.0%"></i><i style="--h:4.5%"></i><i style="--h:4.5%"></i><i style="--h:8.0%"></i><i style="--h:11.5%"></i><i style="--h:14.5%"></i><i style="--h:14.5%"></i><i style="--h:15.0%"></i><i style="--h:19.0%"></i><i style="--h:24.5%"></i><i style="--h:28.0%"></i><i style="--h:30.5%"></i><i style="--h:30.5%"></i><i style="--h:32.0%"></i><i style="--h:37.5%"></i><i style="--h:43.0%"></i><i style="--h:46.5%"></i><i style="--h:52.0%"></i><i style="--h:52.0%"></i><i style="--h:53.5%"></i><i style="--h:63.8%"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i></div></div>
+      <p class="reponse"><img src="../img/ia/claude.svg" alt="" width="24" height="24"><span>Claude Opus 5.6, 100k 토큰</span><b>$0.20</b></p>
     </div>
-    <p class="note">이 페이지를 위해 만든 예시예요.</p>
+    <p class="note">금액은 예시예요.</p>
   </div>
 </section>
 <section class="bande">
   <div class="large">
-    <h2>예상 못 한 지출이 없어요</h2>
-    <ul class="freins">
-      <li><h3>월 한도</h3><p>금액을 정해 두면, 도달했을 때 키로 연결한 AI가 일시 중지돼요.</p></li>
-      <li><h3>예비 AI</h3><p>선택한 AI가 멈추거나, 한도에 닿거나, 크레딧이 없으면 예비 AI가 요청을 이어받아요.</p></li>
-      <li><h3>구독</h3><p>Claude나 ChatGPT 구독이 얼마나 남았고 언제 초기화되는지 보여 줘요.</p></li>
-      <li><h3>긴 대화</h3><p>Bob이 앞부분을 요약할 수 있어요. 이후 답변은 비용이 덜 들어요.</p></li>
-    </ul>
+    <ol class="actes">
+      <li><div class="dit"><h2>한도에 닿으면 멈춰요</h2><p>키로 연결한 AI는 다음 달 1일까지 일시 중지돼요. 내 컴퓨터의 AI는 무료로 계속 쓸 수 있어요.</p></div>
+        <div class="vue liste" aria-hidden="true"><p><img src="../img/ia/claude.svg" alt="" width="24" height="24"><span>Claude Opus 5.6</span><em class="non">일시 중지</em></p><p><img src="../img/ia/openai.svg" alt="" width="24" height="24"><span>GPT-6.2 Sol</span><em class="non">일시 중지</em></p><p><img src="../img/ia/gemma.svg" alt="" width="24" height="24"><span>Gemma 4 E2B</span><em class="oui">무료</em></p></div>
+      </li>
+      <li><div class="dit"><h2>다른 AI가 이어받아요</h2><p>선택한 AI가 멈추거나, 한도에 닿거나, 크레딧이 없으면 예비 AI가 요청을 이어받아요.</p></div>
+        <div class="vue relaye" aria-hidden="true"><p class="bulle">네트워크가 끊기면 고객에게 두 번 청구돼</p><p><img src="../img/ia/claude.svg" alt="" width="24" height="24"><span>Claude Opus 5.6</span><em class="non">크레딧 없음</em></p><p class="repond"><img src="../img/ia/mistral.svg" alt="" width="24" height="24"><span>Mistral</span><em class="oui">대신 답변</em></p></div>
+      </li>
+      <li><div class="dit"><h2>구독 현황이 보여요</h2><p>Claude나 ChatGPT 구독이 얼마나 남았고 언제 초기화되는지 보여 줘요.</p></div>
+        <div class="vue jauges" aria-hidden="true"><p><img src="../img/ia/claude.svg" alt="" width="24" height="24"><span>Claude</span><em>64% 사용</em></p><i style="--t:64%"></i><p><img src="../img/ia/openai.svg" alt="" width="24" height="24"><span>ChatGPT</span><em>20% 사용</em></p><i style="--t:20%"></i></div>
+      </li>
+      <li><div class="dit"><h2>긴 대화도 부담이 줄어요</h2><p>대화가 길어질수록 답변마다 비용이 늘어요. Bob이 앞부분을 요약할 수 있어요.</p></div>
+        <div class="vue resume" aria-hidden="true"><div><i></i><i></i><i></i><i></i><i></i><i></i></div><svg viewBox="0 0 18 18"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg><div><b>요약</b><i></i><i></i></div></div>
+      </li>
+    </ol>
   </div>
-  <div class="large"><p class="franc"><b>알아 두세요.</b> 이 비용은 공개된 가격으로 추정한 것이며 세금은 빠져 있어요. 정확한 금액은 제공업체의 청구서를 확인하세요.</p></div>
 </section>
+<section class="bande vitrine"><div class="large"><img class="mac" src="../img/workingbob-couts-ko.webp" alt="MacBook에서 본 Working Bob의 사용량 화면: AI마다의 예상 비용을 날짜별로 표시" width="2000" height="1144" loading="lazy"></div></section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>알아 두세요.</b> 이 비용은 공개된 가격으로 추정한 것이며 세금은 빠져 있어요. 정확한 금액은 제공업체의 청구서를 확인하세요.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-securite"><span><b>안전</b> <span>기본적으로 모든 변경은 저장되기 전에 직접 검토해요.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

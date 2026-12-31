@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">本文へ移動</a>
@@ -66,11 +66,19 @@
 <section class="bande">
   <div class="large">
     <h2>あなたの足を止めるものは、Bobが引き受けます</h2>
-    <ul class="freins portes">
-      <li><h3><a href="workingbob-coder">コードを書く</a></h3><p>頼む、確かめる、実行する。すべて同じウィンドウの中でできます。</p></li>
-      <li><h3><a href="workingbob-ia">AI一覧</a></h3><p>ClaudeやChatGPTのプラン、自分のAPIキー、またはパソコンで動く無料のAI。</p></li>
-      <li><h3><a href="workingbob-couts">料金</a></h3><p>答えごとの推定料金と、Bobが止まる月の上限。</p></li>
-      <li><h3><a href="workingbob-securite">安全</a></h3><p>初期設定では、書き込まれる前にすべての変更を確認できます。</p></li>
+    <ul class="cartes">
+      <li><h3><a href="workingbob-coder">コードを書く</a></h3><p>頼む、確かめる、実行する。すべて同じウィンドウの中でできます。</p>
+        <div class="vue code" aria-hidden="true"><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre></div>
+      </li>
+      <li><h3><a href="workingbob-ia">AI一覧</a></h3><p>ClaudeやChatGPTのプラン、自分のAPIキー、またはパソコンで動く無料のAI。</p>
+        <div class="vue mur" aria-hidden="true"><img src="../img/ia/claude.svg" alt="" width="24" height="24"><img src="../img/ia/openai.svg" alt="" width="24" height="24"><img src="../img/ia/gemini.svg" alt="" width="24" height="24"><img src="../img/ia/mistral.svg" alt="" width="24" height="24"><img src="../img/ia/grok.svg" alt="" width="24" height="24"><img src="../img/ia/deepseek.svg" alt="" width="24" height="24"><img src="../img/ia/qwen.svg" alt="" width="24" height="24"><img src="../img/ia/gemma.svg" alt="" width="24" height="24"></div>
+      </li>
+      <li><h3><a href="workingbob-couts">料金</a></h3><p>答えごとの推定料金と、Bobが止まる月の上限。</p>
+        <div class="vue courbe" aria-hidden="true"><p>上限は20ドルに設定</p><div><i style="--h:0.0%"></i><i style="--h:2.0%"></i><i style="--h:4.5%"></i><i style="--h:4.5%"></i><i style="--h:8.0%"></i><i style="--h:11.5%"></i><i style="--h:14.5%"></i><i style="--h:14.5%"></i><i style="--h:15.0%"></i><i style="--h:19.0%"></i><i style="--h:24.5%"></i><i style="--h:28.0%"></i><i style="--h:30.5%"></i><i style="--h:30.5%"></i><i style="--h:32.0%"></i><i style="--h:37.5%"></i><i style="--h:43.0%"></i><i style="--h:46.5%"></i><i style="--h:52.0%"></i><i style="--h:52.0%"></i><i style="--h:53.5%"></i><i style="--h:63.8%"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i></div></div>
+      </li>
+      <li><h3><a href="workingbob-securite">安全</a></h3><p>初期設定では、書き込まれる前にすべての変更を確認できます。</p>
+        <div class="vue accord" aria-hidden="true"><p class="choisir"><b>ファイルに書き込む</b><span>すべて取り消す</span></p></div>
+      </li>
     </ul>
   </div>
   <div class="large"><p class="franc"><b>知っておいてください：</b> コードを書く機能はWindows、Mac、Linuxで使えます。スマートフォンやブラウザでは使えません。オンラインのAIには、依頼に必要なコードが送られます。</p></div>

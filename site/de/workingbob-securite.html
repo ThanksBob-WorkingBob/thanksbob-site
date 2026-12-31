@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">Zum Inhalt</a>
@@ -48,25 +48,31 @@
 </section>
 <section class="bande">
   <div class="large">
-    <div class="relire">
-      <p>src/prix.js</p>
-      <pre><del>export function prix(ht) {</del><del>  return ht * 1.2;</del><ins>export function prix(ht, taux = 0.2) {</ins><ins>  return ht * (1 + taux);</ins><span>}</span></pre>
-      <p class="choisir"><b>In Dateien schreiben</b><span>Alles verwerfen</span></p>
-    </div>
+    <form class="relire">
+      <p>src/payments/charge.ts</p>
+      <pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre>
+      <fieldset class="choisir"><legend>Probieren Sie es: Was soll mit dieser Änderung passieren?</legend><label><input type="radio" name="accord" value="oui"><span>In Dateien schreiben</span></label><label><input type="radio" name="accord" value="non"><span>Alles verwerfen</span></label></fieldset>
+      <div class="effet"><p>Es ist noch nichts geschrieben.</p><p>Es ist geschrieben. Sie können es noch rückgängig machen.</p><p>Verworfen. Ihre Datei ist unverändert.</p></div>
+    </form>
   </div>
 </section>
 <section class="bande">
   <div class="large">
-    <h2>Was von Ihrer Zustimmung abhängt</h2>
-    <ul class="freins">
-      <li><h3>Schreiben</h3><p>Jede Änderung lässt sich annehmen oder verwerfen. Sie können sie auch nachträglich rückgängig machen.</p></li>
-      <li><h3>Einen Befehl starten</h3><p>Ein neuer Befehl von Bob braucht immer Ihre Zustimmung.</p></li>
-      <li><h3>Ihre Passwörter</h3><p>Bob zeigt KIs keine Schlüssel- und Passwortdateien wie .env.</p></li>
-      <li><h3>Ihr Code</h3><p>Mit einer installierten KI bleibt er auf Ihrem Computer. Eine Online-KI erhält den für die Anfrage nötigen Code.</p></li>
-    </ul>
+    <ol class="actes">
+      <li><div class="dit"><h2>Ein Befehl braucht Ihre Zustimmung</h2><p>Ein neuer Befehl von Bob braucht immer Ihre Zustimmung.</p></div>
+        <div class="vue terminal" aria-hidden="true"><p><i>checkout-api $</i> npx prisma migrate deploy</p><p class="choisir"><b>Starten</b><span>Ablehnen</span></p></div>
+      </li>
+      <li><div class="dit"><h2>Ihre Passwörter bleiben verborgen</h2><p>Bob zeigt KIs keine Schlüssel- und Passwortdateien wie .env.</p></div>
+        <div class="vue liste fichiers" aria-hidden="true"><p><span>index.html</span></p><p><span>charge.ts</span></p><p class="secret"><svg viewBox="0 0 18 18"><path d="M5 8V6a4 4 0 0 1 8 0v2M4 8h10v7H4z"/></svg><span>.env</span><em>Wird nie einer KI gezeigt</em></p></div>
+      </li>
+      <li><div class="dit"><h2>Sie wählen, wohin Ihr Code geht</h2><p>Mit einer installierten KI verlässt er Ihren Computer nicht. Eine Online-KI erhält den für die Anfrage nötigen Code.</p></div>
+        <div class="vue trajet" aria-hidden="true"><div><p>Ihr Computer</p><b>Ihr Code</b><b class="chez"><img src="../img/ia/gemma.svg" alt="" width="24" height="24">Installierte KI</b></div><i></i><b class="loin"><img src="../img/ia/claude.svg" alt="" width="24" height="24">Online-KI</b></div>
+      </li>
+    </ol>
   </div>
-  <div class="large"><p class="franc"><b>Gut zu wissen:</b> Mit einem ChatGPT-Abo folgt Codex seinen eigenen Einstellungen. Es startet Befehle ohne Rückfrage und kann Passwortdateien lesen. Enthält Ihr Projekt welche, warnt Working Bob Sie vor der ersten Anfrage.</p></div>
 </section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>Gut zu wissen:</b> Mit einem ChatGPT-Abo folgt Codex seinen eigenen Einstellungen. Es startet Befehle ohne Rückfrage und kann Passwortdateien lesen. Enthält Ihr Projekt welche, warnt Working Bob Sie vor der ersten Anfrage.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-coder"><span><b>Programmieren</b> <span>Sie fragen, prüfen und starten. Alles passiert im selben Fenster.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

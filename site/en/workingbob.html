@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">Skip to content</a>
@@ -66,11 +66,19 @@
 <section class="bande">
   <div class="large">
     <h2>Whatever slows you down, Bob takes care of it</h2>
-    <ul class="freins portes">
-      <li><h3><a href="workingbob-coder">Coding</a></h3><p>You ask, you review, you run. It all happens in the same window.</p></li>
-      <li><h3><a href="workingbob-ia">The AIs</a></h3><p>Your Claude or ChatGPT subscription, your keys, or a free AI on your computer.</p></li>
-      <li><h3><a href="workingbob-couts">Costs</a></h3><p>The estimated cost of each answer, and a monthly limit where Bob stops.</p></li>
-      <li><h3><a href="workingbob-securite">Safety</a></h3><p>By default, you review each change before it is written.</p></li>
+    <ul class="cartes">
+      <li><h3><a href="workingbob-coder">Coding</a></h3><p>You ask, you review, you run. It all happens in the same window.</p>
+        <div class="vue code" aria-hidden="true"><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre></div>
+      </li>
+      <li><h3><a href="workingbob-ia">The AIs</a></h3><p>Your Claude or ChatGPT subscription, your keys, or a free AI on your computer.</p>
+        <div class="vue mur" aria-hidden="true"><img src="../img/ia/claude.svg" alt="" width="24" height="24"><img src="../img/ia/openai.svg" alt="" width="24" height="24"><img src="../img/ia/gemini.svg" alt="" width="24" height="24"><img src="../img/ia/mistral.svg" alt="" width="24" height="24"><img src="../img/ia/grok.svg" alt="" width="24" height="24"><img src="../img/ia/deepseek.svg" alt="" width="24" height="24"><img src="../img/ia/qwen.svg" alt="" width="24" height="24"><img src="../img/ia/gemma.svg" alt="" width="24" height="24"></div>
+      </li>
+      <li><h3><a href="workingbob-couts">Costs</a></h3><p>The estimated cost of each answer, and a monthly limit where Bob stops.</p>
+        <div class="vue courbe" aria-hidden="true"><p>Limit set at $20</p><div><i style="--h:0.0%"></i><i style="--h:2.0%"></i><i style="--h:4.5%"></i><i style="--h:4.5%"></i><i style="--h:8.0%"></i><i style="--h:11.5%"></i><i style="--h:14.5%"></i><i style="--h:14.5%"></i><i style="--h:15.0%"></i><i style="--h:19.0%"></i><i style="--h:24.5%"></i><i style="--h:28.0%"></i><i style="--h:30.5%"></i><i style="--h:30.5%"></i><i style="--h:32.0%"></i><i style="--h:37.5%"></i><i style="--h:43.0%"></i><i style="--h:46.5%"></i><i style="--h:52.0%"></i><i style="--h:52.0%"></i><i style="--h:53.5%"></i><i style="--h:63.8%"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i></div></div>
+      </li>
+      <li><h3><a href="workingbob-securite">Safety</a></h3><p>By default, you review each change before it is written.</p>
+        <div class="vue accord" aria-hidden="true"><p class="choisir"><b>Write to files</b><span>Discard all</span></p></div>
+      </li>
     </ul>
   </div>
   <div class="large"><p class="franc"><b>Good to know:</b> the coding tools exist on Windows, Mac and Linux, not on phones or in the browser. An online AI receives the code needed for the request.</p></div>

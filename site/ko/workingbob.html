@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">본문으로 가기</a>
@@ -66,11 +66,19 @@
 <section class="bande">
   <div class="large">
     <h2>발목을 잡는 문제는 Bob이 맡아요</h2>
-    <ul class="freins portes">
-      <li><h3><a href="workingbob-coder">코딩</a></h3><p>부탁하고, 검토하고, 실행해요. 모두 한 창에서 이루어져요.</p></li>
-      <li><h3><a href="workingbob-ia">AI 소개</a></h3><p>Claude나 ChatGPT 구독, 내 API 키, 또는 내 컴퓨터의 무료 AI.</p></li>
-      <li><h3><a href="workingbob-couts">비용</a></h3><p>답변마다의 예상 비용과 Bob이 멈추는 월 한도.</p></li>
-      <li><h3><a href="workingbob-securite">안전</a></h3><p>기본적으로 모든 변경은 저장되기 전에 직접 검토해요.</p></li>
+    <ul class="cartes">
+      <li><h3><a href="workingbob-coder">코딩</a></h3><p>부탁하고, 검토하고, 실행해요. 모두 한 창에서 이루어져요.</p>
+        <div class="vue code" aria-hidden="true"><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre></div>
+      </li>
+      <li><h3><a href="workingbob-ia">AI 소개</a></h3><p>Claude나 ChatGPT 구독, 내 API 키, 또는 내 컴퓨터의 무료 AI.</p>
+        <div class="vue mur" aria-hidden="true"><img src="../img/ia/claude.svg" alt="" width="24" height="24"><img src="../img/ia/openai.svg" alt="" width="24" height="24"><img src="../img/ia/gemini.svg" alt="" width="24" height="24"><img src="../img/ia/mistral.svg" alt="" width="24" height="24"><img src="../img/ia/grok.svg" alt="" width="24" height="24"><img src="../img/ia/deepseek.svg" alt="" width="24" height="24"><img src="../img/ia/qwen.svg" alt="" width="24" height="24"><img src="../img/ia/gemma.svg" alt="" width="24" height="24"></div>
+      </li>
+      <li><h3><a href="workingbob-couts">비용</a></h3><p>답변마다의 예상 비용과 Bob이 멈추는 월 한도.</p>
+        <div class="vue courbe" aria-hidden="true"><p>한도 20달러로 설정</p><div><i style="--h:0.0%"></i><i style="--h:2.0%"></i><i style="--h:4.5%"></i><i style="--h:4.5%"></i><i style="--h:8.0%"></i><i style="--h:11.5%"></i><i style="--h:14.5%"></i><i style="--h:14.5%"></i><i style="--h:15.0%"></i><i style="--h:19.0%"></i><i style="--h:24.5%"></i><i style="--h:28.0%"></i><i style="--h:30.5%"></i><i style="--h:30.5%"></i><i style="--h:32.0%"></i><i style="--h:37.5%"></i><i style="--h:43.0%"></i><i style="--h:46.5%"></i><i style="--h:52.0%"></i><i style="--h:52.0%"></i><i style="--h:53.5%"></i><i style="--h:63.8%"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i></div></div>
+      </li>
+      <li><h3><a href="workingbob-securite">안전</a></h3><p>기본적으로 모든 변경은 저장되기 전에 직접 검토해요.</p>
+        <div class="vue accord" aria-hidden="true"><p class="choisir"><b>파일에 쓰기</b><span>모두 취소</span></p></div>
+      </li>
     </ul>
   </div>
   <div class="large"><p class="franc"><b>알아 두세요.</b> 코딩 도구는 Windows, Mac, Linux에서 쓸 수 있고, 휴대폰이나 브라우저에서는 쓸 수 없어요. 온라인 AI는 요청에 필요한 코드를 받아요.</p></div>

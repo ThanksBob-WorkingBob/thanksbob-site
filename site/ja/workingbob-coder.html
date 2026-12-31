@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">本文へ移動</a>
@@ -46,30 +46,38 @@
     <p>エディタ、ターミナル、Git、ブラウザ、会話が、ひとつのウィンドウに収まります。</p>
   </div>
 </section>
-<section class="bande vitrine"><div class="large"><img class="mac" src="../img/workingbob-atelier-ja.webp" alt="Working Bobの画面：AIとの会話、ターミナル、プロジェクトのファイル、確認待ちの変更" width="2000" height="1144" loading="lazy"></div></section>
 <section class="bande">
   <div class="large">
-    <h2>説明するより、見せる</h2>
-    <ul class="freins">
-      <li><h3>ページの上で</h3><p>サイトの要素をクリックするか、上に描き込んで、変えたい点を伝えます。</p></li>
-      <li><h3>ターミナルで</h3><p>コマンドが失敗したら、Bobが原因を探して直し、もう一度実行して確かめます。</p></li>
-      <li><h3>エディターで</h3><p>入力中に、AIが続きをグレーで提案します。Tabで採用、Escで無視します。</p></li>
-      <li><h3>声で</h3><p>メッセージを声で入力し、送る前に読み返せます。</p></li>
-    </ul>
+    <ol class="actes suite">
+      <li><div class="dit"><h2>頼む</h2><p>言葉でも、スクリーンショットでも、ファイルでも、声でも。</p></div>
+        <div class="vue demande" aria-hidden="true"><p class="bulle">ネットワークが切れると、二重に請求される</p><p class="jointe">src/payments/charge.ts</p></div>
+      </li>
+      <li><div class="dit"><h2>Bobが提案する</h2><p>プロジェクトを読み、変更を準備します。初期設定では、許可なしに書き込むことはありません。</p></div>
+        <div class="vue code" aria-hidden="true"><p>src/payments/charge.ts</p><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre><p class="choisir"><b>ファイルに書き込む</b><span>すべて取り消す</span></p></div>
+      </li>
+      <li><div class="dit"><h2>実行する</h2><p>コマンドが失敗したら、Bobが原因を探して直し、もう一度実行して確かめます。</p></div>
+        <div class="vue terminal" aria-hidden="true"><p><i>checkout-api $</i> npm test</p><p class="non">✗ charges once when the network drops</p><p>expected 1 charge, received 2</p><p class="bob"><img src="../img/jeton-working.webp" alt="" width="28" height="28"><span>Bobが直して、コマンドを再実行しています。</span></p><p><i>checkout-api $</i> npm test</p><p class="oui">✓ charges once when the network drops</p></div>
+      </li>
+      <li><div class="dit"><h2>見せる</h2><p>サイトの要素をクリックするか、上に描き込んで、変えたい点を伝えます。</p></div>
+        <div class="vue page" aria-hidden="true"><p class="adresse">localhost:3000</p><div class="toile"><i></i><i></i><b>支払う</b><p class="bulle">iPhoneではキーボードに隠れる</p></div></div>
+      </li>
+    </ol>
   </div>
 </section>
 <section class="bande">
   <div class="large">
     <h2>いくつもの作業を同時に進める</h2>
-    <ul class="freins">
-      <li><h3>複数の会話</h3><p>並べて表示できます。会話ごとに、プロジェクトのコピーとブランチを分けられます。</p></li>
+    <p>会話ごとに、プロジェクトのコピーとブランチを分けられます。開いているフォルダーは変わりません。</p>
+    <img class="mac" src="../img/workingbob-cote-ja.webp" alt="MacBookのWorking Bobに並ぶ3つの会話。二重請求、不安定なテスト、遅いページ" width="2000" height="1144" loading="lazy">
+    <ul class="freins trois">
       <li><h3>複数のAI</h3><p>最大4つのオンラインAIが同じ依頼に答えます。比べて、いちばん良い答えを選べます。</p></li>
       <li><h3>予約した作業</h3><p>朝は要約、夜はテスト。アプリが開いていれば、Bobが決めた時刻に始めます。</p></li>
       <li><h3>GitHub</h3><p>GitHubをつなげば、ウィンドウを替えずにプルリクエストを確認してマージできます。</p></li>
     </ul>
   </div>
-  <div class="large"><p class="franc"><b>知っておいてください：</b> コードを書く機能はWindows、Mac、Linuxで使えます。スマートフォンやブラウザでは使えません。Macでは一部の機能が後から加わります。</p></div>
 </section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>知っておいてください：</b> コードを書く機能はWindows、Mac、Linuxで使えます。スマートフォンやブラウザでは使えません。Macでは一部の機能が後から加わります。</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-ia"><span><b>AI一覧</b> <span>ClaudeやChatGPTのプラン、自分のAPIキー、またはパソコンで動く無料のAI。</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

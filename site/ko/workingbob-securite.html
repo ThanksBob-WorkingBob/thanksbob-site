@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">본문으로 가기</a>
@@ -48,25 +48,31 @@
 </section>
 <section class="bande">
   <div class="large">
-    <div class="relire">
-      <p>src/prix.js</p>
-      <pre><del>export function prix(ht) {</del><del>  return ht * 1.2;</del><ins>export function prix(ht, taux = 0.2) {</ins><ins>  return ht * (1 + taux);</ins><span>}</span></pre>
-      <p class="choisir"><b>파일에 쓰기</b><span>모두 취소</span></p>
-    </div>
+    <form class="relire">
+      <p>src/payments/charge.ts</p>
+      <pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre>
+      <fieldset class="choisir"><legend>해 보세요. 이 변경을 어떻게 할까요?</legend><label><input type="radio" name="accord" value="oui"><span>파일에 쓰기</span></label><label><input type="radio" name="accord" value="non"><span>모두 취소</span></label></fieldset>
+      <div class="effet"><p>아직 아무것도 쓰지 않았어요.</p><p>썼어요. 아직 되돌릴 수 있어요.</p><p>취소했어요. 파일은 바뀌지 않았어요.</p></div>
+    </form>
   </div>
 </section>
 <section class="bande">
   <div class="large">
-    <h2>승인이 필요한 일</h2>
-    <ul class="freins">
-      <li><h3>쓰기</h3><p>변경마다 수락하거나 취소할 수 있어요. 나중에 되돌릴 수도 있어요.</p></li>
-      <li><h3>명령 실행</h3><p>Bob의 새 명령은 항상 승인을 요청해요.</p></li>
-      <li><h3>비밀번호</h3><p>Bob은 .env 같은 키와 비밀번호 파일을 AI에 보여 주지 않아요.</p></li>
-      <li><h3>코드</h3><p>설치한 AI를 쓰면 컴퓨터에 그대로 남아요. 온라인 AI는 요청에 필요한 코드를 받아요.</p></li>
-    </ul>
+    <ol class="actes">
+      <li><div class="dit"><h2>명령은 승인을 요청해요</h2><p>Bob의 새 명령은 항상 승인을 요청해요.</p></div>
+        <div class="vue terminal" aria-hidden="true"><p><i>checkout-api $</i> npx prisma migrate deploy</p><p class="choisir"><b>실행</b><span>거부</span></p></div>
+      </li>
+      <li><div class="dit"><h2>비밀번호는 숨겨요</h2><p>Bob은 .env 같은 키와 비밀번호 파일을 AI에 보여 주지 않아요.</p></div>
+        <div class="vue liste fichiers" aria-hidden="true"><p><span>index.html</span></p><p><span>charge.ts</span></p><p class="secret"><svg viewBox="0 0 18 18"><path d="M5 8V6a4 4 0 0 1 8 0v2M4 8h10v7H4z"/></svg><span>.env</span><em>AI에 보여 주지 않음</em></p></div>
+      </li>
+      <li><div class="dit"><h2>코드가 갈 곳을 골라요</h2><p>설치한 AI를 쓰면 컴퓨터 밖으로 나가지 않아요. 온라인 AI는 요청에 필요한 코드를 받아요.</p></div>
+        <div class="vue trajet" aria-hidden="true"><div><p>내 컴퓨터</p><b>코드</b><b class="chez"><img src="../img/ia/gemma.svg" alt="" width="24" height="24">설치한 AI</b></div><i></i><b class="loin"><img src="../img/ia/claude.svg" alt="" width="24" height="24">온라인 AI</b></div>
+      </li>
+    </ol>
   </div>
-  <div class="large"><p class="franc"><b>알아 두세요.</b> ChatGPT 구독을 쓰면 Codex는 자체 설정을 따라요. 묻지 않고 명령을 실행하고 비밀번호 파일도 읽을 수 있어요. 프로젝트에 그런 파일이 있으면 Working Bob이 첫 요청 전에 알려 줘요.</p></div>
 </section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>알아 두세요.</b> ChatGPT 구독을 쓰면 Codex는 자체 설정을 따라요. 묻지 않고 명령을 실행하고 비밀번호 파일도 읽을 수 있어요. 프로젝트에 그런 파일이 있으면 Working Bob이 첫 요청 전에 알려 줘요.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-coder"><span><b>코딩</b> <span>부탁하고, 검토하고, 실행해요. 모두 한 창에서 이루어져요.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

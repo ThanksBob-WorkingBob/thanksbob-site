@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">본문으로 가기</a>
@@ -49,24 +49,33 @@
 <section class="bande">
   <div class="large">
     <ul class="trio">
-      <li><p class="logos"><img src="../img/ia/openai.svg" alt="" width="30" height="30"></p><h3>사용 중인 구독</h3><p>Claude 또는 ChatGPT를 Claude Code와 Codex로. 키를 만들 필요가 없어요.</p></li>
-      <li><p class="logos"><img src="../img/ia/mistral.svg" alt="" width="30" height="30"><img src="../img/ia/deepseek.svg" alt="" width="30" height="30"></p><h3>내 API 키</h3><p>Anthropic, OpenAI, Google, Mistral, xAI, DeepSeek, Groq 또는 OpenRouter. 쓴 만큼만 내요.</p></li>
+      <li><p class="logos"><img src="../img/ia/claude.svg" alt="" width="30" height="30"><img src="../img/ia/openai.svg" alt="" width="30" height="30"></p><h3>사용 중인 구독</h3><p>Claude 또는 ChatGPT를 Claude Code와 Codex로. 키를 만들 필요가 없어요.</p></li>
+      <li><p class="logos"><img src="../img/ia/claude.svg" alt="" width="30" height="30"><img src="../img/ia/openai.svg" alt="" width="30" height="30"><img src="../img/ia/gemini.svg" alt="" width="30" height="30"><img src="../img/ia/mistral.svg" alt="" width="30" height="30"><img src="../img/ia/grok.svg" alt="" width="30" height="30"><img src="../img/ia/deepseek.svg" alt="" width="30" height="30"><img src="../img/ia/groq.svg" alt="" width="30" height="30"><img src="../img/ia/openrouter.svg" alt="" width="30" height="30"></p><h3>내 API 키</h3><p>Anthropic, OpenAI, Google, Mistral, xAI, DeepSeek, Groq 또는 OpenRouter. 쓴 만큼만 내요.</p></li>
       <li><p class="logos"><img src="../img/ia/qwen.svg" alt="" width="30" height="30"><img src="../img/ia/gemma.svg" alt="" width="30" height="30"><img src="../img/ia/mistral.svg" alt="" width="30" height="30"><img src="../img/ia/hf.svg" alt="" width="30" height="30"></p><h3>내 컴퓨터</h3><p>무료 오픈소스 AI를 내 컴퓨터에 설치해요. 코드는 컴퓨터에 그대로 남아요.</p></li>
     </ul>
   </div>
 </section>
 <section class="bande vitrine"><div class="large"><img class="mac" src="../img/workingbob-choix-ko.webp" alt="MacBook에서 본 Working Bob의 AI 선택 화면" width="2000" height="1144" loading="lazy"></div></section>
-<section class="bande">
-  <div class="large">
-    <h2>자동 모드가 대신 골라 줘요</h2>
-    <p>Bob이 내 컴퓨터에서 요청을 분류해요. 비용은 들지 않아요. 그다음 충분히 해낼 수 있는 가장 저렴한 AI를 골라요.</p>
-    <ul class="paliers">
-      <li><span>번역, 이름 바꾸기, 요약</span><i style="--t:22%"></i><b>작은 AI</b></li>
-      <li><span>만들기, 고치기, 설명하기</span><i style="--t:55%"></i><b>중간 AI</b></li>
-      <li><span>설계, 프로젝트 전체 검토</span><i style="--t:100%"></i><b>큰 AI</b></li>
+<section class="bande bleu">
+  <div class="large auto">
+    <div>
+      <h2>자동 모드가 대신 골라 줘요</h2>
+      <p>Bob이 내 컴퓨터에서 요청을 분류해요. 비용은 들지 않아요. 그다음 충분히 해낼 수 있는 가장 저렴한 AI를 골라요.</p>
+      <fieldset><legend>요청을 하나 골라 보세요</legend>
+      <label><input type="radio" name="auto" value="1"><span>이 커밋의 메시지를 써 줘</span></label>
+      <label><input type="radio" name="auto" value="2" checked><span>주문 페이지를 여는 데 8초가 걸려</span></label>
+      <label><input type="radio" name="auto" value="3"><span>이 모놀리스를 서비스 세 개로 나눠 줘</span></label>
+      </fieldset>
+    </div>
+    <ul class="tailles">
+      <li><img src="../img/jeton-working.webp" alt="" width="96" height="96"><b>작은 AI</b></li>
+      <li><img src="../img/jeton-working.webp" alt="" width="96" height="96"><b>중간 AI</b></li>
+      <li><img src="../img/jeton-working.webp" alt="" width="96" height="96"><b>큰 AI</b></li>
     </ul>
   </div>
 </section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>알아 두세요.</b> 온라인 AI는 요청에 필요한 코드를 받아요. 설치한 AI를 쓰면 모두 내 컴퓨터에 남아요.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-couts"><span><b>비용</b> <span>답변마다의 예상 비용과 Bob이 멈추는 월 한도.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

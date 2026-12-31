@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">本文へ移動</a>
@@ -49,24 +49,33 @@
 <section class="bande">
   <div class="large">
     <ul class="trio">
-      <li><p class="logos"><img src="../img/ia/openai.svg" alt="" width="30" height="30"></p><h3>契約中のプラン</h3><p>ClaudeまたはChatGPTを、Claude CodeとCodexで。キーの作成は不要です。</p></li>
-      <li><p class="logos"><img src="../img/ia/mistral.svg" alt="" width="30" height="30"><img src="../img/ia/deepseek.svg" alt="" width="30" height="30"></p><h3>自分のAPIキー</h3><p>Anthropic、OpenAI、Google、Mistral、xAI、DeepSeek、Groq、OpenRouter。使った分だけ支払います。</p></li>
+      <li><p class="logos"><img src="../img/ia/claude.svg" alt="" width="30" height="30"><img src="../img/ia/openai.svg" alt="" width="30" height="30"></p><h3>契約中のプラン</h3><p>ClaudeまたはChatGPTを、Claude CodeとCodexで。キーの作成は不要です。</p></li>
+      <li><p class="logos"><img src="../img/ia/claude.svg" alt="" width="30" height="30"><img src="../img/ia/openai.svg" alt="" width="30" height="30"><img src="../img/ia/gemini.svg" alt="" width="30" height="30"><img src="../img/ia/mistral.svg" alt="" width="30" height="30"><img src="../img/ia/grok.svg" alt="" width="30" height="30"><img src="../img/ia/deepseek.svg" alt="" width="30" height="30"><img src="../img/ia/groq.svg" alt="" width="30" height="30"><img src="../img/ia/openrouter.svg" alt="" width="30" height="30"></p><h3>自分のAPIキー</h3><p>Anthropic、OpenAI、Google、Mistral、xAI、DeepSeek、Groq、OpenRouter。使った分だけ支払います。</p></li>
       <li><p class="logos"><img src="../img/ia/qwen.svg" alt="" width="30" height="30"><img src="../img/ia/gemma.svg" alt="" width="30" height="30"><img src="../img/ia/mistral.svg" alt="" width="30" height="30"><img src="../img/ia/hf.svg" alt="" width="30" height="30"></p><h3>自分のパソコン</h3><p>無料のオープンソースAIを手元にインストール。コードはパソコンの外に出ません。</p></li>
     </ul>
   </div>
 </section>
 <section class="bande vitrine"><div class="large"><img class="mac" src="../img/workingbob-choix-ja.webp" alt="MacBookで見るWorking BobのAI選択画面" width="2000" height="1144" loading="lazy"></div></section>
-<section class="bande">
-  <div class="large">
-    <h2>「自動」ならおまかせ</h2>
-    <p>Bobはパソコンの中で依頼を分類します。費用はかかりません。そのうえで、十分にこなせるいちばん安いAIを選びます。</p>
-    <ul class="paliers">
-      <li><span>翻訳、名前の変更、要約</span><i style="--t:22%"></i><b>小さなAI</b></li>
-      <li><span>作成、修正、説明</span><i style="--t:55%"></i><b>中くらいのAI</b></li>
-      <li><span>設計、プロジェクト全体の見直し</span><i style="--t:100%"></i><b>大きなAI</b></li>
+<section class="bande bleu">
+  <div class="large auto">
+    <div>
+      <h2>「自動」ならおまかせ</h2>
+      <p>Bobはパソコンの中で依頼を分類します。費用はかかりません。そのうえで、十分にこなせるいちばん安いAIを選びます。</p>
+      <fieldset><legend>依頼を選んでみてください</legend>
+      <label><input type="radio" name="auto" value="1"><span>このコミットのメッセージを書いて</span></label>
+      <label><input type="radio" name="auto" value="2" checked><span>注文ページを開くのに8秒かかる</span></label>
+      <label><input type="radio" name="auto" value="3"><span>このモノリスを3つのサービスに分けて</span></label>
+      </fieldset>
+    </div>
+    <ul class="tailles">
+      <li><img src="../img/jeton-working.webp" alt="" width="96" height="96"><b>小さなAI</b></li>
+      <li><img src="../img/jeton-working.webp" alt="" width="96" height="96"><b>中くらいのAI</b></li>
+      <li><img src="../img/jeton-working.webp" alt="" width="96" height="96"><b>大きなAI</b></li>
     </ul>
   </div>
 </section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>知っておいてください：</b> オンラインのAIには、依頼に必要なコードが送られます。インストールしたAIなら、すべてパソコンの中で完結します。</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-couts"><span><b>料金</b> <span>答えごとの推定料金と、Bobが止まる月の上限。</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">

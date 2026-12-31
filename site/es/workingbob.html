@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">Ir al contenido</a>
@@ -66,11 +66,19 @@
 <section class="bande">
   <div class="large">
     <h2>Lo que le frena, Bob se encarga</h2>
-    <ul class="freins portes">
-      <li><h3><a href="workingbob-coder">Programar</a></h3><p>Usted pide, revisa y ejecuta. Todo ocurre en la misma ventana.</p></li>
-      <li><h3><a href="workingbob-ia">Las IA</a></h3><p>Su suscripción a Claude o ChatGPT, sus claves o una IA gratuita en su computadora.</p></li>
-      <li><h3><a href="workingbob-couts">Costes</a></h3><p>El coste estimado de cada respuesta y un límite mensual en el que Bob se detiene.</p></li>
-      <li><h3><a href="workingbob-securite">Seguridad</a></h3><p>De forma predeterminada, usted revisa cada cambio antes de que se escriba.</p></li>
+    <ul class="cartes">
+      <li><h3><a href="workingbob-coder">Programar</a></h3><p>Usted pide, revisa y ejecuta. Todo ocurre en la misma ventana.</p>
+        <div class="vue code" aria-hidden="true"><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre></div>
+      </li>
+      <li><h3><a href="workingbob-ia">Las IA</a></h3><p>Su suscripción a Claude o ChatGPT, sus claves o una IA gratuita en su computadora.</p>
+        <div class="vue mur" aria-hidden="true"><img src="../img/ia/claude.svg" alt="" width="24" height="24"><img src="../img/ia/openai.svg" alt="" width="24" height="24"><img src="../img/ia/gemini.svg" alt="" width="24" height="24"><img src="../img/ia/mistral.svg" alt="" width="24" height="24"><img src="../img/ia/grok.svg" alt="" width="24" height="24"><img src="../img/ia/deepseek.svg" alt="" width="24" height="24"><img src="../img/ia/qwen.svg" alt="" width="24" height="24"><img src="../img/ia/gemma.svg" alt="" width="24" height="24"></div>
+      </li>
+      <li><h3><a href="workingbob-couts">Costes</a></h3><p>El coste estimado de cada respuesta y un límite mensual en el que Bob se detiene.</p>
+        <div class="vue courbe" aria-hidden="true"><p>Límite fijado en 20 $</p><div><i style="--h:0.0%"></i><i style="--h:2.0%"></i><i style="--h:4.5%"></i><i style="--h:4.5%"></i><i style="--h:8.0%"></i><i style="--h:11.5%"></i><i style="--h:14.5%"></i><i style="--h:14.5%"></i><i style="--h:15.0%"></i><i style="--h:19.0%"></i><i style="--h:24.5%"></i><i style="--h:28.0%"></i><i style="--h:30.5%"></i><i style="--h:30.5%"></i><i style="--h:32.0%"></i><i style="--h:37.5%"></i><i style="--h:43.0%"></i><i style="--h:46.5%"></i><i style="--h:52.0%"></i><i style="--h:52.0%"></i><i style="--h:53.5%"></i><i style="--h:63.8%"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i><i class="vide"></i></div></div>
+      </li>
+      <li><h3><a href="workingbob-securite">Seguridad</a></h3><p>De forma predeterminada, usted revisa cada cambio antes de que se escriba.</p>
+        <div class="vue accord" aria-hidden="true"><p class="choisir"><b>Escribir en los archivos</b><span>Cancelar todo</span></p></div>
+      </li>
     </ul>
   </div>
   <div class="large"><p class="franc"><b>Conviene saberlo:</b> las herramientas para programar existen en Windows, Mac y Linux, no en el teléfono ni en el navegador. Una IA en línea recibe el código útil para la petición.</p></div>

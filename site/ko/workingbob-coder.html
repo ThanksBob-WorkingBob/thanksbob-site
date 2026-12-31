@@ -23,7 +23,7 @@
 <link rel="icon" href="../img/working-bob-onglet.svg" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="../img/working-bob-192.png"><link rel="apple-touch-icon" href="../img/working-bob-180.png">
 <link rel="preload" href="../outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../img/bob.webp" as="image">
-<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?28">
+<link rel="stylesheet" href="../enseigne.css"><link rel="stylesheet" href="../site.css?29">
 <script src="../passage.js?6"></script>
 </head><body class="wb">
 <a class="saut" href="#contenu">본문으로 가기</a>
@@ -46,30 +46,38 @@
     <p>편집기, 터미널, Git, 브라우저, 대화가 한 창에 들어갑니다.</p>
   </div>
 </section>
-<section class="bande vitrine"><div class="large"><img class="mac" src="../img/workingbob-atelier-ko.webp" alt="Working Bob: AI와의 대화, 터미널, 프로젝트 파일, 검토할 변경 사항" width="2000" height="1144" loading="lazy"></div></section>
 <section class="bande">
   <div class="large">
-    <h2>설명하지 말고 보여 주세요</h2>
-    <ul class="freins">
-      <li><h3>페이지에서</h3><p>사이트의 요소를 클릭하거나 그 위에 그린 다음, 무엇을 바꿀지 말하세요.</p></li>
-      <li><h3>터미널에서</h3><p>명령이 실패했나요? Bob이 원인을 찾아 고치고, 다시 실행해 확인할 수 있어요.</p></li>
-      <li><h3>편집기에서</h3><p>입력하는 동안 AI가 다음 내용을 회색으로 제안해요. Tab으로 적용하고 Esc로 넘겨요.</p></li>
-      <li><h3>음성으로</h3><p>메시지를 말로 입력하고, 보내기 전에 다시 읽어 보세요.</p></li>
-    </ul>
+    <ol class="actes suite">
+      <li><div class="dit"><h2>부탁해요</h2><p>글로, 스크린샷으로, 파일로, 또는 목소리로 말하세요.</p></div>
+        <div class="vue demande" aria-hidden="true"><p class="bulle">네트워크가 끊기면 고객에게 두 번 청구돼</p><p class="jointe">src/payments/charge.ts</p></div>
+      </li>
+      <li><div class="dit"><h2>Bob이 제안해요</h2><p>프로젝트를 읽고 변경을 준비해요. 기본적으로 승인 없이는 아무것도 쓰지 않아요.</p></div>
+        <div class="vue code" aria-hidden="true"><p>src/payments/charge.ts</p><pre><span>return retry(() =&gt;</span><del>  stripe.paymentIntents.create(payment)</del><ins>  stripe.paymentIntents.create(payment, {</ins><ins>    idempotencyKey: `order-${order.id}`,</ins><ins>  })</ins><span>);</span></pre><p class="choisir"><b>파일에 쓰기</b><span>모두 취소</span></p></div>
+      </li>
+      <li><div class="dit"><h2>실행해요</h2><p>명령이 실패했나요? Bob이 원인을 찾아 고치고, 다시 실행해 확인할 수 있어요.</p></div>
+        <div class="vue terminal" aria-hidden="true"><p><i>checkout-api $</i> npm test</p><p class="non">✗ charges once when the network drops</p><p>expected 1 charge, received 2</p><p class="bob"><img src="../img/jeton-working.webp" alt="" width="28" height="28"><span>Bob이 고치고 명령을 다시 실행해요.</span></p><p><i>checkout-api $</i> npm test</p><p class="oui">✓ charges once when the network drops</p></div>
+      </li>
+      <li><div class="dit"><h2>보여 줘요</h2><p>사이트의 요소를 클릭하거나 그 위에 그린 다음, 무엇을 바꿀지 말하세요.</p></div>
+        <div class="vue page" aria-hidden="true"><p class="adresse">localhost:3000</p><div class="toile"><i></i><i></i><b>결제</b><p class="bulle">iPhone에서 키보드에 가려져</p></div></div>
+      </li>
+    </ol>
   </div>
 </section>
 <section class="bande">
   <div class="large">
     <h2>여러 작업을 동시에 진행하세요</h2>
-    <ul class="freins">
-      <li><h3>여러 대화</h3><p>나란히 볼 수 있어요. 대화마다 프로젝트 사본과 브랜치를 따로 둘 수 있어요.</p></li>
+    <p>대화마다 프로젝트 사본과 브랜치를 따로 둘 수 있어요. 열어 둔 폴더는 바뀌지 않아요.</p>
+    <img class="mac" src="../img/workingbob-cote-ko.webp" alt="MacBook의 Working Bob에 나란히 놓인 대화 세 개: 이중 청구, 불안정한 테스트, 느린 페이지" width="2000" height="1144" loading="lazy">
+    <ul class="freins trois">
       <li><h3>여러 AI</h3><p>온라인 AI가 최대 네 개까지 같은 요청에 답해요. 비교하고 가장 좋은 답을 고르세요.</p></li>
       <li><h3>예약 작업</h3><p>아침에는 요약, 저녁마다 테스트. 앱이 열려 있으면 Bob이 정한 시간에 시작해요.</p></li>
       <li><h3>GitHub</h3><p>GitHub를 연결하면 창을 바꾸지 않고 풀 리퀘스트를 검토하고 병합할 수 있어요.</p></li>
     </ul>
   </div>
-  <div class="large"><p class="franc"><b>알아 두세요.</b> 코딩 도구는 Windows, Mac, Linux에서 쓸 수 있고, 휴대폰이나 브라우저에서는 쓸 수 없어요. Mac에서는 일부 기능이 나중에 추가돼요.</p></div>
 </section>
+<section class="bande dernier"><div class="large"><p class="franc"><b>알아 두세요.</b> 코딩 도구는 Windows, Mac, Linux에서 쓸 수 있고, 휴대폰이나 브라우저에서는 쓸 수 없어요. Mac에서는 일부 기능이 나중에 추가돼요.</p></div></section>
+<section class="bande dernier"><div class="large"><a class="suivant" href="workingbob-ia"><span><b>AI 소개</b> <span>Claude나 ChatGPT 구독, 내 API 키, 또는 내 컴퓨터의 무료 AI.</span></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h10M10 4.500 14.500 9 10 13.500"/></svg></a></div></section>
 </main>
 
 <footer class="bande">
