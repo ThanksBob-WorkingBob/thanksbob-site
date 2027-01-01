@@ -639,5 +639,11 @@
 "Oui, dans votre dépôt, avec le réglage de départ. Choisissez « Demander » pour relire chaque modification avant. Vous pouvez aussi revenir en arrière.": "はい。初期設定では、リポジトリ内で書き込みます。「確認する」を選ぶと、変更ごとに事前に確認できます。元に戻すこともできます。",
 "Des agents qui préparent vos demandes en attente": "待機中の依頼を、エージェントが準備",
 "Thanks Bob arrive sur Windows et Linux.": "Thanks BobがWindowsとLinuxに登場します。",
-"À la sortie : dans le navigateur, sur Windows et sur Linux.": "公開時：ブラウザ、Windows、Linuxで使えます。"
+"À la sortie : dans le navigateur, sur Windows et sur Linux.": "公開時：ブラウザ、Windows、Linuxで使えます。",
+"Un menu qui s’adapte à vous": "自分に合わせられるメニュー",
+"Les grosses demandes, mieux réparties": "大きな依頼を、うまく分担",
+"Le travail de Bob, étape par étape": "Bobの作業を、一歩ずつ",
+"Moins d’interruptions pendant le travail": "作業中の中断を少なく",
+"Des réponses terminées plus vite": "回答がより早く完了",
+"Un guide tout neuf pour bien démarrer": "はじめての方のための新しいガイド"
 }

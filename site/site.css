@@ -288,3 +288,6 @@ body:not(.wb) .tourne b+b,.wb .tourne b:first-child{animation:monte .2s ease-out
 .etapes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:2.2rem 0 0}.etapes>li{margin:0;padding:30px 28px;border-radius:28px;background:#f4f6ff}.etapes>li::before{position:static;margin-bottom:18px}
 .annonce{display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:24px 48px;align-items:center;padding:48px;border-radius:32px;background:#f4f6ff}.annonce h2,.annonce p{margin-bottom:0}.annonce .boutons{display:grid;gap:14px;margin:0;justify-items:start}.annonce .plus{margin:0}
 @media(max-width:900px){.etapes,.annonce{grid-template-columns:minmax(0,1fr)}.annonce{padding:32px 24px}}
+/* Une grande version : le numéro en haut, toutes ses nouveautés en cases sur deux colonnes */
+.derniere.grande{grid-template-columns:minmax(0,1fr)}.grande>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:0 32px}.grande>div>:not(.btn){grid-column:1}.grande .btn{grid-area:1/2/span 3;margin:0}.grande>ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:700px){.grande>div,.grande>ul{grid-template-columns:minmax(0,1fr)}.grande .btn{grid-area:auto;justify-self:start;margin-top:1.4rem}}
