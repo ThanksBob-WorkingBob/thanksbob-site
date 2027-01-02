@@ -295,3 +295,10 @@ body:not(.wb) .tourne b+b,.wb .tourne b:first-child{animation:monte .2s ease-out
 @media(min-width:701px){.haute>.longue{grid-row:span 3}.haute>.longue>ul{gap:1.35rem}}
 /* Une grande version réunit toutes ses nouveautés : le titre au-dessus, la liste sur deux colonnes */
 .anciennes>div>div{grid-template-columns:minmax(0,1fr)}@media(min-width:701px){.anciennes>div>div>ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,56px)}}
+/* À propos de Thanks Bob : le même récit que Working Bob, en clair. Bob est posé sur un rond pâle, il se perdrait sur le bleu vif. */
+body:not(.wb) .etape{padding:clamp(24px,3vw,40px);border-radius:28px;background:#f4f6ff}body:not(.wb) .etape .quoi{color:var(--marque)}body:not(.wb) .etape h2{max-width:14ch}body:not(.wb) .bande:has(>.etape){padding-block:0 16px}body:not(.wb) .bande:has(>.etape)+.solution{margin-top:0}body:not(.wb) .entree:has(+.bande>.etape){padding-bottom:clamp(28px,4vw,48px)}
+body:not(.wb) .bande:has(>.etape):has(+.solution){padding-bottom:clamp(56px,7vw,104px)}body:not(.wb) .solution h2{font-size:clamp(2.6rem,6vw,4.8rem);margin-bottom:1.2rem}body:not(.wb) .points h3{margin-bottom:.5rem;font-size:clamp(1.4rem,2.2vw,1.8rem)}
+.rond{width:min(100%,420px);aspect-ratio:1;margin:0 auto;padding:5%;border-radius:50%;background:var(--clair)}.solution .rond img{width:100%}
+.deux-bob{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(28px,4vw,48px)}.deux-bob li{display:grid;justify-items:start;align-content:start;padding:clamp(24px,3vw,40px);border-radius:28px;background:var(--ciel)}.deux-bob .nuit{background:var(--nuit);color:#fff}.deux-bob img{width:min(70%,240px);margin:0 auto 1.4rem}.deux-bob h3{font-size:clamp(1.6rem,2.6vw,2.1rem)}.deux-bob p{margin:.6rem 0 1.4rem;font-size:1.15rem}.deux-bob .btn{align-self:end}
+@media(max-width:700px){body:not(.wb) .etape h2{max-width:none}.rond{width:min(70%,280px)}.deux-bob{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){body:not(.wb) .solution .tete{grid-template-columns:minmax(0,1fr);gap:32px}}
