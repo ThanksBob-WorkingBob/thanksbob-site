@@ -626,7 +626,6 @@
 "Ce qui vous attend, en un coup d’œil": "What’s waiting for you, at a glance",
 "Sur Mac, les mêmes fonctions que sur Windows et Linux": "On Mac, the same features as on Windows and Linux",
 "Gratuit, en bêta. Sur Mac, il faut macOS 26.": "Free, in beta. On Mac, you need macOS 26.",
-"Working Bob y a les mêmes fonctions que sur Windows et Linux. Il faut macOS 26.": "Working Bob has the same features there as on Windows and Linux. You need macOS 26.",
 "Gardez tout au même endroit": "Keep everything in one place",
 "Un classeur réunit les discussions, les dépôts et les fichiers d’un même travail. Vous voyez tout de suite ce qui attend votre réponse.": "A binder brings together the chats, repositories and files of the same piece of work. You see right away what’s waiting for your answer.",
 "Un classeur dans Working Bob, sur un MacBook : les discussions qui attendent une réponse": "A binder in Working Bob, on a MacBook: the chats waiting for an answer",
@@ -645,5 +644,11 @@
 "Le travail de Bob, étape par étape": "Bob’s work, step by step",
 "Moins d’interruptions pendant le travail": "Fewer interruptions while working",
 "Des réponses terminées plus vite": "Answers that finish sooner",
-"Un guide tout neuf pour bien démarrer": "A brand-new guide to get you started"
+"Un guide tout neuf pour bien démarrer": "A brand-new guide to get you started",
+"1er janvier 2027, pour Windows et Linux": "January 1, 2027, for Windows and Linux",
+"Oui, Working Bob a son application Mac. Il faut macOS 26.": "Yes, Working Bob has its own Mac app. You need macOS 26.",
+"Vos abonnements, suivis en un coup d’œil": "Your subscriptions, tracked at a glance",
+"Une relecture plus claire": "Clearer reviews",
+"Plus rapide, même dans les longues discussions": "Faster, even in long chats",
+"Une sécurité renforcée": "Stronger security"
 }

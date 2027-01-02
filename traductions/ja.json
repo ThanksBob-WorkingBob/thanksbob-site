@@ -626,7 +626,6 @@
 "Ce qui vous attend, en un coup d’œil": "対応が必要なことを、ひと目で",
 "Sur Mac, les mêmes fonctions que sur Windows et Linux": "MacでもWindowsやLinuxと同じ機能を",
 "Gratuit, en bêta. Sur Mac, il faut macOS 26.": "無料のベータ版です。MacではmacOS 26が必要です。",
-"Working Bob y a les mêmes fonctions que sur Windows et Linux. Il faut macOS 26.": "Working Bobの機能はWindowsやLinuxと同じです。macOS 26が必要です。",
 "Gardez tout au même endroit": "すべてを一か所に",
 "Un classeur réunit les discussions, les dépôts et les fichiers d’un même travail. Vous voyez tout de suite ce qui attend votre réponse.": "バインダーは、同じ作業の会話、リポジトリ、ファイルをまとめます。返事を待っているものがすぐにわかります。",
 "Un classeur dans Working Bob, sur un MacBook : les discussions qui attendent une réponse": "MacBookで開いたWorking Bobのバインダー：返事を待っている会話",
@@ -645,5 +644,11 @@
 "Le travail de Bob, étape par étape": "Bobの作業を、一歩ずつ",
 "Moins d’interruptions pendant le travail": "作業中の中断を少なく",
 "Des réponses terminées plus vite": "回答がより早く完了",
-"Un guide tout neuf pour bien démarrer": "はじめての方のための新しいガイド"
+"Un guide tout neuf pour bien démarrer": "はじめての方のための新しいガイド",
+"1er janvier 2027, pour Windows et Linux": "2027年1月1日（Windows、Linux版）",
+"Oui, Working Bob a son application Mac. Il faut macOS 26.": "はい、Working BobにはMac用アプリがあります。macOS 26が必要です。",
+"Vos abonnements, suivis en un coup d’œil": "サブスクリプションの利用状況を、ひと目で",
+"Une relecture plus claire": "変更の確認が、もっと見やすく",
+"Plus rapide, même dans les longues discussions": "長い会話でも、もっと速く",
+"Une sécurité renforcée": "さらに強化された安全性"
 }

@@ -626,7 +626,6 @@
 "Ce qui vous attend, en un coup d’œil": "확인이 필요한 일을 한눈에",
 "Sur Mac, les mêmes fonctions que sur Windows et Linux": "Mac에서도 Windows, Linux와 같은 기능",
 "Gratuit, en bêta. Sur Mac, il faut macOS 26.": "무료 베타예요. Mac에서는 macOS 26이 필요해요.",
-"Working Bob y a les mêmes fonctions que sur Windows et Linux. Il faut macOS 26.": "Working Bob은 Mac에서도 Windows, Linux와 같은 기능을 제공해요. macOS 26이 필요해요.",
 "Gardez tout au même endroit": "모든 것을 한곳에",
 "Un classeur réunit les discussions, les dépôts et les fichiers d’un même travail. Vous voyez tout de suite ce qui attend votre réponse.": "바인더는 같은 작업의 대화, 저장소, 파일을 한데 모아요. 답변을 기다리는 일이 바로 보여요.",
 "Un classeur dans Working Bob, sur un MacBook : les discussions qui attendent une réponse": "MacBook에서 연 Working Bob의 바인더: 답변을 기다리는 대화",
@@ -645,5 +644,11 @@
 "Le travail de Bob, étape par étape": "Bob의 작업을 단계별로",
 "Moins d’interruptions pendant le travail": "작업 중 방해는 더 적게",
 "Des réponses terminées plus vite": "더 빨리 끝나는 답변",
-"Un guide tout neuf pour bien démarrer": "시작을 돕는 새로운 가이드"
+"Un guide tout neuf pour bien démarrer": "시작을 돕는 새로운 가이드",
+"1er janvier 2027, pour Windows et Linux": "2027년 1월 1일, Windows 및 Linux용",
+"Oui, Working Bob a son application Mac. Il faut macOS 26.": "네, Working Bob에는 Mac용 앱이 있어요. macOS 26이 필요해요.",
+"Vos abonnements, suivis en un coup d’œil": "구독 사용량을 한눈에",
+"Une relecture plus claire": "더 보기 쉬워진 변경 확인",
+"Plus rapide, même dans les longues discussions": "긴 대화에서도 더 빠르게",
+"Une sécurité renforcée": "더 강화된 보안"
 }

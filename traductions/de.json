@@ -626,7 +626,6 @@
 "Ce qui vous attend, en un coup d’œil": "Was auf Sie wartet, auf einen Blick",
 "Sur Mac, les mêmes fonctions que sur Windows et Linux": "Auf dem Mac dieselben Funktionen wie unter Windows und Linux",
 "Gratuit, en bêta. Sur Mac, il faut macOS 26.": "Kostenlos, als Beta. Auf dem Mac brauchen Sie macOS 26.",
-"Working Bob y a les mêmes fonctions que sur Windows et Linux. Il faut macOS 26.": "Working Bob hat dort dieselben Funktionen wie unter Windows und Linux. Sie brauchen macOS 26.",
 "Gardez tout au même endroit": "Behalten Sie alles an einem Ort",
 "Un classeur réunit les discussions, les dépôts et les fichiers d’un même travail. Vous voyez tout de suite ce qui attend votre réponse.": "Eine Mappe vereint die Gespräche, Repositorys und Dateien einer Arbeit. Sie sehen sofort, was auf Ihre Antwort wartet.",
 "Un classeur dans Working Bob, sur un MacBook : les discussions qui attendent une réponse": "Eine Mappe in Working Bob auf einem MacBook: die Gespräche, die auf eine Antwort warten",
@@ -645,5 +644,11 @@
 "Le travail de Bob, étape par étape": "Bobs Arbeit, Schritt für Schritt",
 "Moins d’interruptions pendant le travail": "Weniger Unterbrechungen bei der Arbeit",
 "Des réponses terminées plus vite": "Antworten, die schneller fertig sind",
-"Un guide tout neuf pour bien démarrer": "Ein ganz neuer Leitfaden für den Einstieg"
+"Un guide tout neuf pour bien démarrer": "Ein ganz neuer Leitfaden für den Einstieg",
+"1er janvier 2027, pour Windows et Linux": "1. Januar 2027, für Windows und Linux",
+"Oui, Working Bob a son application Mac. Il faut macOS 26.": "Ja, Working Bob hat eine eigene Mac-App. Sie brauchen macOS 26.",
+"Vos abonnements, suivis en un coup d’œil": "Ihre Abos, auf einen Blick im Griff",
+"Une relecture plus claire": "Eine übersichtlichere Prüfung",
+"Plus rapide, même dans les longues discussions": "Schneller, auch in langen Gesprächen",
+"Une sécurité renforcée": "Mehr Sicherheit"
 }
